@@ -98,6 +98,12 @@ npm run edit                  # 確認用エディタ http://127.0.0.1:4330/（�
 - **check:urls と GitHub Actions**: hanshintigers.jp は Actions（米国の runner）から接続できない（応答なし＝status 0）。
   応答なしは前回の結果を残す（`scripts/check/index.ts`）ので、阪神の下書きは手元の check:urls の結果で公開される。
   新しく足した阪神の下書きは、手元で check:urls してからコミットしないと公開されない
+- **Pages への反映（deploy-pages）が「No artifacts named "github-pages"」で失敗することがある**: アップロードの直後に
+  GitHub 側でまだ見えないための失敗（2026-11 に何度か。障害情報は正常）。そのまま「失敗したジョブを再実行」すると、前回の成果物が
+  残っていて「Multiple artifacts」で失敗する。その実行の成果物を消してから再実行する:
+  `gh api repos/satory074/intai-fa/actions/runs/{run}/artifacts --jq '.artifacts[].id'` → 各 id を
+  `gh api -X DELETE repos/satory074/intai-fa/actions/artifacts/{id}` → `gh run rerun {run} -R satory074/intai-fa --failed`
+- **定期実行の遅れ**: 6:17 JST の予定でも数時間遅れて走ることがある（初回は 13:17 JST に走った）。走っていないと判断する前に昼まで待つ
 - **search**: Pagefind は人物ページだけを索引（`data-pagefind-body`）。帯は `data-pagefind-ignore`。検索欄は `SearchBox.astro`
   （頭のダイアログ・トップ・/people/ の 3 か所。スクリプトは 1 つ）。索引は欄に触れたとき初めて読む
 
