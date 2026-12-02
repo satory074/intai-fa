@@ -9182,5 +9182,3027 @@
    }
   ],
   "seen": "2026-11-28"
+ },
+ {
+  "season": 2026,
+  "person": "91395139",
+  "team": "dragons",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/fa_filed.html",
+    "kind": "npb",
+    "title": "NPB 公示 フリーエージェント宣言選手（契約締結合意）",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "date": "2026-12-02",
+  "id": "npb-2026-fa-move-91395139",
+  "type": "fa_move",
+  "toTeam": "tigers",
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-01105150-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "01105150",
+  "team": "hawks",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-01105153-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "01105153",
+  "team": "buffaloes",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-01205138-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "01205138",
+  "team": "hawks",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-01305138-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "01305138",
+  "team": "baystars",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-01305159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "01305159",
+  "team": "giants",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-01505118-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "01505118",
+  "team": "eagles",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-01505136-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "01505136",
+  "team": "giants",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-01505157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "01505157",
+  "team": "swallows",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-01605157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "01605157",
+  "team": "eagles",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-01605159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "01605159",
+  "team": "eagles",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-01705132-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "01705132",
+  "team": "swallows",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-01705138-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "01705138",
+  "team": "carp",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-03005157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "03005157",
+  "team": "giants",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-03305152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "03305152",
+  "team": "marines",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-03505136-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "03505136",
+  "team": "marines",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-03505152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "03505152",
+  "team": "buffaloes",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-03505155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "03505155",
+  "team": "buffaloes",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-03905152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "03905152",
+  "team": "marines",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-11215116-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "11215116",
+  "team": "hawks",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-11215118-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "11215118",
+  "team": "fighters",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-11215134-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "11215134",
+  "team": "eagles",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-11315115-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "11315115",
+  "team": "swallows",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-11315150-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "11315150",
+  "team": "marines",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-11315159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "11315159",
+  "team": "lions",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-11515151-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "11515151",
+  "team": "fighters",
+  "pos": "捕手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-11515155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "11515155",
+  "team": "tigers",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-11615134-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "11615134",
+  "team": "swallows",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-11715152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "11715152",
+  "team": "eagles",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-13115157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "13115157",
+  "team": "giants",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-13915152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "13915152",
+  "team": "swallows",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-21025137-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "21025137",
+  "team": "fighters",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-21425153-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "21425153",
+  "team": "baystars",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-21525116-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "21525116",
+  "team": "marines",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-21725139-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "21725139",
+  "team": "eagles",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-21825138-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "21825138",
+  "team": "swallows",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-21925159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "21925159",
+  "team": "tigers",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-23125155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "23125155",
+  "team": "dragons",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-23225157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "23225157",
+  "team": "giants",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-23525157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "23525157",
+  "team": "eagles",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-23725150-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "23725150",
+  "team": "giants",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-31135138-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "31135138",
+  "team": "marines",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-31335159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "31335159",
+  "team": "baystars",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-31435155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "31435155",
+  "team": "tigers",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-31535132-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "31535132",
+  "team": "marines",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-31635134-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "31635134",
+  "team": "tigers",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-31635157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "31635157",
+  "team": "baystars",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-31735157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "31735157",
+  "team": "eagles",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-31835159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "31835159",
+  "team": "dragons",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-31935155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "31935155",
+  "team": "baystars",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-33135155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "33135155",
+  "team": "giants",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-33235155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "33235155",
+  "team": "baystars",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-37035159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "37035159",
+  "team": "dragons",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-41045137-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "41045137",
+  "team": "baystars",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-41145134-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "41145134",
+  "team": "marines",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-41345153-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "41345153",
+  "team": "eagles",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-41545114-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "41545114",
+  "team": "marines",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-41645132-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "41645132",
+  "team": "dragons",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-41645152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "41645152",
+  "team": "buffaloes",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-41645157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "41645157",
+  "team": "carp",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-41745153-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "41745153",
+  "team": "buffaloes",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-41845138-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "41845138",
+  "team": "tigers",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-41845150-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "41845150",
+  "team": "tigers",
+  "pos": "捕手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-41845155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "41845155",
+  "team": "carp",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-41945138-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "41945138",
+  "team": "fighters",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-41945139-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "41945139",
+  "team": "swallows",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-43145136-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "43145136",
+  "team": "giants",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-43345150-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "43345150",
+  "team": "lions",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-43745150-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "43745150",
+  "team": "carp",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-51155151-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "51155151",
+  "team": "baystars",
+  "pos": "捕手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-51155157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "51155157",
+  "team": "lions",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-51355159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "51355159",
+  "team": "hawks",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-51455130-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "51455130",
+  "team": "marines",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-51455155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "51455155",
+  "team": "tigers",
+  "pos": "捕手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-51655157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "51655157",
+  "team": "carp",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-51755115-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "51755115",
+  "team": "lions",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-51855157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "51855157",
+  "team": "lions",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-53355152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "53355152",
+  "team": "giants",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-53355159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "53355159",
+  "team": "fighters",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-53555155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "53555155",
+  "team": "giants",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-53755152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "53755152",
+  "team": "giants",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-53955152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "53955152",
+  "team": "baystars",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-61065157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "61065157",
+  "team": "lions",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-61165134-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "61165134",
+  "team": "eagles",
+  "pos": "捕手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-61265138-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "61265138",
+  "team": "swallows",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-61265155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "61265155",
+  "team": "carp",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-61265157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "61265157",
+  "team": "carp",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-61265159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "61265159",
+  "team": "dragons",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-61365132-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "61365132",
+  "team": "dragons",
+  "pos": "捕手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-61465131-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "61465131",
+  "team": "buffaloes",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-61665136-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "61665136",
+  "team": "buffaloes",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-61665151-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "61665151",
+  "team": "fighters",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-61765134-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "61765134",
+  "team": "eagles",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-61865132-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "61865132",
+  "team": "swallows",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-61865136-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "61865136",
+  "team": "marines",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-63065155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "63065155",
+  "team": "marines",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-63365152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "63365152",
+  "team": "swallows",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-63365159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "63365159",
+  "team": "tigers",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71075139-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71075139",
+  "team": "lions",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71175132-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71175132",
+  "team": "swallows",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71175136-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71175136",
+  "team": "buffaloes",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71175153-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71175153",
+  "team": "hawks",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71375134-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71375134",
+  "team": "hawks",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71575159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71575159",
+  "team": "dragons",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71675138-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71675138",
+  "team": "lions",
+  "pos": "捕手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71675157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71675157",
+  "team": "baystars",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71775136-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71775136",
+  "team": "carp",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71775155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71775155",
+  "team": "hawks",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71875134-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71875134",
+  "team": "baystars",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71875155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71875155",
+  "team": "dragons",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71975134-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71975134",
+  "team": "baystars",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-71975155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "71975155",
+  "team": "fighters",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-73075152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "73075152",
+  "team": "tigers",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-73175153-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "73175153",
+  "team": "dragons",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-73175155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "73175155",
+  "team": "carp",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-73975159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "73975159",
+  "team": "carp",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-77775159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "77775159",
+  "team": "giants",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-81085138-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "81085138",
+  "team": "buffaloes",
+  "pos": "捕手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-81085157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "81085157",
+  "team": "carp",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-81185116-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "81185116",
+  "team": "eagles",
+  "pos": "捕手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-81285112-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "81285112",
+  "team": "buffaloes",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-81385152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "81385152",
+  "team": "eagles",
+  "pos": "捕手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-81385155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "81385155",
+  "team": "giants",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-81485157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "81485157",
+  "team": "giants",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-81585132-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "81585132",
+  "team": "dragons",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-81585153-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "81585153",
+  "team": "hawks",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-81785157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "81785157",
+  "team": "swallows",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-81985157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "81985157",
+  "team": "buffaloes",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-83785150-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "83785150",
+  "team": "dragons",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-91095138-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "91095138",
+  "team": "dragons",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-91095150-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "91095150",
+  "team": "tigers",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-91095155-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "91095155",
+  "team": "giants",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-91195150-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "91195150",
+  "team": "dragons",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-91195157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "91195157",
+  "team": "giants",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-91495130-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "91495130",
+  "team": "buffaloes",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-91495134-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "91495134",
+  "team": "tigers",
+  "pos": "捕手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-91595157-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "91595157",
+  "team": "marines",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-91695138-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "91695138",
+  "team": "baystars",
+  "pos": "捕手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-91695159-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "91695159",
+  "team": "marines",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-91795134-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "91795134",
+  "team": "giants",
+  "pos": "捕手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-91995136-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "91995136",
+  "team": "tigers",
+  "pos": "外野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-91995152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "91995152",
+  "team": "hawks",
+  "pos": "投手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-93395153-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "93395153",
+  "team": "carp",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
+ },
+ {
+  "id": "npb-2026-released-93595152-20261202",
+  "season": 2026,
+  "date": "2026-12-02",
+  "type": "release",
+  "person": "93595152",
+  "team": "buffaloes",
+  "pos": "内野手",
+  "note": "保留されない選手",
+  "unresearched": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手",
+    "fetched": "2026-12-03"
+   }
+  ],
+  "seen": "2026-12-03"
  }
 ]
