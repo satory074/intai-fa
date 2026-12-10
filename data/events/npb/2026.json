@@ -12204,5 +12204,85 @@
    }
   ],
   "seen": "2026-12-03"
+ },
+ {
+  "season": 2026,
+  "person": "41245132",
+  "team": "baystars",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/fa_filed.html",
+    "kind": "npb",
+    "title": "NPB 公示 フリーエージェント宣言選手（契約締結合意）",
+    "fetched": "2026-12-10"
+   }
+  ],
+  "date": "2026-12-09",
+  "id": "npb-2026-fa-move-41245132",
+  "type": "fa_move",
+  "toTeam": "buffaloes",
+  "seen": "2026-12-10"
+ },
+ {
+  "season": 2026,
+  "person": "51255138",
+  "team": "buffaloes",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/fa_filed.html",
+    "kind": "npb",
+    "title": "NPB 公示 フリーエージェント宣言選手（契約締結合意）",
+    "fetched": "2026-12-10"
+   }
+  ],
+  "date": "2026-12-09",
+  "id": "npb-2026-fa-move-51255138",
+  "type": "fa_move",
+  "toTeam": "tigers",
+  "seen": "2026-12-10"
+ },
+ {
+  "season": 2026,
+  "person": "11415134",
+  "team": "carp",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/fa_filed.html",
+    "kind": "npb",
+    "title": "NPB 公示 フリーエージェント宣言選手（契約締結合意）",
+    "fetched": "2026-12-10"
+   }
+  ],
+  "date": "2026-12-10",
+  "id": "npb-2026-fa-stay-11415134",
+  "type": "fa_stay",
+  "seen": "2026-12-10"
+ },
+ {
+  "id": "npb-2026-posting-41045153-20261210",
+  "season": 2026,
+  "date": "2026-12-10",
+  "type": "posting",
+  "person": "41045153",
+  "team": "tigers",
+  "pos": "内野手",
+  "toOrg": {
+   "name": "シカゴ・カブス",
+   "kind": "overseas"
+  },
+  "note": "ポスティングによる移籍",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手（ポスティングによる移籍）",
+    "fetched": "2026-12-10"
+   }
+  ],
+  "seen": "2026-12-10"
  }
 ]
