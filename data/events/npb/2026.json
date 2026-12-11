@@ -12284,5 +12284,24 @@
    }
   ],
   "seen": "2026-12-10"
+ },
+ {
+  "season": 2026,
+  "person": "11515138",
+  "team": "marines",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/fa_filed.html",
+    "kind": "npb",
+    "title": "NPB 公示 フリーエージェント宣言選手（契約締結合意）",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "date": "2026-12-11",
+  "id": "npb-2026-fa-move-11515138",
+  "type": "fa_move",
+  "toTeam": "tigers",
+  "seen": "2026-12-11"
  }
 ]
