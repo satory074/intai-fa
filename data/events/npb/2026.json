@@ -12303,5 +12303,87 @@
   "type": "fa_move",
   "toTeam": "tigers",
   "seen": "2026-12-11"
+ },
+ {
+  "id": "npb-2026-dev-released-33735152-20261214",
+  "season": 2026,
+  "date": "2026-12-14",
+  "type": "release",
+  "person": "33735152",
+  "team": "lions",
+  "pos": "投手",
+  "unresearched": true,
+  "ikusei": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pndev_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 育成選手 自由契約",
+    "fetched": "2026-12-14"
+   }
+  ],
+  "seen": "2026-12-14"
+ },
+ {
+  "id": "npb-2026-dev-released-43345152-20261214",
+  "season": 2026,
+  "date": "2026-12-14",
+  "type": "release",
+  "person": "43345152",
+  "team": "lions",
+  "pos": "外野手",
+  "unresearched": true,
+  "ikusei": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pndev_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 育成選手 自由契約",
+    "fetched": "2026-12-14"
+   }
+  ],
+  "seen": "2026-12-14"
+ },
+ {
+  "id": "npb-2026-dev-released-93395152-20261214",
+  "season": 2026,
+  "date": "2026-12-14",
+  "type": "release",
+  "person": "93395152",
+  "team": "lions",
+  "pos": "投手",
+  "unresearched": true,
+  "ikusei": true,
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pndev_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 育成選手 自由契約",
+    "fetched": "2026-12-14"
+   }
+  ],
+  "seen": "2026-12-14"
+ },
+ {
+  "season": 2026,
+  "person": "53155151",
+  "team": "carp",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/fa_filed.html",
+    "kind": "npb",
+    "title": "NPB 公示 フリーエージェント宣言選手（契約締結合意）",
+    "fetched": "2026-12-14"
+   }
+  ],
+  "date": "2026-12-14",
+  "id": "npb-2026-fa-move-53155151",
+  "type": "fa_move",
+  "toTeam": "hawks",
+  "seen": "2026-12-14"
  }
 ]
