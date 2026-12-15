@@ -12385,5 +12385,53 @@
   "type": "fa_move",
   "toTeam": "hawks",
   "seen": "2026-12-14"
+ },
+ {
+  "id": "npb-2026-posting-31035136-20261215",
+  "season": 2026,
+  "date": "2026-12-15",
+  "type": "posting",
+  "person": "31035136",
+  "team": "lions",
+  "pos": "投手",
+  "toOrg": {
+   "name": "トロント・ブルージェイズ",
+   "kind": "overseas"
+  },
+  "note": "ポスティングによる移籍",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手（ポスティングによる移籍）",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "npb-2026-posting-51355153-20261215",
+  "season": 2026,
+  "date": "2026-12-15",
+  "type": "posting",
+  "person": "51355153",
+  "team": "fighters",
+  "pos": "投手",
+  "toOrg": {
+   "name": "シカゴ・カブス",
+   "kind": "overseas"
+  },
+  "note": "ポスティングによる移籍",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_released.html",
+    "kind": "npb",
+    "title": "NPB 公示 自由契約選手（ポスティングによる移籍）",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
  }
 ]
