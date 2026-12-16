@@ -12433,5 +12433,276 @@
    }
   ],
   "seen": "2026-12-16"
+ },
+ {
+  "id": "npb-2026-activedraft-01105138-20261216",
+  "season": 2026,
+  "date": "2026-12-16",
+  "type": "active_draft",
+  "person": "01105138",
+  "team": "giants",
+  "toTeam": "carp",
+  "pos": "投手",
+  "note": "現役ドラフトに伴う契約譲渡",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_traded.html",
+    "kind": "npb",
+    "title": "NPB 公示 トレード",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "npb-2026-activedraft-01505155-20261216",
+  "season": 2026,
+  "date": "2026-12-16",
+  "type": "active_draft",
+  "person": "01505155",
+  "team": "fighters",
+  "toTeam": "hawks",
+  "pos": "内野手",
+  "note": "現役ドラフトに伴う契約譲渡",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_traded.html",
+    "kind": "npb",
+    "title": "NPB 公示 トレード",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "npb-2026-activedraft-11415159-20261216",
+  "season": 2026,
+  "date": "2026-12-16",
+  "type": "active_draft",
+  "person": "11415159",
+  "team": "tigers",
+  "toTeam": "lions",
+  "pos": "投手",
+  "note": "現役ドラフトに伴う契約譲渡",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_traded.html",
+    "kind": "npb",
+    "title": "NPB 公示 トレード",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "npb-2026-activedraft-11615157-20261216",
+  "season": 2026,
+  "date": "2026-12-16",
+  "type": "active_draft",
+  "person": "11615157",
+  "team": "swallows",
+  "toTeam": "marines",
+  "pos": "捕手",
+  "note": "現役ドラフトに伴う契約譲渡",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_traded.html",
+    "kind": "npb",
+    "title": "NPB 公示 トレード",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "npb-2026-activedraft-21325155-20261216",
+  "season": 2026,
+  "date": "2026-12-16",
+  "type": "active_draft",
+  "person": "21325155",
+  "team": "hawks",
+  "toTeam": "fighters",
+  "pos": "投手",
+  "note": "現役ドラフトに伴う契約譲渡",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_traded.html",
+    "kind": "npb",
+    "title": "NPB 公示 トレード",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "npb-2026-activedraft-31935139-20261216",
+  "season": 2026,
+  "date": "2026-12-16",
+  "type": "active_draft",
+  "person": "31935139",
+  "team": "baystars",
+  "toTeam": "swallows",
+  "pos": "外野手",
+  "note": "現役ドラフトに伴う契約譲渡",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_traded.html",
+    "kind": "npb",
+    "title": "NPB 公示 トレード",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "npb-2026-activedraft-41245157-20261216",
+  "season": 2026,
+  "date": "2026-12-16",
+  "type": "active_draft",
+  "person": "41245157",
+  "team": "dragons",
+  "toTeam": "buffaloes",
+  "pos": "投手",
+  "note": "現役ドラフトに伴う契約譲渡",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_traded.html",
+    "kind": "npb",
+    "title": "NPB 公示 トレード",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "npb-2026-activedraft-41645155-20261216",
+  "season": 2026,
+  "date": "2026-12-16",
+  "type": "active_draft",
+  "person": "41645155",
+  "team": "marines",
+  "toTeam": "baystars",
+  "pos": "投手",
+  "note": "現役ドラフトに伴う契約譲渡",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_traded.html",
+    "kind": "npb",
+    "title": "NPB 公示 トレード",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "npb-2026-activedraft-51055151-20261216",
+  "season": 2026,
+  "date": "2026-12-16",
+  "type": "active_draft",
+  "person": "51055151",
+  "team": "buffaloes",
+  "toTeam": "dragons",
+  "pos": "投手",
+  "note": "現役ドラフトに伴う契約譲渡",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_traded.html",
+    "kind": "npb",
+    "title": "NPB 公示 トレード",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "npb-2026-activedraft-51955155-20261216",
+  "season": 2026,
+  "date": "2026-12-16",
+  "type": "active_draft",
+  "person": "51955155",
+  "team": "eagles",
+  "toTeam": "giants",
+  "pos": "内野手",
+  "note": "現役ドラフトに伴う契約譲渡",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_traded.html",
+    "kind": "npb",
+    "title": "NPB 公示 トレード",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "npb-2026-activedraft-83385153-20261216",
+  "season": 2026,
+  "date": "2026-12-16",
+  "type": "active_draft",
+  "person": "83385153",
+  "team": "lions",
+  "toTeam": "tigers",
+  "pos": "内野手",
+  "note": "現役ドラフトに伴う契約譲渡",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_traded.html",
+    "kind": "npb",
+    "title": "NPB 公示 トレード",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "npb-2026-activedraft-91895157-20261216",
+  "season": 2026,
+  "date": "2026-12-16",
+  "type": "active_draft",
+  "person": "91895157",
+  "team": "carp",
+  "toTeam": "eagles",
+  "pos": "投手",
+  "note": "現役ドラフトに伴う契約譲渡",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/pn_traded.html",
+    "kind": "npb",
+    "title": "NPB 公示 トレード",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "seen": "2026-12-16"
+ },
+ {
+  "season": 2026,
+  "person": "11815130",
+  "team": "buffaloes",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/fa_filed.html",
+    "kind": "npb",
+    "title": "NPB 公示 フリーエージェント宣言選手（契約締結合意）",
+    "fetched": "2026-12-16"
+   }
+  ],
+  "date": "2026-12-16",
+  "id": "npb-2026-fa-move-11815130",
+  "type": "fa_move",
+  "toTeam": "baystars",
+  "seen": "2026-12-16"
  }
 ]
