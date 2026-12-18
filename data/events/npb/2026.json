@@ -12704,5 +12704,24 @@
   "type": "fa_move",
   "toTeam": "baystars",
   "seen": "2026-12-16"
+ },
+ {
+  "season": 2026,
+  "person": "11915134",
+  "team": "carp",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/fa_filed.html",
+    "kind": "npb",
+    "title": "NPB 公示 フリーエージェント宣言選手（契約締結合意）",
+    "fetched": "2026-12-18"
+   }
+  ],
+  "date": "2026-12-17",
+  "id": "npb-2026-fa-move-11915134",
+  "type": "fa_move",
+  "toTeam": "marines",
+  "seen": "2026-12-18"
  }
 ]
