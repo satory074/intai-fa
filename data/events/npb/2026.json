@@ -5359,6 +5359,27 @@
   ]
  },
  {
+  "season": 2026,
+  "person": "71075130",
+  "team": "lions",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/fa_filed.html",
+    "kind": "npb",
+    "title": "NPB 公示 フリーエージェント宣言選手（契約締結合意）",
+    "fetched": "2026-12-19"
+   }
+  ],
+  "id": "npb-2026-fa-move-71075130",
+  "type": "fa_move",
+  "toOrg": {
+   "name": "アリゾナ・ダイヤモンドバックス",
+   "kind": "overseas"
+  },
+  "seen": "2026-12-19"
+ },
+ {
   "id": "npb-2026-facompensation-91095157-20260130",
   "season": 2026,
   "date": "2026-01-30",
@@ -12723,5 +12744,24 @@
   "type": "fa_move",
   "toTeam": "marines",
   "seen": "2026-12-18"
+ },
+ {
+  "season": 2026,
+  "person": "71375138",
+  "team": "eagles",
+  "status": "npb_official",
+  "sources": [
+   {
+    "url": "https://npb.jp/announcement/2026/fa_filed.html",
+    "kind": "npb",
+    "title": "NPB 公示 フリーエージェント宣言選手（契約締結合意）",
+    "fetched": "2026-12-19"
+   }
+  ],
+  "date": "2026-12-18",
+  "id": "npb-2026-fa-move-71375138",
+  "type": "fa_move",
+  "toTeam": "carp",
+  "seen": "2026-12-19"
  }
 ]
