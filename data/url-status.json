@@ -66,7 +66,13 @@
    "8e5a40bbf8d0": true,
    "990c9ece2b28": true,
    "0f34e6d25d08": true,
-   "ae56e3114f7c": true
+   "ae56e3114f7c": true,
+   "0179e3a212c5": true,
+   "f71f2a6b7752": true,
+   "a599336d8dc6": true,
+   "4d4dc354701d": true,
+   "337fc6c7d01a": true,
+   "2f70d4ce52fd": true
   }
  },
  "https://www.softbankhawks.co.jp/news/detail/202601104937.html": {
@@ -74,7 +80,8 @@
   "checked": "2026-12-21",
   "quotes": {
    "d10fcef7088c": true,
-   "4ff9e96ffb9a": true
+   "4ff9e96ffb9a": true,
+   "c9779ac90bbc": true
   }
  },
  "https://www.seibulions.jp/news/detail/202600738925.html": {
@@ -120,7 +127,8 @@
   "status": 200,
   "checked": "2026-12-21",
   "quotes": {
-   "287441463a25": true
+   "287441463a25": true,
+   "0f442c666cd4": true
   }
  },
  "https://www.rakuteneagles.jp/news/detail/202601196664.html": {
@@ -128,7 +136,11 @@
   "checked": "2026-12-21",
   "quotes": {
    "964e92b345a2": true,
-   "d8e771f0d7c3": true
+   "d8e771f0d7c3": true,
+   "744e8c343887": true,
+   "7e88ef084377": true,
+   "ec85129d4e4d": true,
+   "1b02cfca7d96": true
   }
  },
  "https://www.buffaloes.co.jp/news/detail/202600808628.html": {
@@ -138,7 +150,9 @@
    "421d5a3a5c30": true,
    "f6d3ee44b755": true,
    "77a8b6e76d75": true,
-   "5c8db9c0a6b2": true
+   "5c8db9c0a6b2": true,
+   "061976bac057": true,
+   "e9a9f2d52f5b": true
   }
  },
  "https://www.yakult-swallows.co.jp/news/detail/32742": {
@@ -146,14 +160,20 @@
   "checked": "2026-12-21",
   "quotes": {
    "6212f4b22fca": true,
-   "a3f9f9f3c15e": true
+   "a3f9f9f3c15e": true,
+   "f8f5b583cab8": true
   }
  },
  "https://www.yakult-swallows.co.jp/news/detail/32643": {
   "status": 200,
   "checked": "2026-12-21",
   "quotes": {
-   "98754bf03ba5": true
+   "98754bf03ba5": true,
+   "823ccfe7d990": true,
+   "1ef72e4057b6": true,
+   "20d84af4b403": true,
+   "987cb76f914b": true,
+   "0a67f45a6e57": true
   }
  },
  "https://dragons.jp/news/2026/26092901.php": {
@@ -184,7 +204,13 @@
    "6d82bc22124c": true,
    "8daed22154dc": true,
    "224c8a4b3244": true,
-   "be4dfb944273": true
+   "be4dfb944273": true,
+   "782cb7f46a6c": true,
+   "0aa3d9f1352f": true,
+   "46ccc8aa9f45": true,
+   "bbf0aa90be87": true,
+   "8d8843b9876e": true,
+   "e68224fdc63a": true
   }
  },
  "https://www.baystars.co.jp/news/2026/11/1105_05.php": {
@@ -478,6 +504,546 @@
   "checked": "2026-12-21",
   "quotes": {
    "72202cb2c48a": true
+  }
+ },
+ "https://dragons.jp/news/2026/26093001.php": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "1862e6fdabed": true
+  }
+ },
+ "https://dragons.jp/news/2026/26100101.php": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "7569a613d402": true
+  }
+ },
+ "https://dragons.jp/news/2026/26102501.php": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "5f521dfbcbcd": true
+  }
+ },
+ "https://dragons.jp/news/2026/26103001.php": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "d5e2ca769c11": true
+  }
+ },
+ "https://www.baystars.co.jp/news/2026/09/0930_01.php": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "9f25cf0c2d95": true,
+   "ec331d9463ea": true,
+   "f87dd758f2f8": true,
+   "311ea19e313a": true,
+   "866e2ba6c0e8": true
+  }
+ },
+ "https://www.baystars.co.jp/news/2026/09/0930_03.php": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "543290abf5ef": true
+  }
+ },
+ "https://www.baystars.co.jp/news/2026/10/1006_03.php": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "dcb15d384092": true
+  }
+ },
+ "https://www.baystars.co.jp/news/2026/12/1210_06.php": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "528b47deea7e": true
+  }
+ },
+ "https://www.baystars.co.jp/news/2026/12/1216_03.php": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "d61b5937ec30": true
+  }
+ },
+ "https://www.baystars.co.jp/news/2026/12/1202_01.php": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "8be41eb4ecdf": true
+  }
+ },
+ "https://www.baystars.co.jp/news/2026/12/1216_02.php": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "baee65e5baee": true
+  }
+ },
+ "https://www.yakult-swallows.co.jp/news/detail/32692": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "5caab36c6098": true,
+   "a79b995691f8": true,
+   "971db8fe8bb7": true
+  }
+ },
+ "https://www.yakult-swallows.co.jp/news/detail/32556": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "ea744cfa3f2d": true
+  }
+ },
+ "https://www.yakult-swallows.co.jp/news/detail/32696": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "624e7cd54ef6": true
+  }
+ },
+ "https://www.yakult-swallows.co.jp/news/detail/32735": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "20b17a5906e3": true,
+   "20e7f89829ef": true,
+   "2bfd3d5f8641": true,
+   "36b11ea637bb": true,
+   "4c5cb5559eb3": true
+  }
+ },
+ "https://hanshintigers.jp/news/topics/info_11327.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "e6d5aaea35f3": true
+  }
+ },
+ "https://hanshintigers.jp/news/topics/info_11341.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "e4369e148995": true
+  }
+ },
+ "https://hanshintigers.jp/news/topics/info_11416.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "c913e89d79dd": true
+  }
+ },
+ "https://hanshintigers.jp/news/topics/info_11429.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "8539a1c5b518": true
+  }
+ },
+ "https://hanshintigers.jp/news/topics/info_11482.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "54dc895c8de6": true
+  }
+ },
+ "https://hanshintigers.jp/news/topics/info_11486.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "9bae0510cb60": true
+  }
+ },
+ "https://hanshintigers.jp/news/topics/info_11485.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "9fc489799efc": true
+  }
+ },
+ "https://www.softbankhawks.co.jp/news/detail/202601117499.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "fbaa60d60f35": true
+  }
+ },
+ "https://www.softbankhawks.co.jp/news/detail/20261206_002.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "2955acd4f985": true,
+   "be56a111bc0b": true,
+   "6ea6125744d3": true,
+   "22bc59189580": true
+  }
+ },
+ "https://www.softbankhawks.co.jp/news/detail/202601045876.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "38a59e773e64": true
+  }
+ },
+ "https://dragons.jp/news/2026/26112001.php": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "7ca6644db2ba": true
+  }
+ },
+ "https://www.softbankhawks.co.jp/news/detail/202601119777.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "ef9c0d14b1c9": true
+  }
+ },
+ "https://www.softbankhawks.co.jp/news/detail/202601124173.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "0402d72cbea7": true
+  }
+ },
+ "https://www.seibulions.jp/news/detail/202602111022.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "e5a87c0d4118": true,
+   "55cc78207a41": true,
+   "89b51b985132": true,
+   "839e50ec80e1": true,
+   "5bae736e714f": true,
+   "f9431b352115": true,
+   "56f14ba33e16": true,
+   "00fd7b2f8468": true
+  }
+ },
+ "https://www.seibulions.jp/news/detail/202601135516.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "b89d90ff56c4": true
+  }
+ },
+ "https://www.fighters.co.jp/news/detail/202600961159.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "6e50d96f82ef": true
+  }
+ },
+ "https://www.fighters.co.jp/news/detail/202600944708.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "5f2e49db9bba": true
+  }
+ },
+ "https://www.fighters.co.jp/news/detail/202600961663.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "37798c610539": true
+  }
+ },
+ "https://news.fighters.co.jp/news/117/": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "1978c9fee56a": true
+  }
+ },
+ "https://news.fighters.co.jp/news/101/": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "1c6ab45d9e4d": true
+  }
+ },
+ "https://www.marines.co.jp/news/detail/202600942584.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "ecb7ec1e29c7": true
+  }
+ },
+ "https://www.marines.co.jp/news/detail/202600947760.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "a6ab8da46984": true
+  }
+ },
+ "https://www.marines.co.jp/news/detail/202600938267.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "866d96ee94a4": true
+  }
+ },
+ "https://www.marines.co.jp/news/detail/202600893548.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "6d7e95726cb4": true
+  }
+ },
+ "https://www.marines.co.jp/news/detail/202600921058.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "8d161f22f996": true
+  }
+ },
+ "https://www.baystars.co.jp/news/2026/11/1118_02.php": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "5f32c79d57fa": true
+  }
+ },
+ "https://www.marines.co.jp/news/detail/20261204-06.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "a3460329fbfd": true
+  }
+ },
+ "https://www.rakuteneagles.jp/news/detail/202601206875.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "7d7655253065": true
+  }
+ },
+ "https://www.rakuteneagles.jp/news/detail/202601199593.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "b6a7e1c39971": true
+  }
+ },
+ "https://www.rakuteneagles.jp/news/detail/202601195444.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "5a5ae1b427f5": true
+  }
+ },
+ "https://www.rakuteneagles.jp/news/detail/2026a1124002.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "d7a6c6d01699": true
+  }
+ },
+ "https://www.rakuteneagles.jp/news/detail/2026a1122001.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "a3b1c0244750": true
+  }
+ },
+ "https://www.rakuteneagles.jp/news/detail/2026a1118005.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "b9a3b9502a73": true
+  }
+ },
+ "https://www.rakuteneagles.jp/news/detail/202601216132.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "f94af07d1ecd": true
+  }
+ },
+ "https://www.buffaloes.co.jp/news/detail/202600815524.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "9f844349e1e5": true
+  }
+ },
+ "https://www.buffaloes.co.jp/news/detail/202600817025.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "e38beaac51f6": true,
+   "905745b1b63c": true
+  }
+ },
+ "https://www.buffaloes.co.jp/news/detail/20260a120401.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "bc075c585399": true
+  }
+ },
+ "https://www.buffaloes.co.jp/news/detail/202600779720.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "62a12ae2e0c2": true
+  }
+ },
+ "https://www.buffaloes.co.jp/news/detail/202600805219.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "6446cc1b9204": true
+  }
+ },
+ "https://www.buffaloes.co.jp/news/detail/202600805215.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "0e9095434017": true
+  }
+ },
+ "https://www.buffaloes.co.jp/news/detail/202600815117.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "ab29253cb5e3": true
+  }
+ },
+ "https://www.buffaloes.co.jp/team/contract/": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "e14f0cbdb260": true,
+   "ee4bdff858a9": true,
+   "2a2df88708cf": true,
+   "9f34702f2cd1": true,
+   "75753351f2e4": true,
+   "d253ffcaf288": true,
+   "285493266910": true
+  }
+ },
+ "https://www.buffaloes.co.jp/news/detail/202600817009.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "2860168dbbba": true
+  }
+ },
+ "https://www.seibulions.jp/news/detail/202601687981.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "4f7c22d2c67c": true
+  }
+ },
+ "https://www.seibulions.jp/news/detail/202601040418.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "b6541e6d150f": true,
+   "807b94045c6e": true,
+   "78edc760edbb": true
+  }
+ },
+ "https://www.seibulions.jp/news/detail/202602104017.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "92b7713edf22": true
+  }
+ },
+ "https://www.seibulions.jp/news/detail/202601448247.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "6f3967a4f207": true
+  }
+ },
+ "https://www.seibulions.jp/news/detail/202602116046.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "2e0edf9806b9": true
+  }
+ },
+ "https://www.rakuteneagles.jp/news/detail/2026a1118008.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "5997e4ed216c": true,
+   "ea82a0fe847a": true,
+   "fb38d9621d2b": true,
+   "f2341d13df68": true
+  }
+ },
+ "https://www.rakuteneagles.jp/news/detail/2026a1130004.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "42bfb20ab484": true
+  }
+ },
+ "https://www.rakuteneagles.jp/news/detail/2026a1118006.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "27dad7554333": true
+  }
+ },
+ "https://www.buffaloes.co.jp/news/detail/202600814160.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "f7bcd3f3ea46": true,
+   "19293afd2b8d": true,
+   "696dd67f1970": true,
+   "2f7cc13bb65f": true,
+   "266f44e5e34e": true
+  }
+ },
+ "https://www.buffaloes.co.jp/news/detail/20260a120104.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "890900686355": true
+  }
+ },
+ "https://www.buffaloes.co.jp/news/detail/20260a120703.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "5763b13636e5": true
+  }
+ },
+ "https://www.marines.co.jp/news/detail/20261118-04.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "87002708b5cf": true
+  }
+ },
+ "https://www.marines.co.jp/news/detail/20261120-06.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "d2b7377d3159": true
+  }
+ },
+ "https://www.marines.co.jp/news/detail/20261119-02.html": {
+  "status": 200,
+  "checked": "2026-12-21",
+  "quotes": {
+   "a2d67f894f28": true
   }
  }
 }

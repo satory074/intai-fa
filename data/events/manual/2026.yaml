@@ -777,3 +777,2358 @@
       title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
       quote: "横浜DeNAベイスターズは、清水麻成選手、森下瑠大選手、益子京右選手、東妻純平選手、上甲凌大選手と、2027年シーズンにおいて育成選手契約を結ぶこととなりましたので、お知らせいたします。"
       fetched: "2026-11-24"
+
+# 2026-12-21 球団発表から（12/2 の保留されない選手・10/30 の育成選手の自由契約の理由と、その後）
+- id: d-2026-release-61265159   # 辻本 倫太郎
+  season: 2026
+  date: "2026-09-30"
+  type: release
+  person: "61265159"
+  team: dragons
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26093001.php
+      kind: club
+      title: 中日ドラゴンズ公式「来季の契約について」
+      quote: "当球団は、本日(9月30日)、辻本倫太郎選手、ブライト健太選手の2選手へ来季の契約を結ばないことを通告しました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-71875155   # ブライト 健太
+  season: 2026
+  date: "2026-09-30"
+  type: release
+  person: "71875155"
+  team: dragons
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26093001.php
+      kind: club
+      title: 中日ドラゴンズ公式「来季の契約について」
+      quote: "当球団は、本日(9月30日)、辻本倫太郎選手、ブライト健太選手の2選手へ来季の契約を結ばないことを通告しました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-91095138   # 知野 直人
+  season: 2026
+  date: "2026-10-01"
+  type: release
+  person: "91095138"
+  team: dragons
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26100101.php
+      kind: club
+      title: 中日ドラゴンズ公式「来季の契約について」
+      quote: "当球団は、本日（10月1日）、知野直人選手へ来季の契約を結ばないことを通告しました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-41645132   # 福 敬登
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "41645132"
+  team: dragons
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26092901.php
+      kind: club
+      title: 中日ドラゴンズ公式「来季の契約について」
+      quote: "当球団は、本日(29日) 福敬登投手、三浦瑞樹投手、土生翔太投手、尾田剛樹選手、川上理偉選手、津田啓史選手、以上の6選手へ来季の契約を結ばないことを通告しました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-23125155   # 三浦 瑞樹
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "23125155"
+  team: dragons
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26092901.php
+      kind: club
+      title: 中日ドラゴンズ公式「来季の契約について」
+      quote: "当球団は、本日(29日) 福敬登投手、三浦瑞樹投手、土生翔太投手、尾田剛樹選手、川上理偉選手、津田啓史選手、以上の6選手へ来季の契約を結ばないことを通告しました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-71575159   # 尾田 剛樹
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "71575159"
+  team: dragons
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26092901.php
+      kind: club
+      title: 中日ドラゴンズ公式「来季の契約について」
+      quote: "当球団は、本日(29日) 福敬登投手、三浦瑞樹投手、土生翔太投手、尾田剛樹選手、川上理偉選手、津田啓史選手、以上の6選手へ来季の契約を結ばないことを通告しました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-61365132   # 宇佐見 真吾
+  season: 2026
+  date: "2026-10-25"
+  type: release
+  person: "61365132"
+  team: dragons
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26102501.php
+      kind: club
+      title: 中日ドラゴンズ公式「来季の契約について」
+      quote: "当球団は本日（25日）、宇佐見 真吾、川越 誠司の2選手へ来季の契約を結ばないことを通告しました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-81585132   # 川越 誠司
+  season: 2026
+  date: "2026-10-25"
+  type: release
+  person: "81585132"
+  team: dragons
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26102501.php
+      kind: club
+      title: 中日ドラゴンズ公式「来季の契約について」
+      quote: "当球団は本日（25日）、宇佐見 真吾、川越 誠司の2選手へ来季の契約を結ばないことを通告しました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-73175153   # 松木平 優太
+  season: 2026
+  date: "2026-10-30"
+  type: release
+  person: "73175153"
+  team: dragons
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26103001.php
+      kind: club
+      title: 中日ドラゴンズ公式「来季の契約について」
+      quote: "当球団は、松木平優太、福田幸之介、有馬惠叶、牧野憲伸の4選手へ来季の契約を結ばないことを通告しました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-31835159   # 福田 幸之介
+  season: 2026
+  date: "2026-10-30"
+  type: release
+  person: "31835159"
+  team: dragons
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26103001.php
+      kind: club
+      title: 中日ドラゴンズ公式「来季の契約について」
+      quote: "当球団は、松木平優太、福田幸之介、有馬惠叶、牧野憲伸の4選手へ来季の契約を結ばないことを通告しました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-91195150   # 有馬 惠叶
+  season: 2026
+  date: "2026-10-30"
+  type: release
+  person: "91195150"
+  team: dragons
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26103001.php
+      kind: club
+      title: 中日ドラゴンズ公式「来季の契約について」
+      quote: "当球団は、松木平優太、福田幸之介、有馬惠叶、牧野憲伸の4選手へ来季の契約を結ばないことを通告しました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-37035159   # 牧野 憲伸
+  season: 2026
+  date: "2026-10-30"
+  type: release
+  person: "37035159"
+  team: dragons
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26103001.php
+      kind: club
+      title: 中日ドラゴンズ公式「来季の契約について」
+      quote: "当球団は、松木平優太、福田幸之介、有馬惠叶、牧野憲伸の4選手へ来季の契約を結ばないことを通告しました。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-73175153   # 松木平 優太
+  season: 2026
+  date: "2026-11-19"
+  type: sign
+  person: "73175153"
+  team: dragons
+  toTeam: dragons
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26111901.php
+      kind: club
+      title: 中日ドラゴンズ公式「契約更改のお知らせ」
+      quote: "本日（19日）の交渉で、根尾昂、梅津晃大、牧野憲伸、松木平優太、山浅龍之介、森山暁生、福田幸之介、有馬惠叶の8選手は契約更改しました。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-31835159   # 福田 幸之介
+  season: 2026
+  date: "2026-11-19"
+  type: sign
+  person: "31835159"
+  team: dragons
+  toTeam: dragons
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26111901.php
+      kind: club
+      title: 中日ドラゴンズ公式「契約更改のお知らせ」
+      quote: "本日（19日）の交渉で、根尾昂、梅津晃大、牧野憲伸、松木平優太、山浅龍之介、森山暁生、福田幸之介、有馬惠叶の8選手は契約更改しました。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-91195150   # 有馬 惠叶
+  season: 2026
+  date: "2026-11-19"
+  type: sign
+  person: "91195150"
+  team: dragons
+  toTeam: dragons
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26111901.php
+      kind: club
+      title: 中日ドラゴンズ公式「契約更改のお知らせ」
+      quote: "本日（19日）の交渉で、根尾昂、梅津晃大、牧野憲伸、松木平優太、山浅龍之介、森山暁生、福田幸之介、有馬惠叶の8選手は契約更改しました。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-37035159   # 牧野 憲伸
+  season: 2026
+  date: "2026-11-19"
+  type: sign
+  person: "37035159"
+  team: dragons
+  toTeam: dragons
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26111901.php
+      kind: club
+      title: 中日ドラゴンズ公式「契約更改のお知らせ」
+      quote: "本日（19日）の交渉で、根尾昂、梅津晃大、牧野憲伸、松木平優太、山浅龍之介、森山暁生、福田幸之介、有馬惠叶の8選手は契約更改しました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-31935155   # 小園 健太
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "31935155"
+  team: baystars
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/09/0929_03.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、以下の選手について、2027年シーズンの契約を結ばない旨を通知いたしましたので、お知らせいたします。 … 小園 健太"
+      fetched: "2026-12-21"
+- id: d-2026-release-41045137   # 藤浪 晋太郎
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "41045137"
+  team: baystars
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/09/0929_03.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、以下の選手について、2027年シーズンの契約を結ばない旨を通知いたしましたので、お知らせいたします。 … 藤浪 晋太郎"
+      fetched: "2026-12-21"
+- id: d-2026-release-71975134   # 佐々木 千隼
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "71975134"
+  team: baystars
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/09/0929_03.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、以下の選手について、2027年シーズンの契約を結ばない旨を通知いたしましたので、お知らせいたします。 … 佐々木 千隼"
+      fetched: "2026-12-21"
+- id: d-2026-release-21425153   # 中川 颯
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "21425153"
+  team: baystars
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/09/0929_03.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、以下の選手について、2027年シーズンの契約を結ばない旨を通知いたしましたので、お知らせいたします。 … 中川 颯"
+      fetched: "2026-12-21"
+- id: d-2026-release-71875134   # 堀岡 隼人
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "71875134"
+  team: baystars
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/09/0929_03.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、以下の選手について、2027年シーズンの契約を結ばない旨を通知いたしましたので、お知らせいたします。 … 堀岡 隼人"
+      fetched: "2026-12-21"
+- id: d-2026-release-31335159   # 井上 絢登
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "31335159"
+  team: baystars
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/09/0929_03.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、以下の選手について、2027年シーズンの契約を結ばない旨を通知いたしましたので、お知らせいたします。 … 井上 絢登"
+      fetched: "2026-12-21"
+- id: d-2026-release-01305138   # 大貫 晋一
+  season: 2026
+  date: "2026-09-30"
+  type: release
+  person: "01305138"
+  team: baystars
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/09/0930_01.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、以下の選手について、2027年シーズンの支配下選手契約を結ばない旨を通知いたしましたので、お知らせいたします。 … 大貫 晋一"
+      fetched: "2026-12-21"
+- id: d-2026-release-31635157   # 橋本 達弥
+  season: 2026
+  date: "2026-09-30"
+  type: release
+  person: "31635157"
+  team: baystars
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/09/0930_01.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、以下の選手について、2027年シーズンの支配下選手契約を結ばない旨を通知いたしましたので、お知らせいたします。 … 橋本 達弥"
+      fetched: "2026-12-21"
+- id: d-2026-release-91695138   # 益子 京右
+  season: 2026
+  date: "2026-09-30"
+  type: release
+  person: "91695138"
+  team: baystars
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/09/0930_01.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、以下の選手について、2027年シーズンの支配下選手契約を結ばない旨を通知いたしましたので、お知らせいたします。 … 益子 京右"
+      fetched: "2026-12-21"
+- id: d-2026-release-51155151   # 東妻 純平
+  season: 2026
+  date: "2026-09-30"
+  type: release
+  person: "51155151"
+  team: baystars
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/09/0930_01.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、以下の選手について、2027年シーズンの支配下選手契約を結ばない旨を通知いたしましたので、お知らせいたします。 … 東妻 純平"
+      fetched: "2026-12-21"
+- id: d-2026-release-71675157   # 濱 将乃介
+  season: 2026
+  date: "2026-09-30"
+  type: release
+  person: "71675157"
+  team: baystars
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/09/0930_01.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、以下の選手について、2027年シーズンの支配下選手契約を結ばない旨を通知いたしましたので、お知らせいたします。 … 濱 将乃介"
+      fetched: "2026-12-21"
+- id: d-2026-retire-21425153   # 中川 颯
+  season: 2026
+  date: "2026-09-30"
+  type: retire
+  person: "21425153"
+  team: baystars
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/09/0930_03.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「中川颯選手 引退のお知らせ」
+      quote: "中川颯選手が現役を引退することになりましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-retire-93195153   # 松本 隆之介
+  season: 2026
+  date: "2026-10-06"
+  type: retire
+  person: "93195153"
+  team: baystars
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/10/1006_03.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「松本隆之介選手 引退のお知らせ」
+      quote: "松本隆之介選手が現役を引退することになりましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-91695138   # 益子 京右
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "91695138"
+  team: baystars
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/11/1118_03.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、清水麻成選手、森下瑠大選手、益子京右選手、東妻純平選手、上甲凌大選手と、2027年シーズンにおいて育成選手契約を結ぶこととなりましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-51155151   # 東妻 純平
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "51155151"
+  team: baystars
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/11/1118_03.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、清水麻成選手、森下瑠大選手、益子京右選手、東妻純平選手、上甲凌大選手と、2027年シーズンにおいて育成選手契約を結ぶこととなりましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-31635157   # 橋本 達弥
+  season: 2026
+  date: "2026-12-10"
+  type: ikusei_recontract
+  person: "31635157"
+  team: baystars
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/12/1210_06.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、橋本達弥選手と、2027年シーズンにおいて育成選手契約を結ぶこととなりましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-01305138   # 大貫 晋一
+  season: 2026
+  date: "2026-12-16"
+  type: ikusei_recontract
+  person: "01305138"
+  team: baystars
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/12/1216_03.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、大貫晋一選手と、2027年シーズンにおいて育成選手契約を結ぶこととなりましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-53955152   # Ｊ．ルイーズ
+  season: 2026
+  date: "2026-12-02"
+  type: release
+  person: "53955152"
+  team: baystars
+  note: 保留名簿に記載せず
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/12/1202_01.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「選手契約について」
+      quote: "横浜DeNAベイスターズは、契約満了に伴い、本日12月2日(水)にホセ・ルイーズ選手、ハンセル・マルセリーノ選手を2027年度契約保留選手名簿に記載しませんでしたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-33235155   # Ｈ．マルセリーノ
+  season: 2026
+  date: "2026-12-02"
+  type: release
+  person: "33235155"
+  team: baystars
+  note: 保留名簿に記載せず
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/12/1202_01.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「選手契約について」
+      quote: "横浜DeNAベイスターズは、契約満了に伴い、本日12月2日(水)にホセ・ルイーズ選手、ハンセル・マルセリーノ選手を2027年度契約保留選手名簿に記載しませんでしたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-83385152   # Ａ．コックス
+  season: 2026
+  date: "2026-12-16"
+  type: ikusei_recontract
+  person: "83385152"
+  team: baystars
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/12/1216_02.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン選手契約について」
+      quote: "横浜DeNAベイスターズは、オースティン・コックス選手と、2027年シーズンの育成選手契約を結ぶことで合意いたしましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-61265138   # 沼田 翔平
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "61265138"
+  team: swallows
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32643
+      kind: club
+      title: 東京ヤクルトスワローズ公式「来季の契約について」
+      quote: "9月29日（火）、以下の6選手に対し、来季の契約を行わない旨を通告いたしましたので、お知らせいたします。 … 71 沼田 翔平 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-41945139   # 田口 麗斗
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "41945139"
+  team: swallows
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32643
+      kind: club
+      title: 東京ヤクルトスワローズ公式「来季の契約について」
+      quote: "9月29日（火）、以下の6選手に対し、来季の契約を行わない旨を通告いたしましたので、お知らせいたします。 … 34 田口 麗斗 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-71175132   # 青柳 晃洋
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "71175132"
+  team: swallows
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32643
+      kind: club
+      title: 東京ヤクルトスワローズ公式「来季の契約について」
+      quote: "9月29日（火）、以下の6選手に対し、来季の契約を行わない旨を通告いたしましたので、お知らせいたします。 … 99 青柳 晃洋 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-11615134   # 長谷川 宙輝
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "11615134"
+  team: swallows
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32643
+      kind: club
+      title: 東京ヤクルトスワローズ公式「来季の契約について」
+      quote: "9月29日（火）、以下の6選手に対し、来季の契約を行わない旨を通告いたしましたので、お知らせいたします。 … 53 長谷川 宙輝 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-21825138   # 山野辺 翔
+  season: 2026
+  date: "2026-09-29"
+  type: release
+  person: "21825138"
+  team: swallows
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32643
+      kind: club
+      title: 東京ヤクルトスワローズ公式「来季の契約について」
+      quote: "9月29日（火）、以下の6選手に対し、来季の契約を行わない旨を通告いたしましたので、お知らせいたします。 … 37 山野辺 翔 選手"
+      fetched: "2026-12-21"
+- id: d-2026-release-01705132   # 小澤 怜史
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "01705132"
+  team: swallows
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32692
+      kind: club
+      title: 東京ヤクルトスワローズ公式「来季の契約について」
+      quote: "10月26日（月）、以下の3選手に対し、来季の契約を行わない旨を通告いたしましたので、お知らせいたします。 … 45 小澤 怜史 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-61865132   # 茂木 栄五郎
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "61865132"
+  team: swallows
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32692
+      kind: club
+      title: 東京ヤクルトスワローズ公式「来季の契約について」
+      quote: "10月26日（月）、以下の3選手に対し、来季の契約を行わない旨を通告いたしましたので、お知らせいたします。 … 8 茂木 栄五郎 選手"
+      fetched: "2026-12-21"
+- id: d-2026-release-01505157   # 北村 恵吾
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "01505157"
+  team: swallows
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32692
+      kind: club
+      title: 東京ヤクルトスワローズ公式「来季の契約について」
+      quote: "10月26日（月）、以下の3選手に対し、来季の契約を行わない旨を通告いたしましたので、お知らせいたします。 … 50 北村 恵吾 選手"
+      fetched: "2026-12-21"
+- id: d-2026-retire-11315115   # 石川 雅規
+  season: 2026
+  date: "2026-09-02"
+  type: retire
+  person: "11315115"
+  team: swallows
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32556
+      kind: club
+      title: 東京ヤクルトスワローズ公式「石川雅規投手が引退会見」
+      quote: "9月2日（水）、今シーズン現役を引退することとなりました、石川雅規投手の引退会見を行いました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-81785157   # 坂本 拓己
+  season: 2026
+  date: "2026-10-29"
+  type: release
+  person: "81785157"
+  team: swallows
+  note: 自由契約
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32696
+      kind: club
+      title: 東京ヤクルトスワローズ公式「来季の契約について」
+      quote: "10月29日（木）、以下の8選手に対し、自由契約とする旨を通告いたしましたので、お知らせいたします。 … 56 坂本 拓己 投手"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-91295155   # 竹山 日向
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "91295155"
+  team: swallows
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32735
+      kind: club
+      title: 東京ヤクルトスワローズ公式「契約更改について」
+      quote: "11月18日（水）、下記の選手と契約更改を行いましたので、お知らせいたします。 … 竹山 日向　投手　（育成再契約）"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-53255159   # 翔聖
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "53255159"
+  team: swallows
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32735
+      kind: club
+      title: 東京ヤクルトスワローズ公式「契約更改について」
+      quote: "11月18日（水）、下記の選手と契約更改を行いましたので、お知らせいたします。 … 翔聖　投手　（育成再契約）"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-71575151   # 遠藤 成
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "71575151"
+  team: swallows
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32735
+      kind: club
+      title: 東京ヤクルトスワローズ公式「契約更改について」
+      quote: "11月18日（水）、下記の選手と契約更改を行いましたので、お知らせいたします。 … 遠藤 成　選手　（育成再契約）"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-81085159   # 髙野 颯太
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "81085159"
+  team: swallows
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32735
+      kind: club
+      title: 東京ヤクルトスワローズ公式「契約更改について」
+      quote: "11月18日（水）、下記の選手と契約更改を行いましたので、お知らせいたします。 … 髙野 颯太　選手　（育成再契約）"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-81785157   # 坂本 拓己
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "81785157"
+  team: swallows
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32735
+      kind: club
+      title: 東京ヤクルトスワローズ公式「契約更改について」
+      quote: "11月18日（水）、下記の選手と契約更改を行いましたので、お知らせいたします。 … 坂本 拓己　投手　（育成契約・背番号019）"
+      fetched: "2026-12-21"
+- id: d-2026-release-91995136   # 島田 海吏
+  season: 2026
+  date: "2026-10-19"
+  type: release
+  person: "91995136"
+  team: tigers
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://hanshintigers.jp/news/topics/info_11327.html
+      kind: club
+      title: 阪神タイガース公式「来季の選手契約について」
+      quote: "島田海吏選手、豊田寛選手に対して、来季の契約を結ばないことを伝えましたのでお知らせします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-31435155   # 豊田 寛
+  season: 2026
+  date: "2026-10-19"
+  type: release
+  person: "31435155"
+  team: tigers
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://hanshintigers.jp/news/topics/info_11327.html
+      kind: club
+      title: 阪神タイガース公式「来季の選手契約について」
+      quote: "島田海吏選手、豊田寛選手に対して、来季の契約を結ばないことを伝えましたのでお知らせします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-91495134   # 長坂 拳弥
+  season: 2026
+  date: "2026-10-23"
+  type: release
+  person: "91495134"
+  team: tigers
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://hanshintigers.jp/news/topics/info_11341.html
+      kind: club
+      title: 阪神タイガース公式「来季の選手契約について」
+      quote: "長坂拳弥選手に対して、来季の契約を結ばないことを伝えましたのでお知らせします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-31635134   # 畠 世周
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "31635134"
+  team: tigers
+  status: auto_unverified
+  sources:
+    - url: https://hanshintigers.jp/news/topics/info_11416.html
+      kind: club
+      title: 阪神タイガース公式「育成選手契約について」
+      quote: "畠世周選手、湯浅京己選手、岡留英貴選手、椎葉剛選手、山田脩也選手との育成選手契約の交渉を行い、合意に達しましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-41845138   # 湯浅 京己
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "41845138"
+  team: tigers
+  status: auto_unverified
+  sources:
+    - url: https://hanshintigers.jp/news/topics/info_11416.html
+      kind: club
+      title: 阪神タイガース公式「育成選手契約について」
+      quote: "畠世周選手、湯浅京己選手、岡留英貴選手、椎葉剛選手、山田脩也選手との育成選手契約の交渉を行い、合意に達しましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-11515155   # 岡留 英貴
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "11515155"
+  team: tigers
+  status: auto_unverified
+  sources:
+    - url: https://hanshintigers.jp/news/topics/info_11416.html
+      kind: club
+      title: 阪神タイガース公式「育成選手契約について」
+      quote: "畠世周選手、湯浅京己選手、岡留英貴選手、椎葉剛選手、山田脩也選手との育成選手契約の交渉を行い、合意に達しましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-21925159   # 椎葉 剛
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "21925159"
+  team: tigers
+  status: auto_unverified
+  sources:
+    - url: https://hanshintigers.jp/news/topics/info_11416.html
+      kind: club
+      title: 阪神タイガース公式「育成選手契約について」
+      quote: "畠世周選手、湯浅京己選手、岡留英貴選手、椎葉剛選手、山田脩也選手との育成選手契約の交渉を行い、合意に達しましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-63365159   # 山田 脩也
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "63365159"
+  team: tigers
+  status: auto_unverified
+  sources:
+    - url: https://hanshintigers.jp/news/topics/info_11416.html
+      kind: club
+      title: 阪神タイガース公式「育成選手契約について」
+      quote: "畠世周選手、湯浅京己選手、岡留英貴選手、椎葉剛選手、山田脩也選手との育成選手契約の交渉を行い、合意に達しましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-91095150   # 佐野 大陽
+  season: 2026
+  date: "2026-11-20"
+  type: ikusei_recontract
+  person: "91095150"
+  team: tigers
+  status: auto_unverified
+  sources:
+    - url: https://hanshintigers.jp/news/topics/info_11429.html
+      kind: club
+      title: 阪神タイガース公式「育成選手契約について」
+      quote: "佐野大陽選手、町田隼乙選手との育成選手契約の交渉を行い、合意に達しましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-41845150   # 町田 隼乙
+  season: 2026
+  date: "2026-11-20"
+  type: ikusei_recontract
+  person: "41845150"
+  team: tigers
+  status: auto_unverified
+  sources:
+    - url: https://hanshintigers.jp/news/topics/info_11429.html
+      kind: club
+      title: 阪神タイガース公式「育成選手契約について」
+      quote: "佐野大陽選手、町田隼乙選手との育成選手契約の交渉を行い、合意に達しましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-73075152   # Ｄ．ガルシア
+  season: 2026
+  date: "2026-12-03"
+  type: ikusei_recontract
+  person: "73075152"
+  team: tigers
+  status: auto_unverified
+  sources:
+    - url: https://hanshintigers.jp/news/topics/info_11482.html
+      kind: club
+      title: 阪神タイガース公式「デルミス・ガルシア選手との契約締結について」
+      quote: "デルミス・ガルシア選手と来季の育成選手契約を締結しましたのでお知らせします。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-11315159   # 糸川 亮太
+  season: 2026
+  date: "2026-12-03"
+  type: sign
+  person: "11315159"
+  team: lions
+  toTeam: tigers
+  ikusei: true
+  status: auto_unverified
+  sources:
+    - url: https://hanshintigers.jp/news/topics/info_11486.html
+      kind: club
+      title: 阪神タイガース公式「糸川亮太選手入団会見」
+      quote: "3日(木)、糸川亮太選手と来季の育成選手契約を締結し、西宮市内にて入団会見を行いました。 … 川之江高～立正大～ENEOS(2023年度ドラフト7位)～埼玉西武(2024～2026年)～阪神(育成2027年)"
+      fetched: "2026-12-21"
+- id: d-2026-sign-11615138   # 福田 俊
+  season: 2026
+  date: "2026-12-03"
+  type: sign
+  person: "11615138"
+  team: fighters
+  toTeam: tigers
+  ikusei: true
+  status: auto_unverified
+  sources:
+    - url: https://hanshintigers.jp/news/topics/info_11485.html
+      kind: club
+      title: 阪神タイガース公式「福田俊選手入団会見」
+      quote: "3日(木)、福田俊選手と来季の育成選手契約を締結し、西宮市内にて入団会見を行いました。 … 横浜創学館高～星槎道都大(2018年度ドラフト7位)～日本ハム(2019～2025年、育成2026年)～阪神(育成2027年)"
+      fetched: "2026-12-21"
+- id: d-2026-release-71375134   # 大江 竜聖
+  season: 2026
+  date: "2026-10-06"
+  type: release
+  person: "71375134"
+  team: hawks
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/202601104937.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「来季契約について」
+      quote: "以下の選手に対し、来季の支配下選手契約を締結しない旨を通達しましたのでお知らせします。 … 大江 竜聖 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-51355159   # 岩井 俊介
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "51355159"
+  team: hawks
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/202601115721.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「来季契約について」
+      quote: "以下の選手に対し、来季の支配下選手契約を締結しない旨を通達しましたのでお知らせします。 … 岩井 俊介 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-01105150   # 安德 駿
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "01105150"
+  team: hawks
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/202601115721.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「来季契約について」
+      quote: "以下の選手に対し、来季の支配下選手契約を締結しない旨を通達しましたのでお知らせします。 … 安德 駿 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-01205138   # 中村 稔弥
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "01205138"
+  team: hawks
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/202601115721.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「来季契約について」
+      quote: "以下の選手に対し、来季の支配下選手契約を締結しない旨を通達しましたのでお知らせします。 … 中村 稔弥 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-91995152   # 相良 雅斗
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "91995152"
+  team: hawks
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/202601115721.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「来季契約について」
+      quote: "以下の選手に対し、来季の支配下選手契約を締結しない旨を通達しましたのでお知らせします。 … 相良 雅斗 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-71775155   # 木村 大成
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "71775155"
+  team: hawks
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/202601115721.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「来季契約について」
+      quote: "以下の選手に対し、来季の支配下選手契約を締結しない旨を通達しましたのでお知らせします。 … 木村 大成 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-71175153   # 秋広 優人
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "71175153"
+  team: hawks
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/202601115721.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「来季契約について」
+      quote: "以下の選手に対し、来季の支配下選手契約を締結しない旨を通達しましたのでお知らせします。 … 秋広 優人 選手"
+      fetched: "2026-12-21"
+- id: d-2026-release-81585153   # 緒方 理貢
+  season: 2026
+  date: "2026-10-29"
+  type: release
+  person: "81585153"
+  team: hawks
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/202601117499.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「来季契約について」
+      quote: "以下の選手に対し、来季の支配下選手契約を締結しない旨を通達しましたのでお知らせします。 … 緒方 理貢 選手"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-01105150   # 安德 駿
+  season: 2026
+  date: "2026-12-06"
+  type: ikusei_recontract
+  person: "01105150"
+  team: hawks
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/20261206_002.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「育成選手契約締結について」
+      quote: "下記の選手と、育成選手契約を締結しましたのでお知らせいたします。 … 安德 駿 投手（背番号 165）"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-91995152   # 相良 雅斗
+  season: 2026
+  date: "2026-12-06"
+  type: ikusei_recontract
+  person: "91995152"
+  team: hawks
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/20261206_002.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「育成選手契約締結について」
+      quote: "下記の選手と、育成選手契約を締結しましたのでお知らせいたします。 … 相良 雅斗 投手（背番号 166）"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-71775155   # 木村 大成
+  season: 2026
+  date: "2026-12-06"
+  type: ikusei_recontract
+  person: "71775155"
+  team: hawks
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/20261206_002.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「育成選手契約締結について」
+      quote: "下記の選手と、育成選手契約を締結しましたのでお知らせいたします。 … 木村 大成 投手（背番号 167）"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-71175153   # 秋広 優人
+  season: 2026
+  date: "2026-12-06"
+  type: ikusei_recontract
+  person: "71175153"
+  team: hawks
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/20261206_002.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「育成選手契約締結について」
+      quote: "下記の選手と、育成選手契約を締結しましたのでお知らせいたします。 … 秋広 優人 選手（背番号 168）"
+      fetched: "2026-12-21"
+- id: d-2026-retire-11215116   # 中村 晃
+  season: 2026
+  date: "2026-07-03"
+  type: retire
+  person: "11215116"
+  team: hawks
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/202601045876.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「中村晃選手の現役引退について」
+      quote: "中村晃選手が、今季限りで引退することになりました。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-51355159   # 岩井 俊介
+  season: 2026
+  date: "2026-11-19"
+  type: sign
+  person: "51355159"
+  team: hawks
+  toTeam: swallows
+  status: auto_unverified
+  sources:
+    - url: https://www.yakult-swallows.co.jp/news/detail/32742
+      kind: club
+      title: 東京ヤクルトスワローズ公式「選手の獲得について」
+      quote: "下記の３選手と来シーズンの契約を結びましたので、お知らせいたします。 … 支配下選手契約 … 岩井 俊介（いわい しゅんすけ） … 経歴：京都翔英高 - 名城大 - 福岡ソフトバンクホークス（2023年ドラフト2位）"
+      fetched: "2026-12-21"
+- id: d-2026-sign-81585153   # 緒方 理貢
+  season: 2026
+  date: "2026-11-20"
+  type: sign
+  person: "81585153"
+  team: hawks
+  toTeam: dragons
+  ikusei: true
+  status: auto_unverified
+  sources:
+    - url: https://dragons.jp/news/2026/26112001.php
+      kind: club
+      title: 中日ドラゴンズ公式「緒方理貢選手入団会見」
+      quote: "本日（11月20日）、中日ドラゴンズと育成契約を結んだ緒方理貢選手の入団会見が球団事務所で行われました。"
+      fetched: "2026-12-21"
+    - url: https://www.softbankhawks.co.jp/news/detail/202601117499.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「来季契約について」
+      quote: "以下の選手に対し、来季の支配下選手契約を締結しない旨を通達しましたのでお知らせします。 … 緒方 理貢 選手"
+      fetched: "2026-12-21"
+- id: d-2026-sign-41745153   # 川瀬 堅斗
+  season: 2026
+  date: "2026-12-10"
+  type: sign
+  person: "41745153"
+  team: buffaloes
+  toTeam: hawks
+  ikusei: true
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/202601119777.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「川瀬堅斗投手の入団について」
+      quote: "川瀬堅斗投手（2026年オリックス・バファローズ所属）が、育成選手として入団しますのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-53355152   # Ｆ．ウィットリー
+  season: 2026
+  date: "2026-12-18"
+  type: sign
+  person: "53355152"
+  team: giants
+  toTeam: hawks
+  status: auto_unverified
+  sources:
+    - url: https://www.softbankhawks.co.jp/news/detail/202601124173.html
+      kind: club
+      title: 福岡ソフトバンクホークス公式「フォレスト・ウィットリー投手の入団について」
+      quote: "フォレスト・ウィットリー投手（2026年読売ジャイアンツ所属）が、入団することとなりましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-11315159   # 糸川 亮太
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "11315159"
+  team: lions
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202600738925.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「来季の選手契約についてのお知らせ」
+      quote: "本日、糸川亮太投手、青山美夏人投手、佐々木健投手、牧野翔矢選手、茶野篤政選手、古川雄大選手、林冠臣選手に来季の契約を結ばないことを通告いたしましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-51155157   # 青山 美夏人
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "51155157"
+  team: lions
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202600738925.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「来季の選手契約についてのお知らせ」
+      quote: "本日、糸川亮太投手、青山美夏人投手、佐々木健投手、牧野翔矢選手、茶野篤政選手、古川雄大選手、林冠臣選手に来季の契約を結ばないことを通告いたしましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-71675138   # 牧野 翔矢
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "71675138"
+  team: lions
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202600738925.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「来季の選手契約についてのお知らせ」
+      quote: "本日、糸川亮太投手、青山美夏人投手、佐々木健投手、牧野翔矢選手、茶野篤政選手、古川雄大選手、林冠臣選手に来季の契約を結ばないことを通告いたしましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-61065157   # 茶野 篤政
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "61065157"
+  team: lions
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202600738925.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「来季の選手契約についてのお知らせ」
+      quote: "本日、糸川亮太投手、青山美夏人投手、佐々木健投手、牧野翔矢選手、茶野篤政選手、古川雄大選手、林冠臣選手に来季の契約を結ばないことを通告いたしましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-51855157   # 古川 雄大
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "51855157"
+  team: lions
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202600738925.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「来季の選手契約についてのお知らせ」
+      quote: "本日、糸川亮太投手、青山美夏人投手、佐々木健投手、牧野翔矢選手、茶野篤政選手、古川雄大選手、林冠臣選手に来季の契約を結ばないことを通告いたしましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-43345150   # 林 冠臣
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "43345150"
+  team: lions
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202600738925.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「来季の選手契約についてのお知らせ」
+      quote: "本日、糸川亮太投手、青山美夏人投手、佐々木健投手、牧野翔矢選手、茶野篤政選手、古川雄大選手、林冠臣選手に来季の契約を結ばないことを通告いたしましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-51155157   # 青山 美夏人
+  season: 2026
+  date: "2026-11-19"
+  type: ikusei_recontract
+  person: "51155157"
+  team: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602111022.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "また、2026シーズンに支配下契約を結んでいた青山美夏人投手、牧野翔矢選手、古川雄大選手、林冠臣選手と2027シーズンは育成選手契約として新たに契約を締結いたしました。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-71675138   # 牧野 翔矢
+  season: 2026
+  date: "2026-11-19"
+  type: ikusei_recontract
+  person: "71675138"
+  team: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602111022.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "また、2026シーズンに支配下契約を結んでいた青山美夏人投手、牧野翔矢選手、古川雄大選手、林冠臣選手と2027シーズンは育成選手契約として新たに契約を締結いたしました。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-51855157   # 古川 雄大
+  season: 2026
+  date: "2026-11-19"
+  type: ikusei_recontract
+  person: "51855157"
+  team: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602111022.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "また、2026シーズンに支配下契約を結んでいた青山美夏人投手、牧野翔矢選手、古川雄大選手、林冠臣選手と2027シーズンは育成選手契約として新たに契約を締結いたしました。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-43345150   # 林 冠臣
+  season: 2026
+  date: "2026-11-19"
+  type: ikusei_recontract
+  person: "43345150"
+  team: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602111022.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "また、2026シーズンに支配下契約を結んでいた青山美夏人投手、牧野翔矢選手、古川雄大選手、林冠臣選手と2027シーズンは育成選手契約として新たに契約を締結いたしました。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-21325151   # 上間 永遠
+  season: 2026
+  date: "2026-11-19"
+  type: sign
+  person: "21325151"
+  team: lions
+  toTeam: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602111022.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "本日、下記の選手が契約を更改しましたので、お知らせいたします。 … 上間永遠"
+      fetched: "2026-12-21"
+- id: d-2026-sign-33335159   # 宮澤 太成
+  season: 2026
+  date: "2026-11-19"
+  type: sign
+  person: "33335159"
+  team: lions
+  toTeam: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602111022.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "本日、下記の選手が契約を更改しましたので、お知らせいたします。 … 宮澤太成"
+      fetched: "2026-12-21"
+- id: d-2026-sign-81885157   # 三浦 大輝
+  season: 2026
+  date: "2026-11-19"
+  type: sign
+  person: "81885157"
+  team: lions
+  toTeam: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602111022.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "本日、下記の選手が契約を更改しましたので、お知らせいたします。 … 三浦大輝"
+      fetched: "2026-12-21"
+- id: d-2026-sign-51755159   # 木瀬 翔太
+  season: 2026
+  date: "2026-11-19"
+  type: sign
+  person: "51755159"
+  team: lions
+  toTeam: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602111022.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "本日、下記の選手が契約を更改しましたので、お知らせいたします。 … 木瀬翔太"
+      fetched: "2026-12-21"
+- id: d-2026-sign-01005136   # 高橋 礼
+  season: 2026
+  date: "2026-11-19"
+  type: sign
+  person: "01005136"
+  team: lions
+  toTeam: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602111022.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "本日、下記の選手が契約を更改しましたので、お知らせいたします。 … 高橋礼"
+      fetched: "2026-12-21"
+- id: d-2026-sign-21425157   # 野田 海人
+  season: 2026
+  date: "2026-11-19"
+  type: sign
+  person: "21425157"
+  team: lions
+  toTeam: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602111022.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "本日、下記の選手が契約を更改しましたので、お知らせいたします。 … 野田海人"
+      fetched: "2026-12-21"
+- id: d-2026-sign-51955150   # 古賀 輝希
+  season: 2026
+  date: "2026-11-19"
+  type: sign
+  person: "51955150"
+  team: lions
+  toTeam: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602111022.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "本日、下記の選手が契約を更改しましたので、お知らせいたします。 … 古賀輝希"
+      fetched: "2026-12-21"
+- id: d-2026-release-93395152   # Ｒ．オリバー
+  season: 2026
+  date: "2026-12-10"
+  type: release
+  person: "93395152"
+  team: lions
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202601135516.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「来季の選手契約についてのお知らせ」
+      quote: "ロニー・オリバー投手に来季の契約を結ばないことを通告いたしましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-61665151   # 松岡 洸希
+  season: 2026
+  date: "2026-10-19"
+  type: release
+  person: "61665151"
+  team: fighters
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.fighters.co.jp/news/detail/202600961159.html
+      kind: club
+      title: 北海道日本ハムファイターズ公式「来季契約について」
+      quote: "北海道日本ハムファイターズは本日10月19日(月)、千葉県鎌ケ谷市の球団施設にて、松岡洸希投手（26）、梅林優貴選手（28）、明瀬諒介選手（21）に対し、来季の契約を結ばないことを通達しましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-11515151   # 梅林 優貴
+  season: 2026
+  date: "2026-10-19"
+  type: release
+  person: "11515151"
+  team: fighters
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.fighters.co.jp/news/detail/202600961159.html
+      kind: club
+      title: 北海道日本ハムファイターズ公式「来季契約について」
+      quote: "北海道日本ハムファイターズは本日10月19日(月)、千葉県鎌ケ谷市の球団施設にて、松岡洸希投手（26）、梅林優貴選手（28）、明瀬諒介選手（21）に対し、来季の契約を結ばないことを通達しましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-53355159   # 明瀬 諒介
+  season: 2026
+  date: "2026-10-19"
+  type: release
+  person: "53355159"
+  team: fighters
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.fighters.co.jp/news/detail/202600961159.html
+      kind: club
+      title: 北海道日本ハムファイターズ公式「来季契約について」
+      quote: "北海道日本ハムファイターズは本日10月19日(月)、千葉県鎌ケ谷市の球団施設にて、松岡洸希投手（26）、梅林優貴選手（28）、明瀬諒介選手（21）に対し、来季の契約を結ばないことを通達しましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-41945138   # 清宮 虎多朗
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "41945138"
+  team: fighters
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.fighters.co.jp/news/detail/202600963221.html
+      kind: club
+      title: 北海道日本ハムファイターズ公式「来季契約について」
+      quote: "北海道日本ハムファイターズは本日10月26日(月)、千葉県鎌ケ谷市の球団施設にて、清宮虎多朗投手（26）、阪口樂選手（23）、育成選手の加藤大和投手（20）、松本遼大投手（24）の4選手に対し、来季の契約を結ばないことを通達しましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-71975155   # 阪口 樂
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "71975155"
+  team: fighters
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.fighters.co.jp/news/detail/202600963221.html
+      kind: club
+      title: 北海道日本ハムファイターズ公式「来季契約について」
+      quote: "北海道日本ハムファイターズは本日10月26日(月)、千葉県鎌ケ谷市の球団施設にて、清宮虎多朗投手（26）、阪口樂選手（23）、育成選手の加藤大和投手（20）、松本遼大投手（24）の4選手に対し、来季の契約を結ばないことを通達しましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-retire-11215118   # 中島 卓也
+  season: 2026
+  date: "2026-09-11"
+  type: retire
+  person: "11215118"
+  team: fighters
+  status: auto_unverified
+  sources:
+    - url: https://www.fighters.co.jp/news/detail/202600944708.html
+      kind: club
+      title: 北海道日本ハムファイターズ公式「中島卓也選手引退のお知らせ」
+      quote: "本日9月11日(金)、北海道日本ハムファイターズの中島卓也選手（35）が現役引退を表明しましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-21025137   # 福谷 浩司
+  season: 2026
+  date: "2026-10-20"
+  type: release
+  person: "21025137"
+  team: fighters
+  note: 退団
+  status: auto_unverified
+  sources:
+    - url: https://www.fighters.co.jp/news/detail/202600961663.html
+      kind: club
+      title: 北海道日本ハムファイターズ公式「退団のお知らせ」
+      quote: "北海道日本ハムファイターズは本日10月20日(火)、福谷浩司投手（35）の退団が決まりましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-41945138   # 清宮 虎多朗
+  season: 2026
+  date: "2026-12-12"
+  type: ikusei_recontract
+  person: "41945138"
+  team: fighters
+  status: auto_unverified
+  sources:
+    - url: https://news.fighters.co.jp/news/117/
+      kind: club
+      title: 北海道日本ハムファイターズ公式「清宮虎多朗投手との育成選手契約締結について」
+      quote: "北海道日本ハムファイターズは本日12月12日(土)、清宮虎多朗投手と育成選手契約を締結しましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-31635155   # 長谷川 威展
+  season: 2026
+  date: "2026-12-07"
+  type: sign
+  person: "31635155"
+  team: hawks
+  toTeam: fighters
+  ikusei: true
+  status: auto_unverified
+  sources:
+    - url: https://news.fighters.co.jp/news/101/
+      kind: club
+      title: 北海道日本ハムファイターズ公式「長谷川威展投手との育成選手契約締結について」
+      quote: "北海道日本ハムファイターズは本日12月7日(月)、前福岡ソフトバンクホークスの長谷川威展投手と育成選手契約を締結しましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-11315150   # 一條 力真
+  season: 2026
+  date: "2026-10-04"
+  type: release
+  person: "11315150"
+  team: marines
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.marines.co.jp/news/detail/202600941132.html
+      kind: club
+      title: 千葉ロッテマリーンズ公式「来季契約について」
+      quote: "本日10月4日(日)、一條力真投手および育成の本前郁也投手、永島田輝斗投手、勝又琉偉選手、髙野光海選手に来季契約を行わない旨を通知しましたのでお知らせします。"
+      fetched: "2026-12-21"
+- id: d-2026-retire-11315150   # 一條 力真
+  season: 2026
+  date: "2026-10-04"
+  type: retire
+  person: "11315150"
+  team: marines
+  status: auto_unverified
+  sources:
+    - url: https://www.marines.co.jp/news/detail/202600941132.html
+      kind: club
+      title: 千葉ロッテマリーンズ公式「来季契約について」
+      quote: "本日10月4日(日)、一條力真投手および育成の本前郁也投手、永島田輝斗投手、勝又琉偉選手、髙野光海選手に来季契約を行わない旨を通知しましたのでお知らせします。 … 一條投手は現役引退。"
+      fetched: "2026-12-21"
+- id: d-2026-release-31135138   # 東妻 勇輔
+  season: 2026
+  date: "2026-10-07"
+  type: release
+  person: "31135138"
+  team: marines
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.marines.co.jp/news/detail/202600942584.html
+      kind: club
+      title: 千葉ロッテマリーンズ公式「来季契約について」
+      quote: "本日10月7日(水)、東妻勇輔投手、菊地吏玖投手、石垣勝海選手の3選手に契約を行わない旨を通知しましたのでお知らせします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-91595157   # 菊地 吏玖
+  season: 2026
+  date: "2026-10-07"
+  type: release
+  person: "91595157"
+  team: marines
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.marines.co.jp/news/detail/202600942584.html
+      kind: club
+      title: 千葉ロッテマリーンズ公式「来季契約について」
+      quote: "本日10月7日(水)、東妻勇輔投手、菊地吏玖投手、石垣勝海選手の3選手に契約を行わない旨を通知しましたのでお知らせします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-31535132   # 武田 愛斗
+  season: 2026
+  date: "2026-10-25"
+  type: release
+  person: "31535132"
+  team: marines
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.marines.co.jp/news/detail/202600947760.html
+      kind: club
+      title: 千葉ロッテマリーンズ公式「来季契約について」
+      quote: "本日10月25日(日)、愛斗選手に来季契約を行わない旨を通知しましたのでお知らせします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-51455130   # 中村 奨吾
+  season: 2026
+  date: "2026-09-30"
+  type: release
+  person: "51455130"
+  team: marines
+  note: 退団
+  status: auto_unverified
+  sources:
+    - url: https://www.marines.co.jp/news/detail/202600938267.html
+      kind: club
+      title: 千葉ロッテマリーンズ公式「中村選手 退団について」
+      quote: "中村奨吾選手に来季選手契約を結ばない旨を通知し、話し合いの結果、退団することになりましたのでお知らせします。"
+      fetched: "2026-12-21"
+- id: d-2026-retire-41545114   # 角中 勝也
+  season: 2026
+  date: "2026-07-20"
+  type: retire
+  person: "41545114"
+  team: marines
+  status: auto_unverified
+  sources:
+    - url: https://www.marines.co.jp/news/detail/202600893548.html
+      kind: club
+      title: 千葉ロッテマリーンズ公式「角中選手 引退のお知らせ」
+      quote: "角中勝也選手が今季限りで現役を引退することになりましたのでお知らせします。"
+      fetched: "2026-12-21"
+- id: d-2026-retire-21525116   # 唐川 侑己
+  season: 2026
+  date: "2026-09-04"
+  type: retire
+  person: "21525116"
+  team: marines
+  status: auto_unverified
+  sources:
+    - url: https://www.marines.co.jp/news/detail/202600921058.html
+      kind: club
+      title: 千葉ロッテマリーンズ公式「唐川投手 引退のお知らせ」
+      quote: "唐川侑己投手が今季限りで現役引退をすることになりましたのでお知らせします。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-91595157   # 菊地 吏玖
+  season: 2026
+  date: "2026-11-18"
+  type: sign
+  person: "91595157"
+  team: marines
+  toTeam: baystars
+  ikusei: true
+  status: auto_unverified
+  sources:
+    - url: https://www.baystars.co.jp/news/2026/11/1118_02.php
+      kind: club
+      title: 横浜DeNAベイスターズ公式「2027年シーズン 選手契約について」
+      quote: "横浜DeNAベイスターズは、菊地吏玖選手（元千葉ロッテマリーンズ）と、2027年シーズンの育成選手契約を結ぶことで合意いたしましたのでお知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-01705138   # 小園 海斗
+  season: 2026
+  date: "2026-12-04"
+  type: sign
+  person: "01705138"
+  team: carp
+  toTeam: marines
+  status: auto_unverified
+  sources:
+    - url: https://www.marines.co.jp/news/detail/20261204-06.html
+      kind: club
+      title: 千葉ロッテマリーンズ公式「小園選手 入団について」
+      quote: "小園海斗選手の入団が決まりましたので、お知らせします。 … 報徳学園高～広島('19～'26年)"
+      fetched: "2026-12-21"
+- id: d-2026-release-61765134   # 酒居 知史
+  season: 2026
+  date: "2026-09-28"
+  type: release
+  person: "61765134"
+  team: eagles
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/202601196664.html
+      kind: club
+      title: 東北楽天ゴールデンイーグルス公式「選手契約に関して」
+      quote: "9月28日（月）、以下の4選手に対し、2027シーズンの選手契約を行わない旨を通知いたしましたので、お知らせいたします。 … 酒居 知史"
+      fetched: "2026-12-21"
+- id: d-2026-release-01605159   # 日當 直喜
+  season: 2026
+  date: "2026-09-28"
+  type: release
+  person: "01605159"
+  team: eagles
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/202601196664.html
+      kind: club
+      title: 東北楽天ゴールデンイーグルス公式「選手契約に関して」
+      quote: "9月28日（月）、以下の4選手に対し、2027シーズンの選手契約を行わない旨を通知いたしましたので、お知らせいたします。 … 日當 直喜"
+      fetched: "2026-12-21"
+- id: d-2026-release-01605157   # 林 優樹
+  season: 2026
+  date: "2026-09-28"
+  type: release
+  person: "01605157"
+  team: eagles
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/202601196664.html
+      kind: club
+      title: 東北楽天ゴールデンイーグルス公式「選手契約に関して」
+      quote: "9月28日（月）、以下の4選手に対し、2027シーズンの選手契約を行わない旨を通知いたしましたので、お知らせいたします。 … 林 優樹"
+      fetched: "2026-12-21"
+- id: d-2026-release-21725139   # 今野 龍太
+  season: 2026
+  date: "2026-09-28"
+  type: release
+  person: "21725139"
+  team: eagles
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/202601196664.html
+      kind: club
+      title: 東北楽天ゴールデンイーグルス公式「選手契約に関して」
+      quote: "9月28日（月）、以下の4選手に対し、2027シーズンの選手契約を行わない旨を通知いたしましたので、お知らせいたします。 … 今野 龍太"
+      fetched: "2026-12-21"
+- id: d-2026-release-81185116   # 伊藤 光
+  season: 2026
+  date: "2026-10-20"
+  type: release
+  person: "81185116"
+  team: eagles
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/202601206875.html
+      kind: club
+      title: 東北楽天ゴールデンイーグルス公式「選手契約に関して」
+      quote: "10月20日（火）、以下の選手に対し、2027シーズンの選手契約を行わない旨を通知いたしましたので、お知らせいたします。 … 伊藤 光"
+      fetched: "2026-12-21"
+- id: d-2026-retire-11215134   # 田中 和基
+  season: 2026
+  date: "2026-10-04"
+  type: retire
+  person: "11215134"
+  team: eagles
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/202601199593.html
+      kind: club
+      title: 東北楽天ゴールデンイーグルス公式「田中 和基選手 現役引退に関して」
+      quote: "田中 和基選手が今シーズンをもちまして、現役引退することとなりましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-retire-01505118   # 辛島 航
+  season: 2026
+  date: "2026-09-23"
+  type: retire
+  person: "01505118"
+  team: eagles
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/202601195444.html
+      kind: club
+      title: 東北楽天ゴールデンイーグルス公式「辛島 航選手 現役引退に関して」
+      quote: "辛島 航選手が今シーズンをもちまして、現役引退することとなりましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-61165134   # 石原 彪
+  season: 2026
+  date: "2026-11-24"
+  type: ikusei_recontract
+  person: "61165134"
+  team: eagles
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/2026a1124002.html
+      kind: club
+      title: 東北楽天ゴールデンイーグルス公式「育成選手契約に関して」
+      quote: "以下の選手と2027シーズンの育成選手契約に合意しましたので、お知らせいたします。 … 育成再契約 … 石原 彪"
+      fetched: "2026-12-21"
+- id: d-2026-sign-71875134   # 堀岡 隼人
+  season: 2026
+  date: "2026-11-22"
+  type: sign
+  person: "71875134"
+  team: baystars
+  toTeam: eagles
+  ikusei: true
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/2026a1122001.html
+      kind: club
+      title: 東北楽天ゴールデンイーグルス公式「堀岡 隼人選手 育成契約合意に関して」
+      quote: "堀岡 隼人選手と育成選手契約合意いたしましたので、お知らせいたします。 … 青森山田高（2016年育成選手ドラフト7位）～読売ジャイアンツ～横浜DeNAベイスターズ～楽天イーグルス"
+      fetched: "2026-12-21"
+- id: d-2026-sign-11515151   # 梅林 優貴
+  season: 2026
+  date: "2026-11-18"
+  type: sign
+  person: "11515151"
+  team: fighters
+  toTeam: eagles
+  ikusei: true
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/2026a1118005.html
+      kind: club
+      title: 東北楽天ゴールデンイーグルス公式「梅林 優貴選手 育成契約合意に関して」
+      quote: "梅林 優貴選手と育成選手契約合意いたしましたので、お知らせいたします。 … 高陽東高～広島文化学園大（2019年ドラフト6位）～北海道日本ハムファイターズ～楽天イーグルス"
+      fetched: "2026-12-21"
+- id: d-2026-sign-03505136   # Ｎ．ソト
+  season: 2026
+  date: "2026-12-11"
+  type: sign
+  person: "03505136"
+  team: marines
+  toTeam: eagles
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/202601216132.html
+      kind: club
+      title: 東北楽天ゴールデンイーグルス公式「ネフタリ・ソト選手 契約合意に関して」
+      quote: "ネフタリ・ソト選手と契約合意いたしましたので、お知らせいたします。 … マリスタデグアイナボ高～シンシナティ・レッズ～シカゴ・ホワイトソックス～ワシントン・ナショナルズ～横浜DeNAベイスターズ～千葉ロッテマリーンズ～楽天イーグルス"
+      fetched: "2026-12-21"
+- id: d-2026-release-01105153   # 阿部 翔太
+  season: 2026
+  date: "2026-10-05"
+  type: release
+  person: "01105153"
+  team: buffaloes
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600808628.html
+      kind: club
+      title: オリックス・バファローズ公式「来季の選手契約について」
+      quote: "オリックス・バファローズでは、下記2名の支配下選手に対し、来季の支配下選手契約を結ばないことを通告しました。 … 20　阿部 翔太 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-81085138   # 頓宮 裕真
+  season: 2026
+  date: "2026-10-05"
+  type: release
+  person: "81085138"
+  team: buffaloes
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600808628.html
+      kind: club
+      title: オリックス・バファローズ公式「来季の選手契約について」
+      quote: "オリックス・バファローズでは、下記2名の支配下選手に対し、来季の支配下選手契約を結ばないことを通告しました。 … 44　頓宮 裕真 選手"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-81085138   # 頓宮 裕真
+  season: 2026
+  date: "2026-12-08"
+  type: ikusei_recontract
+  person: "81085138"
+  team: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600815524.html
+      kind: club
+      title: オリックス・バファローズ公式「育成選手契約締結のお知らせ」
+      quote: "オリックス・バファローズでは、下記の選手と育成選手契約を締結いたしましたので、お知らせいたします。 … 144 頓宮 裕真 選手"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-71175136   # 東 晃平
+  season: 2026
+  date: "2026-12-10"
+  type: ikusei_recontract
+  person: "71175136"
+  team: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600817025.html
+      kind: club
+      title: オリックス・バファローズ公式「育成選手契約締結のお知らせ」
+      quote: "オリックス・バファローズでは、下記の選手と育成選手契約を締結いたしましたので、お知らせいたします。 … 124 東 晃平 投手"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-41645152   # 藤川 敦也
+  season: 2026
+  date: "2026-12-10"
+  type: ikusei_recontract
+  person: "41645152"
+  team: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600817025.html
+      kind: club
+      title: オリックス・バファローズ公式「育成選手契約締結のお知らせ」
+      quote: "オリックス・バファローズでは、下記の選手と育成選手契約を締結いたしましたので、お知らせいたします。 … 125 藤川 敦也 投手"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-81985157   # 曽谷 龍平
+  season: 2026
+  date: "2026-12-04"
+  type: ikusei_recontract
+  person: "81985157"
+  team: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/20260a120401.html
+      kind: club
+      title: オリックス・バファローズ公式「育成選手契約締結のお知らせ」
+      quote: "オリックス・バファローズでは、下記の選手と育成選手契約を締結いたしましたので、お知らせいたします。 … 017 曽谷 龍平 投手"
+      fetched: "2026-12-21"
+- id: d-2026-retire-81285112   # 平野 佳寿
+  season: 2026
+  date: "2026-08-09"
+  type: retire
+  person: "81285112"
+  team: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600779720.html
+      kind: club
+      title: オリックス・バファローズ公式「平野佳寿投手 現役引退のお知らせ」
+      quote: "オリックス・バファローズでは、平野佳寿投手が今季をもちまして、現役を引退することとなりましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-retire-91495130   # 西野 真弘
+  season: 2026
+  date: "2026-09-24"
+  type: retire
+  person: "91495130"
+  team: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600805219.html
+      kind: club
+      title: オリックス・バファローズ公式「西野真弘選手 現役引退のお知らせ」
+      quote: "オリックス・バファローズでは、西野真弘選手が今季をもちまして、現役を引退することとなりましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-retire-61465131   # 山田 修義
+  season: 2026
+  date: "2026-09-24"
+  type: retire
+  person: "61465131"
+  team: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600805215.html
+      kind: club
+      title: オリックス・バファローズ公式「山田修義投手 現役引退のお知らせ」
+      quote: "オリックス・バファローズでは、山田修義投手が今季をもちまして、現役を引退することとなりましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-retire-61665136   # 本田 仁海
+  season: 2026
+  date: "2026-10-30"
+  type: retire
+  person: "61665136"
+  team: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600815117.html
+      kind: club
+      title: オリックス・バファローズ公式「本田投手現役引退のお知らせ」
+      quote: "オリックス・バファローズでは、本田仁海選手より現役引退の申し入れがあり、これを受理いたしましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-31535153   # 宇田川 優希
+  season: 2026
+  date: "2026-12-07"
+  type: sign
+  person: "31535153"
+  team: buffaloes
+  toTeam: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/team/contract/
+      kind: club
+      title: オリックス・バファローズ公式「契約更改TOP」
+      quote: "契約更改情報 … 12月7日（月）更改 … 宇田川優希"
+      fetched: "2026-12-21"
+- id: d-2026-sign-81585159   # 河内 康介
+  season: 2026
+  date: "2026-12-02"
+  type: sign
+  person: "81585159"
+  team: buffaloes
+  toTeam: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/team/contract/
+      kind: club
+      title: オリックス・バファローズ公式「契約更改TOP」
+      quote: "契約更改情報 … 12月2日（水）更改 … 河内康介"
+      fetched: "2026-12-21"
+- id: d-2026-sign-11715159   # 河野 聡太
+  season: 2026
+  date: "2026-12-13"
+  type: sign
+  person: "11715159"
+  team: buffaloes
+  toTeam: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/team/contract/
+      kind: club
+      title: オリックス・バファローズ公式「契約更改TOP」
+      quote: "契約更改情報 … 12月13日（日）更改 … 河野聡太"
+      fetched: "2026-12-21"
+- id: d-2026-sign-21925153   # 元 謙太
+  season: 2026
+  date: "2026-12-04"
+  type: sign
+  person: "21925153"
+  team: buffaloes
+  toTeam: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/team/contract/
+      kind: club
+      title: オリックス・バファローズ公式「契約更改TOP」
+      quote: "契約更改情報 … 12月4日（金）更改 … 元謙太"
+      fetched: "2026-12-21"
+- id: d-2026-sign-11915155   # 小木田 敦也
+  season: 2026
+  date: "2026-12-07"
+  type: sign
+  person: "11915155"
+  team: buffaloes
+  toTeam: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/team/contract/
+      kind: club
+      title: オリックス・バファローズ公式「契約更改TOP」
+      quote: "契約更改情報 … 12月7日（月）更改 … 小木田敦也"
+      fetched: "2026-12-21"
+- id: d-2026-sign-41645151   # 前 佑囲斗
+  season: 2026
+  date: "2026-12-07"
+  type: sign
+  person: "41645151"
+  team: buffaloes
+  toTeam: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/team/contract/
+      kind: club
+      title: オリックス・バファローズ公式「契約更改TOP」
+      quote: "契約更改情報 … 12月7日（月）更改 … 前佑囲斗"
+      fetched: "2026-12-21"
+- id: d-2026-sign-01305155   # 大里 昂生
+  season: 2026
+  date: "2026-12-07"
+  type: sign
+  person: "01305155"
+  team: buffaloes
+  toTeam: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/team/contract/
+      kind: club
+      title: オリックス・バファローズ公式「契約更改TOP」
+      quote: "契約更改情報 … 12月7日（月）更改 … 大里昂生"
+      fetched: "2026-12-21"
+- id: d-2026-sign-41345153   # 入江 大樹
+  season: 2026
+  date: "2026-12-12"
+  type: sign
+  person: "41345153"
+  team: eagles
+  toTeam: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600817009.html
+      kind: club
+      title: オリックス・バファローズ公式「入江大樹選手 獲得のお知らせ」
+      quote: "オリックス・バファローズでは、前東北楽天ゴールデンイーグルスの入江大樹選手を獲得することとなりましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-11415138   # 野村 大樹
+  season: 2026
+  date: "2026-11-30"
+  type: sign
+  person: "11415138"
+  team: lions
+  toTeam: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202601687981.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改と背番号に関するお知らせ」
+      quote: "本日、下記の選手が契約を更改しましたので、お知らせいたします。 … 野村大樹"
+      fetched: "2026-12-21"
+- id: d-2026-sign-21525159   # 金子 功児
+  season: 2026
+  date: "2026-12-10"
+  type: sign
+  person: "21525159"
+  team: lions
+  toTeam: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202601040418.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "本日、下記の選手が契約を更改しましたので、お知らせいたします。 … 金子功児"
+      fetched: "2026-12-21"
+- id: d-2026-sign-61565159   # 川下 将勲
+  season: 2026
+  date: "2026-12-10"
+  type: sign
+  person: "61565159"
+  team: lions
+  toTeam: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202601040418.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "本日、下記の選手が契約を更改しましたので、お知らせいたします。 … 川下将勲"
+      fetched: "2026-12-21"
+- id: d-2026-sign-01205159   # 谷口 朝陽
+  season: 2026
+  date: "2026-12-10"
+  type: sign
+  person: "01205159"
+  team: lions
+  toTeam: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202601040418.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改のお知らせ」
+      quote: "本日、下記の選手が契約を更改しましたので、お知らせいたします。 … 谷口朝陽"
+      fetched: "2026-12-21"
+- id: d-2026-release-71075139   # 中村 祐太
+  season: 2026
+  date: "2026-10-30"
+  type: release
+  person: "71075139"
+  team: lions
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602104017.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「来季の選手契約についてのお知らせ」
+      quote: "本日、中村祐太投手に来季の契約を行わないことを通知いたしましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-71075139   # 中村 祐太
+  season: 2026
+  date: "2026-12-01"
+  type: ikusei_recontract
+  person: "71075139"
+  team: lions
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202601448247.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「契約更改と背番号に関するお知らせ」
+      quote: "また、2026シーズンに支配下契約を結んでいた中村祐太投手と2027シーズンは育成選手契約として新たに契約を締結いたしました。"
+      fetched: "2026-12-21"
+- id: d-2026-release-33735152   # フレッド
+  season: 2026
+  date: "2026-11-03"
+  type: release
+  person: "33735152"
+  team: lions
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602116046.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「来季の選手契約についてのお知らせ」
+      quote: "昨日、チャッゼ・フレッド投手、カルロス・トーバー選手に来季の契約を結ばないことを通告いたしましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-release-43345152   # カルロス
+  season: 2026
+  date: "2026-11-03"
+  type: release
+  person: "43345152"
+  team: lions
+  note: 来季契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.seibulions.jp/news/detail/202602116046.html
+      kind: club
+      title: 埼玉西武ライオンズ公式「来季の選手契約についてのお知らせ」
+      quote: "昨日、チャッゼ・フレッド投手、カルロス・トーバー選手に来季の契約を結ばないことを通告いたしましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-31735157   # 古賀 康誠
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "31735157"
+  team: eagles
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/2026a1118008.html
+      kind: club
+      title: 楽天イーグルス公式「育成選手契約に関して」
+      quote: "以下の4選手と2027シーズンの育成選手契約に合意しましたので、お知らせいたします。 … 育成再契約 … 古賀 康誠"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-01605157   # 林 優樹
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "01605157"
+  team: eagles
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/2026a1118008.html
+      kind: club
+      title: 楽天イーグルス公式「育成選手契約に関して」
+      quote: "以下の4選手と2027シーズンの育成選手契約に合意しましたので、お知らせいたします。 … 育成再契約 … 林 優樹"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-81385152   # 大栄 利哉
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "81385152"
+  team: eagles
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/2026a1118008.html
+      kind: club
+      title: 楽天イーグルス公式「育成選手契約に関して」
+      quote: "以下の4選手と2027シーズンの育成選手契約に合意しましたので、お知らせいたします。 … 育成再契約 … 大栄 利哉"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-11715152   # 金子 京介
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "11715152"
+  team: eagles
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/2026a1118008.html
+      kind: club
+      title: 楽天イーグルス公式「育成選手契約に関して」
+      quote: "以下の4選手と2027シーズンの育成選手契約に合意しましたので、お知らせいたします。 … 育成再契約 … 金子 京介"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-23525157   # 渡辺 翔太
+  season: 2026
+  date: "2026-12-01"
+  type: ikusei_recontract
+  person: "23525157"
+  team: eagles
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/2026a1130004.html
+      kind: club
+      title: 楽天イーグルス公式「育成選手契約に関して」
+      quote: "以下の選手と2027シーズンの育成選手契約に合意しましたので、お知らせいたします。 … 育成再契約 … 渡辺 翔太"
+      fetched: "2026-12-21"
+- id: d-2026-sign-71375134   # 大江 竜聖
+  season: 2026
+  date: "2026-11-18"
+  type: sign
+  person: "71375134"
+  team: hawks
+  toTeam: eagles
+  status: auto_unverified
+  sources:
+    - url: https://www.rakuteneagles.jp/news/detail/2026a1118006.html
+      kind: club
+      title: 楽天イーグルス公式「大江 竜聖選手 契約合意に関して」
+      quote: "大江 竜聖選手と契約合意いたしましたので、お知らせいたします。 … 二松学舎大付高（2016年ドラフト6位）～読売ジャイアンツ～福岡ソフトバンクホークス～楽天イーグルス"
+      fetched: "2026-12-21"
+- id: d-2026-release-71175136   # 東 晃平
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "71175136"
+  team: buffaloes
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600814160.html
+      kind: club
+      title: オリックス・バファローズ公式「来季の選手契約について」
+      quote: "オリックス・バファローズでは、下記5名の支配下選手に対し、来季の支配下選手契約を結ばないことを通告しましたので、お知らせいたします。 … 12　東 晃平 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-81985157   # 曽谷 龍平
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "81985157"
+  team: buffaloes
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600814160.html
+      kind: club
+      title: オリックス・バファローズ公式「来季の選手契約について」
+      quote: "オリックス・バファローズでは、下記5名の支配下選手に対し、来季の支配下選手契約を結ばないことを通告しましたので、お知らせいたします。 … 17　曽谷 龍平 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-41645152   # 藤川 敦也
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "41645152"
+  team: buffaloes
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600814160.html
+      kind: club
+      title: オリックス・バファローズ公式「来季の選手契約について」
+      quote: "オリックス・バファローズでは、下記5名の支配下選手に対し、来季の支配下選手契約を結ばないことを通告しましたので、お知らせいたします。 … 31　藤川 敦也 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-03505155   # 横山 楓
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "03505155"
+  team: buffaloes
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600814160.html
+      kind: club
+      title: オリックス・バファローズ公式「来季の選手契約について」
+      quote: "オリックス・バファローズでは、下記5名の支配下選手に対し、来季の支配下選手契約を結ばないことを通告しましたので、お知らせいたします。 … 52　横山 楓 投手"
+      fetched: "2026-12-21"
+- id: d-2026-release-41745153   # 川瀬 堅斗
+  season: 2026
+  date: "2026-10-26"
+  type: release
+  person: "41745153"
+  team: buffaloes
+  note: 支配下契約を結ばない
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/202600814160.html
+      kind: club
+      title: オリックス・バファローズ公式「来季の選手契約について」
+      quote: "オリックス・バファローズでは、下記5名の支配下選手に対し、来季の支配下選手契約を結ばないことを通告しましたので、お知らせいたします。 … 94　川瀬 堅斗 投手"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-03505155   # 横山 楓
+  season: 2026
+  date: "2026-12-01"
+  type: ikusei_recontract
+  person: "03505155"
+  team: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/20260a120104.html
+      kind: club
+      title: オリックス・バファローズ公式「育成選手契約締結のお知らせ」
+      quote: "オリックス・バファローズでは、下記の選手と育成選手契約を締結いたしましたので、お知らせいたします。 … 123 横山 楓 投手"
+      fetched: "2026-12-21"
+- id: d-2026-sign-01905159   # シンクレア
+  season: 2026
+  date: "2026-12-07"
+  type: sign
+  person: "01905159"
+  team: lions
+  toTeam: buffaloes
+  status: auto_unverified
+  sources:
+    - url: https://www.buffaloes.co.jp/news/detail/20260a120703.html
+      kind: club
+      title: オリックス・バファローズ公式「シンクレア投手 獲得のお知らせ」
+      quote: "オリックス・バファローズでは、前埼玉西武ライオンズのシンクレア投手を獲得することとなりましたので、お知らせいたします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-61865136   # 森 遼大朗
+  season: 2026
+  date: "2026-11-18"
+  type: ikusei_recontract
+  person: "61865136"
+  team: marines
+  status: auto_unverified
+  sources:
+    - url: https://www.marines.co.jp/news/detail/20261118-04.html
+      kind: club
+      title: 千葉ロッテマリーンズ公式「育成契約について」
+      quote: "本日11月18日(水)、森遼大朗投手と育成契約を行いましたのでお知らせします。"
+      fetched: "2026-12-21"
+- id: d-2026-ikusei-91695159   # 早坂 響
+  season: 2026
+  date: "2026-11-20"
+  type: ikusei_recontract
+  person: "91695159"
+  team: marines
+  status: auto_unverified
+  sources:
+    - url: https://www.marines.co.jp/news/detail/20261120-06.html
+      kind: club
+      title: 千葉ロッテマリーンズ公式「育成契約について」
+      quote: "本日11月20日(金)、早坂響投手と育成契約を行いましたのでお知らせします。"
+      fetched: "2026-12-21"
+- id: d-2026-sign-31935155   # 小園 健太
+  season: 2026
+  date: "2026-11-19"
+  type: sign
+  person: "31935155"
+  team: baystars
+  toTeam: marines
+  ikusei: true
+  status: auto_unverified
+  sources:
+    - url: https://www.marines.co.jp/news/detail/20261119-02.html
+      kind: club
+      title: 千葉ロッテマリーンズ公式「小園投手 入団について」
+      quote: "小園健太投手と育成選手契約を結びましたので、お知らせします。 … 市立和歌山高～横浜DeNA('22～'26年)"
+      fetched: "2026-12-21"
