@@ -31,6 +31,8 @@
 
   --step--2: 0.75rem;
   --step--1: 0.8125rem;
+  /* 表のセル（DADS: 14px 未満は原則使わない） */
+  --step-t: 0.875rem;
   --step-0: 0.9375rem;
   --step-1: 1.125rem;
   --step-2: 1.5rem;
@@ -224,6 +226,27 @@ main:focus {
   width: 1em;
   height: 1em;
 }
+/* 狭い画面でもサイト名とナビを 1 行に（390px 幅で収まる大きさ。もっと細い幅では折り返して 2 行） */
+@media (max-width: 40rem) {
+  .site-header .wrap {
+    gap: 0.25rem 0.5rem;
+    padding-block: 0.45rem 0.35rem;
+  }
+  .site-name {
+    font-size: var(--step-0);
+    letter-spacing: 0.02em;
+  }
+  .site-nav ul {
+    gap: 0 0.1rem;
+  }
+  .site-nav a,
+  .search-open {
+    padding-inline: 0.3rem;
+  }
+  .search-open {
+    margin-inline-start: 0.2rem;
+  }
+}
 
 /* パンくず（区切りは「／」。今のページは文字だけ） */
 .crumbs {
@@ -278,27 +301,26 @@ main:focus {
   font-weight: 800;
 }
 
-/* 年度・球団×年度のページの頭の札 */
+/* 年度・球団×年度のページの頭の札。年の数字・「年オフ」・副題を横 1 行に並べて低くする（幅が足りなければ副題だけ次の行へ） */
 .season-head {
-  margin: 1.25rem 0 0.75rem;
+  margin: 0.9rem 0 0.5rem;
 }
 .season-head h1 {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.2rem 0.9rem;
-  padding: 0.7rem 1rem 0.8rem;
+  gap: 0 0.9rem;
+  padding: 0.4rem 1rem 0.45rem;
 }
 .season-head .board-year {
-  font-size: clamp(3rem, 12vw, 5.5rem);
+  font-size: clamp(2.5rem, 9vw, 3.5rem);
 }
 .season-head .board-unit {
-  font-size: clamp(1.25rem, 4vw, 1.875rem);
+  font-size: clamp(1.125rem, 3.4vw, 1.5rem);
   margin-inline-start: -0.5rem;
 }
 .season-head .board-title {
-  flex-basis: 100%;
-  font-size: clamp(1rem, 2.6vw, 1.25rem);
+  font-size: clamp(0.9375rem, 2.2vw, 1.125rem);
   color: var(--board-soft);
   font-weight: 700;
 }
@@ -307,11 +329,18 @@ main:focus {
   height: 0.8em;
 }
 
-/* トップ: 今オフの動き（ライン表） */
+/* トップ: 今オフの動き（ライン表）。セ・パは別の表で、板の中が 62rem 以上あれば左右に並べる */
 .board-top {
-  margin: 1.25rem 0 0;
-  padding: 0.9rem 1rem 1rem;
-  container-type: inline-size;
+  margin: 1rem 0 0;
+  padding: 0.6rem 1rem 0.75rem;
+  container: board / inline-size;
+}
+.board-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 1.25rem;
+  margin-bottom: 0.5rem;
 }
 .board-top h1 {
   display: flex;
@@ -320,27 +349,37 @@ main:focus {
   gap: 0 0.5rem;
 }
 .board-top .board-year {
-  font-size: clamp(3.25rem, 14vw, 6rem);
+  font-size: clamp(2.75rem, 10vw, 4.5rem);
 }
 .board-top .board-unit {
-  font-size: clamp(1.25rem, 4.2vw, 2rem);
+  font-size: clamp(1.25rem, 3.6vw, 1.75rem);
 }
 .board-meta {
-  margin: 0.35rem 0 0.75rem;
+  margin: 0;
   color: var(--board-soft);
   font-size: var(--step--1);
+}
+.leagues {
+  display: grid;
+  gap: 0.75rem 1.5rem;
+}
+@container board (width >= 62rem) {
+  .leagues {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.league-wrap {
+  container: league / inline-size;
 }
 .line-score {
   width: 100%;
   border-collapse: collapse;
   font-variant-numeric: tabular-nums;
-}
-.line-score caption {
-  text-align: start;
+  line-height: 1.2;
 }
 .line-score th,
 .line-score td {
-  padding: 0.3rem 0.45rem;
+  padding: 0.2rem 0.45rem;
   border-bottom: 1px solid var(--board-line);
 }
 .line-score thead th {
@@ -363,19 +402,11 @@ main:focus {
 .line-score tbody th a {
   display: inline-flex;
   align-items: center;
-  min-block-size: 32px;
+  min-block-size: 30px;
   text-decoration: none;
 }
 .line-score tbody th a:hover {
   text-decoration: underline;
-}
-.line-score .league th {
-  font-family: var(--gothic);
-  font-weight: 400;
-  font-size: var(--step--2);
-  color: var(--board-soft);
-  padding-top: 0.7rem;
-  border-bottom-color: var(--board-ink);
 }
 .line-score td {
   text-align: center;
@@ -391,9 +422,16 @@ main:focus {
   color: var(--board-soft);
   font-weight: 700;
 }
-@container (width < 34rem) {
+@container league (width < 30rem) {
   .line-score .wide {
     display: none;
+  }
+  /* 縦に積んだセ・パの 2 枚で、数字の列の位置をそろえる */
+  .line-score {
+    table-layout: fixed;
+  }
+  .line-score thead th:first-child {
+    width: 52%;
   }
 }
 
@@ -415,13 +453,23 @@ main:focus {
 .meta-line strong {
   color: var(--ink);
 }
+/* 説明の 1 行と前後の年度のリンクを同じ段に（幅が足りなければ折り返す） */
+.season-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  /* 折り返したとき、説明の文中のリンクと前後の年度のリンクを離す（2.5.8） */
+  gap: 0.25rem 1.5rem;
+}
+.season-meta .meta-line {
+  margin: 0;
+}
 .year-step {
   display: flex;
-  justify-content: space-between;
   flex-wrap: wrap;
   gap: 0.25rem 1rem;
   font-size: var(--step--1);
-  margin-top: 0.4rem;
 }
 /* 文中ではない単独のリンクは、文字の基本の大きさの設定にかかわらず 24px 以上の高さにする（WCAG 2.5.8） */
 .year-step a,
@@ -446,6 +494,16 @@ main:focus {
 .link-row a {
   white-space: nowrap;
 }
+/* 道具の帯: 球団別のリンクと絞り込みを 1 つの帯に（貼り付けない。2.4.11） */
+.season-tools {
+  margin-top: 0.5rem;
+  padding: 0.3rem 0;
+  border-block: 1px solid var(--rule);
+}
+.season-tools .link-row {
+  margin: 0;
+  gap: 0 0.7rem;
+}
 .section-head {
   font-size: var(--step-2);
   padding-bottom: 0.3rem;
@@ -463,11 +521,8 @@ main:focus {
 .filters {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
+  gap: 0.25rem 1.25rem;
   align-items: center;
-  padding: 0.7rem 0;
-  margin-top: 1rem;
-  border-block: 1px solid var(--rule);
   font-size: var(--step--1);
 }
 .filters label {
@@ -497,18 +552,32 @@ main:focus {
 /* ---------- 区分ごとの表 ---------- */
 
 .section {
-  margin-top: 2.25rem;
+  margin-top: 1.5rem;
 }
-.section > h2 {
+/* 区分の見出しと注記を 1 段に（注記は見出しの右。幅が足りなければ見出しの下） */
+.section-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 1.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid var(--ink);
+}
+.section-bar h2 {
   font-size: var(--step-2);
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0 0.75rem;
-  padding-bottom: 0.3rem;
-  border-bottom: 2px solid var(--ink);
 }
-.section > h2 .count {
+.section-notes {
+  flex: 1 1 22rem;
+}
+.section-notes .section-note {
+  margin: 0;
+  line-height: 1.5;
+}
+.section-bar h2 .count {
   font-family: var(--gothic);
   font-weight: 400;
   font-size: var(--step--1);
@@ -526,37 +595,39 @@ main:focus {
   margin-top: 0.25rem;
   container-type: inline-size;
 }
+/* 列は中身の幅（表は width: auto。余りは表の右に残る）。文字 14px・行の高さ 1.35・上下の余白 0.3rem で、1 行 34px 前後 */
 table.record {
-  width: 100%;
   border-collapse: collapse;
-  font-size: var(--step--1);
+  font-size: var(--step-t);
+  line-height: 1.35;
   font-variant-numeric: tabular-nums;
 }
 table.record th,
 table.record td {
   text-align: start;
   vertical-align: top;
-  padding: 0.42rem 0.6rem 0.42rem 0;
+  padding: 0.3rem 1rem 0.3rem 0;
   border-bottom: 1px solid var(--rule);
 }
 table.record thead th {
   font-weight: 400;
+  font-size: var(--step--1);
   color: var(--ink-soft);
   border-bottom: 1px solid var(--ink);
   white-space: nowrap;
-  padding-top: 0.6rem;
+  vertical-align: bottom;
+  padding-top: 0.45rem;
 }
 table.record tbody th {
   font-weight: 700;
   white-space: nowrap;
 }
-table.record td.num,
-table.record th.num {
+/* 数字と日付は右揃えの等幅数字（縦に桁がそろう）。見出しもデータに合わせる */
+table.record .num,
+table.record td.date {
   text-align: end;
-  padding-inline-end: 0.9rem;
   white-space: nowrap;
 }
-table.record td.date,
 table.record td.team {
   white-space: nowrap;
 }
@@ -572,72 +643,201 @@ table.record .src a {
   white-space: nowrap;
   line-height: 24px;
 }
-table.record tbody tr:hover {
+/* 単位（「38歳」の「歳」、「在籍12年」の「在籍」など）は、列名の無い 2〜3 行の行に組み替えたときだけ出す */
+table.record .u {
+  display: none;
+}
+/* 乗せた行・フォーカスのある行を薄く塗る（横に目を動かす間に行を見失わないように。罫線はそのまま） */
+table.record tbody tr:not(.era):hover,
+table.record tbody tr:focus-within {
   background: var(--paper-2);
 }
+/* 球団ページの、名前が変わる所の区切り（大洋→横浜など） */
+table.record tr.era th {
+  font-weight: 400;
+  font-size: var(--step--1);
+  color: var(--ink-soft);
+  padding-top: 0.6rem;
+  border-bottom-color: var(--line);
+}
+table.record .era-span {
+  margin-inline-start: 0.25em;
+}
+/* 人物ページの去就の記録: 出来事（行見出し）は長いことがあるので折り返す */
+table.timeline-table tbody th {
+  white-space: normal;
+}
+/* 新着の表: 先頭 5 件と「ほか N 件」の 2 つの表で列がずれないよう、列の幅を固定する。列名は読み上げだけ */
+table.fresh-table {
+  width: 100%;
+  table-layout: fixed;
+}
+table.fresh-table .c-date {
+  width: 3.75rem;
+}
+table.fresh-table .c-team {
+  width: 7.5rem;
+}
+table.fresh-table .c-name {
+  width: 8.5rem;
+}
+table.fresh-table thead {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+table.fresh-table tbody th {
+  white-space: normal;
+}
 
-/* 幅が足りないときは 1 行を 1 枚に組み替える。列名は各セルの data-label を前に出す */
+/* PC（64rem 以上）: 表の見出し行を画面の上端に貼り付ける。この幅では表が枠からはみ出さないので、枠の横送りをやめて
+   画面に対して貼り付くようにする。フォーカスした行が見出し行の下に隠れないよう、見出し行より高い scroll-padding を取る
+   （WCAG 2.4.11、技法 C43）。画面に貼り付くのは、この見出し行と下端の戻りリンクの帯だけ */
+@media (min-width: 64rem) {
+  html {
+    scroll-padding-top: 2.5rem;
+  }
+  .table-wrap {
+    overflow-x: visible;
+  }
+  table.record thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--paper);
+    border-bottom: 0;
+    box-shadow: inset 0 -1px 0 var(--ink);
+  }
+}
+
+/* 狭いとき（表の置かれた幅が 40rem 未満）、人の行の表（.stack）は 1 件を 2〜3 行の行に組み替える。
+   並び（order）: .l0 → 名前（th）→ .l1 → 日付（右端）／改行／.lead（何が起きたか）／改行／残り（位置・年齢・在籍・出典）を小さく。
+   列名は画面に出さず、読み上げ用に data-label を見えない形でセルの前に置く。
+   リンクは 24px 四方より小さくなるが、2.5.8 の「間隔」の条件で満たす（同じ行のリンクは横に離れ、1 行目と 3 行目のリンクは
+   縦に 24px 以上離れる。移籍の表だけ 1・2 行目の両方に球団のリンクがあるので、行の間を空ける） */
 @container (width < 40rem) {
-  table.record,
-  table.record tbody,
-  table.record tr,
-  table.record th,
-  table.record td {
+  table.record.stack,
+  table.record.stack tbody,
+  table.record.stack tr,
+  table.record.stack th,
+  table.record.stack td {
     display: block;
   }
-  table.record thead {
+  table.record.stack thead {
     display: none;
   }
-  table.record tbody tr {
+  table.record.stack tbody tr {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
-    gap: 0.1rem 1rem;
-    padding: 0.65rem 0;
+    column-gap: 0.75rem;
+    padding: 0.25rem 0;
+    /* 1 件の中の行は詰め（DADS の Dense: 120%）、件と件の間は余白と罫線で分ける */
+    line-height: 1.2;
     border-bottom: 1px solid var(--rule);
   }
-  table.record tbody tr:hover {
-    background: none;
+  table.record.stack tbody tr::before,
+  table.record.stack tbody tr::after {
+    content: "";
+    flex-basis: 100%;
+    order: 4;
   }
-  table.record tbody th,
-  table.record td {
+  table.record.stack tbody tr::after {
+    order: 6;
+  }
+  table.record.stack.move tbody tr {
+    /* 1 行目（移籍元）と 2 行目（移籍先）のリンクの中心を 24px 以上離す（1 行 16.8px ＋ 8px） */
+    row-gap: 0.5rem;
+  }
+  table.record.stack th,
+  table.record.stack td {
     border: 0;
     padding: 0;
     white-space: normal;
+    order: 7;
+    font-size: var(--step--1);
+    color: var(--ink-soft);
   }
-  table.record tbody th {
-    order: -3;
-    flex-basis: 100%;
-    font-size: var(--step-0);
+  table.record.stack td.l0 {
+    order: 0;
+    color: var(--ink);
   }
-  table.record td.lead {
-    order: -2;
-    font-size: var(--step-0);
-    font-weight: 700;
+  table.record.stack tbody th {
+    order: 1;
+    font-size: var(--step-t);
+    color: var(--ink);
   }
-  table.record td.num {
-    text-align: start;
-    padding: 0;
+  table.record.stack td.l1 {
+    order: 2;
+    font-size: var(--step-t);
+    color: var(--ink);
   }
-  table.record td:empty {
+  table.record.stack td.date {
+    order: 3;
+    margin-inline-start: auto;
+  }
+  table.record.stack td.lead {
+    order: 5;
+    font-size: var(--step-t);
+    color: var(--ink);
+  }
+  table.record.stack a {
+    display: inline;
+    min-block-size: 0;
+    min-inline-size: 0;
+  }
+  table.record.stack .src a {
+    line-height: inherit;
+  }
+  table.record.stack td:empty {
     display: none;
   }
-  table.record td[data-label]::before {
-    content: attr(data-label);
-    color: var(--ink-soft);
-    font-size: var(--step--2);
-    font-weight: 400;
-    margin-inline-end: 0.4em;
+  table.record.stack .u {
+    display: inline;
   }
-  table.record td.src {
-    flex-basis: 100%;
+  /* 状態の印（理由未調査など）が 1 行目を高くしないように */
+  table.record.stack .tag {
+    line-height: 1.2;
+    vertical-align: baseline;
+  }
+  table.record.stack td[data-label]::before {
+    content: attr(data-label) " ";
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  /* 数字を縦に比べる表（.stack でない表）は狭くても表のまま。見出しは折り返してよく、
+     はみ出すときは枠の中で横に送り、先頭の列（行見出し）を固定する（1.4.10 が表に認める例外） */
+  table.record:not(.stack) th,
+  table.record:not(.stack) td {
+    padding-inline-end: 0.6rem;
+  }
+  table.record:not(.stack) thead th {
+    white-space: normal;
+  }
+  table.record:not(.stack) tbody tr:not(.era) th:first-child {
+    position: sticky;
+    inset-inline-start: 0;
+    background: var(--paper);
+  }
+  table.record:not(.stack) tbody tr:not(.era):hover th:first-child,
+  table.record:not(.stack) tbody tr:focus-within th:first-child {
+    background: var(--paper-2);
   }
 }
 
 details.minor {
   margin-top: 0.6rem;
 }
-details.minor summary {
+details.minor summary,
+details.fresh-more summary {
   cursor: pointer;
   min-block-size: 32px;
   font-size: var(--step--1);
@@ -693,32 +893,14 @@ details.minor summary {
 /* ---------- 新着 ---------- */
 
 .fresh {
-  margin-top: 1.5rem;
+  margin-top: 1.25rem;
+  /* 新着の表も、狭いときは 2 行の行に組み替える（table.record.stack の @container の基準） */
+  container-type: inline-size;
 }
 .fresh h2 {
   font-size: var(--step-1);
   padding-bottom: 0.25rem;
   border-bottom: 1px solid var(--ink);
-}
-.fresh ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  font-size: var(--step--1);
-}
-.fresh li {
-  padding: 0.4rem 0;
-  border-bottom: 1px solid var(--rule);
-}
-.fresh .date {
-  display: inline-block;
-  min-width: 3.4em;
-  color: var(--ink-soft);
-  font-variant-numeric: tabular-nums;
-}
-.fresh li a {
-  display: inline-block;
-  min-block-size: 24px;
 }
 
 /* トップの区分ごとの件数 */
@@ -954,38 +1136,6 @@ details.minor summary {
   border-top: 8px double var(--ink-soft);
 }
 
-.timeline ol {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.timeline li {
-  display: grid;
-  grid-template-columns: 7.5rem 1fr;
-  gap: 0.25rem 1rem;
-  padding: 0.6rem 0;
-  border-bottom: 1px solid var(--rule);
-}
-.timeline .when {
-  color: var(--ink-soft);
-  font-size: var(--step--1);
-  font-variant-numeric: tabular-nums;
-}
-.timeline .what {
-  font-weight: 700;
-}
-.timeline .detail {
-  grid-column: 2;
-  font-size: var(--step--1);
-  color: var(--ink-soft);
-}
-.timeline .detail a,
-.timeline .when a {
-  display: inline-block;
-  min-block-size: 24px;
-  margin-inline-end: 0.6rem;
-}
-
 /* ---------- 文章ページ ---------- */
 
 .prose {
@@ -1159,15 +1309,29 @@ details.minor summary {
 /* ---------- 狭い画面 ---------- */
 
 @media (max-width: 640px) {
-  .timeline li {
-    grid-template-columns: 1fr;
+  /* 絞り込みは「区分・球団」で 1 行、「育成・件数」で 1 行 */
+  .filters {
+    gap: 0.25rem 0.9rem;
   }
-  .timeline .detail {
-    grid-column: 1;
+  .filters select {
+    max-inline-size: 8.5rem;
   }
-  .filters output {
-    margin-inline-start: 0;
-    width: 100%;
+  /* 球団別のリンクは 12 球団を 2 行に（390px 幅でセ・パが 1 行ずつ。もっと細い幅では 3 行）。
+     「球団別に見る：」は読み上げだけにする（すぐ下の絞り込みの「球団」と並び、リンクの印と下線で行き先は分かる） */
+  .season-tools .link-row {
+    font-size: var(--step--2);
+    gap: 0 0.45rem;
+  }
+  .season-tools .link-row .team-mark {
+    margin-inline-end: 0.25em;
+  }
+  .season-tools .link-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
   .decade {
     grid-template-columns: 1fr;

@@ -19,6 +19,20 @@ const name = displayName(f);
 const current = isCurrent(team);
 const seasons = teamSeasons(team);
 const list = seasons.map((s) => ({ season: s, short: shortOf(team, s), ...teamCounts(teamSeasonRows(team, s), team) }));
+// 球団名は毎行には出さず、名前が変わる所で区切る（同じ名前が続く間をひとまとまりに。名前が 1 つだけなら区切らない）
+const groups: { short: string; items: typeof list }[] = [];
+for (const x of list) {
+  const last = groups[groups.length - 1];
+  if (last && last.short === x.short) last.items.push(x);
+  else groups.push({ short: x.short, items: [x] });
+}
+const grouped = groups.length > 1;
+const span = (items: typeof list) => {
+  const ys = items.map((x) => x.season);
+  const lo = Math.min(...ys);
+  const hi = Math.max(...ys);
+  return lo === hi ? `${lo}年度` : `${lo}〜${hi}年度`;
+};
 const off = currentOffSeason(todayJst());
 const now = current ? list.find((x) => x.season === off) : undefined;
 
@@ -49,21 +63,23 @@ const description = `${name}（${yearsText(f)}）から出た人・加わった�
       <table class="record">
         <caption class="sr-only">{name}の年度ごとの出入り（新しい順）</caption>
         <thead>
-          <tr><th scope="col">年度</th><th scope="col">球団名</th><th scope="col" class="num">出た人</th><th scope="col" class="num">加わった人</th><th scope="col" class="num">うち引退</th><th scope="col" class="num">うち戦力外・自由契約</th><th scope="col" class="num">うちFA</th></tr>
+          <tr><th scope="col">年度</th><th scope="col" class="num">出た人</th><th scope="col" class="num">加わった人</th><th scope="col" class="num">うち引退</th><th scope="col" class="num">うち戦力外・自由契約</th><th scope="col" class="num">うちFA</th></tr>
         </thead>
-        <tbody>
-          {list.map((x) => (
-            <tr>
-              <th scope="row"><a href={`${base}/teams/${team}/${x.season}/`}>{x.season}年オフ</a></th>
-              <td data-label="球団名">{x.short}</td>
-              <td class="num lead" data-label="出た人">{x.out}人</td>
-              <td class="num lead" data-label="加わった人">{x.in ? `${x.in}人` : ""}</td>
-              <td class="num" data-label="うち引退">{x.bySection.retire || ""}</td>
-              <td class="num" data-label="うち戦力外・自由契約">{x.bySection.release || ""}</td>
-              <td class="num" data-label="うちFA">{x.bySection.fa || ""}</td>
-            </tr>
-          ))}
-        </tbody>
+        {groups.map((g) => (
+          <tbody>
+            {grouped && <tr class="era"><th scope="rowgroup" colspan="6">{g.short}<span class="era-span">（{span(g.items)}）</span></th></tr>}
+            {g.items.map((x) => (
+              <tr>
+                <th scope="row"><a href={`${base}/teams/${team}/${x.season}/`}>{x.season}年オフ</a></th>
+                <td class="num">{x.out}人</td>
+                <td class="num">{x.in ? `${x.in}人` : ""}</td>
+                <td class="num">{x.bySection.retire || ""}</td>
+                <td class="num">{x.bySection.release || ""}</td>
+                <td class="num">{x.bySection.fa || ""}</td>
+              </tr>
+            ))}
+          </tbody>
+        ))}
       </table>
     </div>
   </section>

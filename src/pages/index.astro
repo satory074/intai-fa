@@ -1,15 +1,14 @@
 ---
 /**
- * トップ: 今オフの動き。スコアボードの板に 12 球団の出入り（ライン表）、その下に新着・区分ごとの件数・検索・年度の一覧。
+ * トップ: 今オフの動き。スコアボードの板に 12 球団の出入り（ライン表。セ・パを別の表にし、幅があれば左右に並べる）、その下に新着・区分ごとの件数・検索・年度の一覧。
  * 「今オフ」は currentOffSeason（10〜12 月はその年、1〜9 月は前年）。
  */
 import Layout from "../components/Layout.astro";
 import SearchBox from "../components/SearchBox.astro";
-import Tags from "../components/Tags.astro";
-import Team from "../components/Team.astro";
+import FreshTable from "../components/FreshTable.astro";
 import { dataset } from "../lib/data";
 import { currentOffSeason, recentRows, rowsForSeason, SECTIONS, teamCounts, teamSeasons } from "../lib/rows";
-import { approxPeople, md, todayJst, ymd } from "../lib/format";
+import { approxPeople, todayJst, ymd } from "../lib/format";
 import { CURRENT_TEAM_IDS, franchise, shortOf } from "../lib/teams";
 import { LEAGUE_LABEL } from "../lib/team-view";
 
@@ -46,26 +45,29 @@ const cell = (n: number) => (n ? String(n) : "0");
 
 <Layout title={title} description={description}>
   <section class="board board-top" aria-labelledby="now-h">
-    <h1 id="now-h"><span class="board-year">{season}</span><span class="board-unit">年オフの動き</span></h1>
-    <p class="board-meta">{people}人の去就を収録・最終更新 {ymd(ds.updated)}</p>
-    <table class="line-score">
-      <caption class="sr-only">{season}年オフ 球団ごとの出入り（人数）</caption>
-      <thead>
-        <tr>
-          <th scope="col">球団</th>
-          <th scope="col" class="wide">引退</th>
-          <th scope="col" class="wide">戦力外</th>
-          <th scope="col" class="wide">FA</th>
-          <th scope="col" class="wide">移籍</th>
-          <th scope="col" class="wide">指導者</th>
-          <th scope="col">出た</th>
-          <th scope="col">加わった</th>
-        </tr>
-      </thead>
+    <div class="board-head">
+      <h1 id="now-h"><span class="board-year">{season}</span><span class="board-unit">年オフの動き</span></h1>
+      <p class="board-meta">{people}人の去就を収録・最終更新 {ymd(ds.updated)}</p>
+    </div>
+    <div class="leagues">
       {
         leagues.map((lg) => (
+          <div class="league-wrap">
+          <table class="line-score">
+            <caption class="sr-only">{season}年オフ {lg.label} 球団ごとの出入り（人数）</caption>
+            <thead>
+              <tr>
+                <th scope="col">{lg.label}</th>
+                <th scope="col" class="wide">引退</th>
+                <th scope="col" class="wide">戦力外</th>
+                <th scope="col" class="wide">FA</th>
+                <th scope="col" class="wide">移籍</th>
+                <th scope="col" class="wide">指導者</th>
+                <th scope="col">出た</th>
+                <th scope="col">加わった</th>
+              </tr>
+            </thead>
           <tbody>
-            <tr class="league"><th scope="rowgroup" colspan="8">{lg.label}</th></tr>
             {lg.teams.map((t) => (
               <tr>
                 <th scope="row" class={`t-${t.id}`}>
@@ -84,9 +86,11 @@ const cell = (n: number) => (n ? String(n) : "0");
               </tr>
             ))}
           </tbody>
+          </table>
+          </div>
         ))
       }
-    </table>
+    </div>
   </section>
 
   <ul class="counts" aria-label={`${season}年オフの区分ごとの件数`}>
@@ -97,23 +101,7 @@ const cell = (n: number) => (n ? String(n) : "0");
   <section class="fresh" aria-labelledby="fresh-h">
     <h2 id="fresh-h">最近の更新（7日以内）</h2>
     {fresh.length === 0 && <p class="empty">この 7 日に載った去就はありません。<a href={`${base}/${season}/`}>{season}年オフの一覧</a>から見られます。</p>}
-    <ul>
-      {
-        fresh.map((r) => (
-          <li>
-            <span class="date">{md(r.date ?? r.fresh)}</span>
-            <Team id={r.team} season={r.season} />
-            {" "}
-            <a href={`${base}/people/${r.personId}/`}>{r.person.name}</a>
-            {" "}
-            {r.section === "fa" ? `${r.label}${r.outcome ? `・${r.outcome}` : ""}` : r.label}
-            {r.outcome && r.section !== "fa" && <span class="arrow">→</span>}
-            {r.section !== "fa" && r.outcome}
-            <Tags row={r} />
-          </li>
-        ))
-      }
-    </ul>
+    {fresh.length > 0 && <FreshTable rows={fresh} caption="最近の更新（7日以内）" />}
   </section>
 
   <SearchBox id="q-top" />

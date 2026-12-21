@@ -82,10 +82,10 @@ const seasonsWithRows = new Set(events.map((e) => e.season).filter((s) => rowsFo
             <tbody>
               {career.map((s) => (
                 <tr>
-                  <td class="date lead" data-label="年">{yearsText(s)}</td>
+                  <td class="years">{yearsText(s)}</td>
                   <th scope="row" class="team"><Team id={s.franchise} season={s.from} />{s.short !== shortOf(s.franchise, s.from) ? `（${s.short}）` : ""}</th>
-                  <td data-label="立場">{ROLE_LABEL[s.role]}</td>
-                  <td data-label="補足">{s.note ?? ""}</td>
+                  <td>{ROLE_LABEL[s.role]}</td>
+                  <td>{s.note ?? ""}</td>
                 </tr>
               ))}
             </tbody>
@@ -102,31 +102,38 @@ const seasonsWithRows = new Set(events.map((e) => e.season).filter((s) => rowsFo
   <section class="timeline" aria-labelledby="tl-h">
     <h2 id="tl-h" class="section-head">去就の記録</h2>
     {events.length === 0 && <p class="empty">記録している去就はまだありません。</p>}
-    <ol>
-      {
-        events.map((e) => (
-          <li class={`t-${e.team ?? ""}`}>
-            <span class="when">
-              {seasonsWithRows.has(e.season) ? <a href={`${base}/${e.season}/`}>{e.season}年オフ</a> : `${e.season}年オフ`}
-              {e.date && <> {md(e.date)}</>}
-            </span>
-            <span class="what">
-              {EVENT_LABEL[e.type]}
-              {e.role && `（${e.fromRole ? `${e.fromRole} → ` : ""}${e.role}）`}
-              <Tags row={{ status: e.status, unresearched: unresearchedOf(e), ikusei: Boolean(e.ikusei) }} />
-            </span>
-            <span class="detail">
-              {e.team && <Team id={e.team} season={e.season} />}
-              {(e.toTeam || e.toOrg) && <span class="arrow">→</span>}
-              {e.toTeam && <Team id={e.toTeam} season={e.season} />}
-              {e.toOrg && e.toOrg.name}
-              {e.note && <>　{e.note}</>}
-              {e.date && <>　{ymd(e.date)}</>}
-              　<Sources sources={e.sources} />
-            </span>
-          </li>
-        ))
-      }
-    </ol>
+    {
+      events.length > 0 && (
+        <div class="table-wrap" role="region" aria-labelledby="tl-h" tabindex="0">
+          <table class="record stack timeline-table">
+            <caption class="sr-only">{person.name}の去就（古い順）</caption>
+            <thead>
+              <tr><th scope="col">年度</th><th scope="col" class="num">日付</th><th scope="col">出来事</th><th scope="col">球団・詳細</th><th scope="col">出典</th></tr>
+            </thead>
+            <tbody>
+              {events.map((e) => (
+                <tr>
+                  <td class="l0" data-label="年度">{seasonsWithRows.has(e.season) ? <a href={`${base}/${e.season}/`}>{e.season}年オフ</a> : `${e.season}年オフ`}</td>
+                  <td class="date" data-label="日付">{e.date ? md(e.date) : ""}</td>
+                  <th scope="row">
+                    {EVENT_LABEL[e.type]}
+                    {e.role && `（${e.fromRole ? `${e.fromRole} → ` : ""}${e.role}）`}
+                    <Tags row={{ status: e.status, unresearched: unresearchedOf(e), ikusei: Boolean(e.ikusei) }} />
+                  </th>
+                  <td class="lead" data-label="球団・詳細">
+                    {e.team && <Team id={e.team} season={e.season} />}
+                    {(e.toTeam || e.toOrg) && <span class="arrow">→</span>}
+                    {e.toTeam && <Team id={e.toTeam} season={e.season} />}
+                    {e.toOrg && e.toOrg.name}
+                    {e.note && <>　{e.note}</>}
+                  </td>
+                  <td class="src" data-label="出典"><Sources sources={e.sources} /></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )
+    }
   </section>
 </Layout>

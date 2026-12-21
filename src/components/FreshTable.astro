@@ -1,0 +1,46 @@
+---
+/**
+ * 新着（最近の更新）の表。日付・球団・名前・動きの位置を行ごとにそろえる（以前は 1 行の文で、球団名の長さで名前がずれていた）。
+ * トップは全件を 1 つの表に、年度のページは先頭の 5 件と「ほか N 件」（details の中のもう 1 つの表）に分ける。
+ * 2 つの表の列がずれないよう、列の幅は固定（global.css の table.fresh-table）。狭い幅では他の表と同じく 2 行の行に組み替える。
+ * data-* は年度のページの絞り込み用。
+ */
+import type { Row } from "../lib/rows";
+import { md } from "../lib/format";
+import Tags from "./Tags.astro";
+import Team from "./Team.astro";
+
+interface Props {
+  rows: Row[];
+  caption: string;
+  /** 球団名の表記に使う年度（年度のページはその年度。省略すると行ごとの年度） */
+  season?: number;
+}
+const { rows, caption, season } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const what = (r: Row) => (r.section === "fa" ? `${r.label}${r.outcome ? `・${r.outcome}` : ""}` : r.label);
+---
+
+<table class="record stack fresh-table">
+  <caption class="sr-only">{caption}</caption>
+  <colgroup><col class="c-date" /><col class="c-team" /><col class="c-name" /><col /></colgroup>
+  <thead>
+    <tr><th scope="col" class="num">日付</th><th scope="col">球団</th><th scope="col">名前</th><th scope="col">動き</th></tr>
+  </thead>
+  <tbody>
+    {
+      rows.map((r) => (
+        <tr data-teams={[r.team, r.toTeam, r.outcomeTeam].filter(Boolean).join(" ")} data-ikusei={r.ikusei ? "1" : "0"} data-row-section={r.section}>
+          <td class="date" data-label="日付">{md(r.date ?? r.fresh)}</td>
+          <td class="team l1" data-label="球団"><Team id={r.team} season={season ?? r.season} /></td>
+          <th scope="row"><a href={`${base}/people/${r.personId}/`}>{r.person.name}</a></th>
+          <td class="lead" data-label="動き">
+            {what(r)}
+            {r.outcome && r.section !== "fa" && <><span class="arrow">→</span>{r.outcome}</>}
+            <Tags row={r} />
+          </td>
+        </tr>
+      ))
+    }
+  </tbody>
+</table>

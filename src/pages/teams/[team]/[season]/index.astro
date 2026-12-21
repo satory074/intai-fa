@@ -34,14 +34,16 @@ const description = `${season}年オフの${f.full && season >= 2005 && f.eras[f
   crumbs={[{ label: "球団", href: `${base}/teams/` }, { label: teamName, href: `${base}/teams/${team}/` }, { label: `${season}年オフ` }]}
 >
   <SeasonHead season={season} title={`${name}の去就`} team={team} />
-  <p class="meta-line">
-    {name}から出た人 <strong>{c.out}人</strong>
-    {c.in > 0 && <>・トレード・FA などで加わった人 <strong>{c.in}人</strong></>}。
-    <a href={`${base}/${season}/`}>{season}年オフの全球団</a>
-  </p>
-  <nav class="year-step" aria-label="前後の年度">
-    <span>{next && <a href={`${base}/teams/${team}/${next}/`}>{next}年オフの{shortOf(team, next)}へ</a>}</span>
-    <span>{prev && <a href={`${base}/teams/${team}/${prev}/`}>{prev}年オフの{shortOf(team, prev)}へ</a>}</span>
-  </nav>
+  <div class="season-meta">
+    <p class="meta-line">
+      {name}から出た人 <strong>{c.out}人</strong>
+      {c.in > 0 && <>・トレード・FA などで加わった人 <strong>{c.in}人</strong></>}。
+      <a href={`${base}/${season}/`}>{season}年オフの全球団</a>
+    </p>
+    <nav class="year-step" aria-label="前後の年度">
+      {next && <a href={`${base}/teams/${team}/${next}/`}>{next}年オフの{shortOf(team, next)}へ</a>}
+      {prev && <a href={`${base}/teams/${team}/${prev}/`}>{prev}年オフの{shortOf(team, prev)}へ</a>}
+    </nav>
+  </div>
   <SeasonView rows={rows} season={season} teamFilter={false} teamLinks={false} />
 </Layout>

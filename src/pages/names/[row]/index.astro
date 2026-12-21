@@ -38,8 +38,8 @@ const list = [...ds.people.values()]
         {list.map(({ p, from, to, teams }) => (
           <tr>
             <th scope="row"><a href={`${base}/people/${p.id}/`}>{p.name}</a></th>
-            <td class="date" data-label="在籍">{from ? `${from}${to && to !== from ? `〜${to}` : ""}` : ""}</td>
-            <td data-label="球団（選手として）">{teams.join("、")}</td>
+            <td class="years">{from ? `${from}${to && to !== from ? `〜${to}` : ""}` : ""}</td>
+            <td>{teams.join("、")}</td>
           </tr>
         ))}
       </tbody>
