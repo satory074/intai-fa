@@ -13,12 +13,18 @@
  * 列名（ラベル）は画面に出さない。値に単位を付けて読める形にし（class="u" の span は組み替えたときだけ見える）、
  * 読み上げ用に各セルの data-label を見えない形で前に置く。だから th と data-label の列名はそろえること
  * （見える文字に列名が入っているセル（在籍）には data-label を付けない）。
- * data-* は絞り込み（球団・育成）用。JS が無くても全行が見える。
- * 区分のタブの中では見出しの区分名を読み上げだけにする（タブに同じ名前がある）。件数（data-count）は絞り込みに合わせて書き換わる。
+ * 区分のタブの中では見出しの区分名を読み上げだけにする（タブに同じ名前がある）。
+ *
+ * 並べ替え: 見出しの列名を押すと、その列で昇順・降順を切り替える（下のスクリプトが列名をボタンに包む。JS が無ければ並べ替えは無く、表はそのまま読める）。
+ * 値はセルの data-value（無ければ文字）で比べる。球団・移籍元・移籍先は teams.yaml の球団の順、位置は投・捕・内・外、名前は五十音の行
+ * （データにあるのは姓の頭の行だけなので、同じ行の中は漢字の順）、過去の球団はその数。空の値は向きにかかわらず最後、同じ値は元の順（日付順）。
+ * 狭い画面（行を組み替える幅）では、見出し行を小さなボタンの列として表の上に出す。
  */
 import type { Row, SectionKey } from "../lib/rows";
 import { md } from "../lib/format";
 import { dataset, pastTeams } from "../lib/data";
+import { franchises } from "../lib/teams";
+import { KANA_ROWS } from "../lib/kana";
 import Team from "./Team.astro";
 import Pos from "./Pos.astro";
 import PastTeams from "./PastTeams.astro";
@@ -41,8 +47,6 @@ const main = rows.filter((r) => !r.minor);
 const minor = rows.filter((r) => r.minor);
 const ikuseiCount = rows.filter((r) => r.ikusei).length;
 const countText = section === "staff" ? `${rows.length}件` : `${rows.length}人${ikuseiCount ? `（うち育成${ikuseiCount}人）` : ""}`;
-// 球団の絞り込みは、見えている球団（球団・移籍元・移籍先・FA の結果）で。その後の球団は表に出さないので含めない
-const teamsAttr = (r: Row) => [r.team, r.toTeam].filter(Boolean).join(" ");
 const person = (r: Row) => `${base}/people/${r.personId}/`;
 const thisYear = new Date().getFullYear();
 const result = (r: Row) => r.outcome ?? (season >= thisYear ? "交渉中" : "");
@@ -63,6 +67,17 @@ const cols = COLS[section === "staff" || section === "move" || section === "fa" 
   (c) => (showResult || c !== "結果") && (showIk || c !== "育成") && (showPast || c !== "過去の球団"),
 );
 const NUM_COLS = new Set(["日付", "年齢", "在籍"]);
+// 並べ替えの比べ方（number は data-value を数で、text は文字で）
+const SORT_TYPE: Record<string, "number" | "text"> = {
+  日付: "text", 球団: "number", 名前: "text", 育成: "number", 位置: "number", 年齢: "number", 在籍: "number",
+  過去の球団: "number", 移籍元: "number", 移籍先: "number", 結果: "text", 内容: "text",
+};
+const teamRank = new Map(franchises().map((f, i) => [f.id, i]));
+const kanaRank = new Map(KANA_ROWS.map((k, i) => [k.label, i]));
+const POS_RANK: Record<string, number> = { 投手: 1, 捕手: 2, 内野手: 3, 外野手: 4 };
+const sortTeam = (id?: string) => (id ? (teamRank.get(id) ?? 99) : "");
+const sortName = (r: Row) => `${String(kanaRank.get(r.person.kanaRow ?? "") ?? 99).padStart(2, "0")}${r.person.name}`;
+const sortPos = (pos?: string) => (pos ? (POS_RANK[pos.split("→").pop()!.trim()] ?? 9) : "");
 const notes = [
   (section === "retire" || section === "release") && season > registerAsOf
     ? `「在籍」は在籍者名簿（${registerAsOf}年シーズン終了時）までの選手としての年数で、${season}年は含みません。`
@@ -76,48 +91,48 @@ const notes = [
 
 <section class="section" id={inTab ? undefined : section} data-section={section}>
   <div class="section-bar">
-    <h2 id={capId}><span class="sec-title">{title}</span> <span class="count" data-count data-unit={section === "staff" ? "件" : "人"}>{countText}</span></h2>
+    <h2 id={capId}><span class="sec-title">{title}</span> <span class="count">{countText}</span></h2>
     {notes.length > 0 && <div class="section-notes">{notes.map((n) => <p class="section-note">{n}</p>)}</div>}
   </div>
-  <div class="table-wrap" role="region" aria-labelledby={capId} tabindex="0" data-main>
-    <table class:list={["record", "stack", section === "move" && "move"]}>
+  <div class="table-wrap" role="region" aria-labelledby={capId} tabindex="0">
+    <table class:list={["record", "stack", section === "move" && "move"]} id={`tbl-${section}`} data-sortable>
       <caption class="sr-only">{season}年オフ {title}</caption>
       <thead>
-        <tr>{cols.map((c) => <th scope="col" class={NUM_COLS.has(c) ? "num" : undefined}>{c}</th>)}</tr>
+        <tr>{cols.map((c) => <th scope="col" class={NUM_COLS.has(c) ? "num" : undefined} data-sort={SORT_TYPE[c]}>{c}</th>)}</tr>
       </thead>
       <tbody>
         {
           main.map((r) => (
-            <tr data-teams={teamsAttr(r)} data-ikusei={r.ikusei ? "1" : "0"}>
-              <td class="date" data-label="日付">{md(r.date)}</td>
+            <tr>
+              <td class="date" data-label="日付" data-value={r.date ?? ""}>{md(r.date)}</td>
               {section === "move" ? (
                 <>
-                  <th scope="row"><a href={person(r)}>{r.person.name}</a></th>
-                  {showIk && <td class="ik">{r.ikusei && <><span class="ik-dot" aria-hidden="true">●</span><span class="ik-t">育成</span></>}</td>}
-                  <td class="pos-cell" data-label="位置"><Pos pos={r.pos} /></td>
-                  {showPast && <td class="past" data-label="過去の球団"><PastTeams teams={past.get(r.key)!} /></td>}
-                  <td class="team l1" data-label="移籍元"><Team id={r.team} season={season} link={teamLinks} /></td>
-                  <td class="team lead" data-label="移籍先">
+                  <th scope="row" data-value={sortName(r)}><a href={person(r)}>{r.person.name}</a></th>
+                  {showIk && <td class="ik" data-value={r.ikusei ? 1 : 0}>{r.ikusei && <><span class="ik-dot" aria-hidden="true">●</span><span class="ik-t">育成</span></>}</td>}
+                  <td class="pos-cell" data-label="位置" data-value={sortPos(r.pos)}><Pos pos={r.pos} /></td>
+                  {showPast && <td class="past" data-label="過去の球団" data-value={past.get(r.key)!.length}><PastTeams teams={past.get(r.key)!} /></td>}
+                  <td class="team l1" data-label="移籍元" data-value={sortTeam(r.team)}><Team id={r.team} season={season} link={teamLinks} /></td>
+                  <td class="team lead" data-label="移籍先" data-value={r.toTeam ? sortTeam(r.toTeam) : r.outcome ? 900 : ""}>
                     <span class="u" aria-hidden="true">→ </span>
                     {r.toTeam ? <Team id={r.toTeam} season={season} link={teamLinks} /> : r.outcome}
                   </td>
                 </>
               ) : section === "staff" ? (
                 <>
-                  <td class="team l1" data-label="球団"><Team id={r.team} season={season} link={teamLinks} /></td>
-                  <th scope="row"><a href={person(r)}>{r.person.name}</a></th>
+                  <td class="team l1" data-label="球団" data-value={sortTeam(r.team)}><Team id={r.team} season={season} link={teamLinks} /></td>
+                  <th scope="row" data-value={sortName(r)}><a href={person(r)}>{r.person.name}</a></th>
                   <td class="lead" data-label="内容">{r.label}</td>
-                  {showPast && <td class="past" data-label="過去の球団"><PastTeams teams={past.get(r.key)!} /></td>}
+                  {showPast && <td class="past" data-label="過去の球団" data-value={past.get(r.key)!.length}><PastTeams teams={past.get(r.key)!} /></td>}
                 </>
               ) : (
                 <>
-                  <td class="team l1" data-label="球団"><Team id={r.team} season={season} link={teamLinks} /></td>
-                  <th scope="row"><a href={person(r)}>{r.person.name}</a></th>
-                  {showIk && <td class="ik">{r.ikusei && <><span class="ik-dot" aria-hidden="true">●</span><span class="ik-t">育成</span></>}</td>}
-                  <td class="pos-cell" data-label="位置"><Pos pos={r.pos} /></td>
-                  <td class="num stat" data-label="年齢">{r.age != null && <>{r.age}<span class="u">歳</span></>}</td>
-                  {section !== "fa" && <td class="num stat">{r.years ? <><span class="u">在籍</span>{r.years}年</> : ""}</td>}
-                  {showPast && <td class="past" data-label="過去の球団"><PastTeams teams={past.get(r.key)!} /></td>}
+                  <td class="team l1" data-label="球団" data-value={sortTeam(r.team)}><Team id={r.team} season={season} link={teamLinks} /></td>
+                  <th scope="row" data-value={sortName(r)}><a href={person(r)}>{r.person.name}</a></th>
+                  {showIk && <td class="ik" data-value={r.ikusei ? 1 : 0}>{r.ikusei && <><span class="ik-dot" aria-hidden="true">●</span><span class="ik-t">育成</span></>}</td>}
+                  <td class="pos-cell" data-label="位置" data-value={sortPos(r.pos)}><Pos pos={r.pos} /></td>
+                  <td class="num stat" data-label="年齢" data-value={r.age ?? ""}>{r.age != null && <>{r.age}<span class="u">歳</span></>}</td>
+                  {section !== "fa" && <td class="num stat" data-value={r.years || ""}>{r.years ? <><span class="u">在籍</span>{r.years}年</> : ""}</td>}
+                  {showPast && <td class="past" data-label="過去の球団" data-value={past.get(r.key)!.length}><PastTeams teams={past.get(r.key)!} /></td>}
                   {showResult && <td class="lead" data-label="結果">{result(r)}</td>}
                 </>
               )}
@@ -129,22 +144,22 @@ const notes = [
   </div>
   {
     minor.length > 0 && (
-      <details class="minor" data-minor>
+      <details class="minor">
         <summary>同じ球団内の配置転換 {minor.length}件</summary>
         <div class="table-wrap" role="region" aria-label={`${title}の配置転換`} tabindex="0">
           <table class="record stack">
             <caption class="sr-only">{season}年オフ 配置転換</caption>
             <thead>
-              <tr>{COLS.staff.map((c) => <th scope="col" class={NUM_COLS.has(c) ? "num" : undefined}>{c}</th>)}</tr>
+              <tr>{["日付", "球団", "名前", "内容"].map((c) => <th scope="col" class={NUM_COLS.has(c) ? "num" : undefined}>{c}</th>)}</tr>
             </thead>
             <tbody>
               {minor.map((r) => (
-                <tr data-teams={teamsAttr(r)} data-ikusei="0">
+                <tr>
                   <td class="date" data-label="日付">{md(r.date)}</td>
                   <td class="team l1" data-label="球団"><Team id={r.team} season={season} link={teamLinks} /></td>
-                  <th scope="row"><a href={person(r)}>{r.person.name}</a></th>
+                  <th scope="row" data-value={sortName(r)}><a href={person(r)}>{r.person.name}</a></th>
                   <td class="lead" data-label="内容">{r.label}</td>
-                    </tr>
+                </tr>
               ))}
             </tbody>
           </table>
@@ -152,5 +167,67 @@ const notes = [
       </details>
     )
   }
-  <p class="empty" data-empty hidden>この条件に合う{section === "staff" ? "人事" : "人"}はいません。</p>
 </section>
+
+<script>
+  // ---------- 並べ替え（見出しの列名を押すと昇順・降順を切り替える） ----------
+  // 列名を <button commandfor command="--sort"> に包む（invoker commands。無いブラウザは click で同じことをする）。
+  // 並べ替えた列の th にだけ aria-sort を付け、結果は見えない role="status" で 1 回だけ読み上げる。行は作り直さずに動かす。
+  const tables = [...document.querySelectorAll<HTMLTableElement>("table[data-sortable]")];
+  if (tables.length) {
+    const collator = new Intl.Collator("ja", { numeric: true, sensitivity: "base" });
+    const status = document.createElement("p");
+    status.setAttribute("role", "status");
+    status.className = "sr-only";
+    document.querySelector("main")?.append(status);
+    const ICON =
+      '<svg class="sort-ic" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path class="up" d="M4 0 8 5H0z"/><path class="down" d="M4 13 0 8h8z"/></svg>';
+    const invokers = "commandForElement" in HTMLButtonElement.prototype;
+
+    const sortBy = (button: HTMLButtonElement) => {
+      const th = button.closest("th")!;
+      const table = th.closest("table")!;
+      const tbody = table.tBodies[0];
+      const dir = th.getAttribute("aria-sort") === "ascending" ? "descending" : "ascending";
+      for (const h of table.tHead!.rows[0].cells) h.removeAttribute("aria-sort");
+      th.setAttribute("aria-sort", dir);
+      const i = th.cellIndex;
+      const num = th.dataset.sort === "number";
+      const f = dir === "ascending" ? 1 : -1;
+      const rows = [...tbody.rows].map((tr) => {
+        const cell = tr.cells[i];
+        return { tr, v: cell?.dataset.value ?? cell?.textContent?.trim() ?? "", o: Number(tr.dataset.o) };
+      });
+      rows.sort((a, b) => {
+        const ea = a.v === "";
+        const eb = b.v === "";
+        if (ea || eb) return ea && eb ? a.o - b.o : ea ? 1 : -1;
+        const d = num ? Number(a.v) - Number(b.v) : collator.compare(a.v, b.v);
+        return d ? f * d : a.o - b.o;
+      });
+      const move = "moveBefore" in Element.prototype ? (n: Element) => tbody.moveBefore(n, null) : (n: Element) => tbody.append(n);
+      for (const r of rows) move(r.tr);
+      status.textContent = `${th.textContent?.trim()}で${dir === "ascending" ? "昇順" : "降順"}に並べ替えました（${rows.length}件）`;
+    };
+
+    for (const table of tables) {
+      [...table.tBodies[0].rows].forEach((tr, i) => (tr.dataset.o = String(i)));
+      for (const th of table.tHead!.rows[0].cells) {
+        if (!th.dataset.sort) continue;
+        const b = document.createElement("button");
+        b.type = "button";
+        b.setAttribute("commandfor", table.id);
+        b.setAttribute("command", "--sort");
+        b.setAttribute("aria-description", "並べ替えできます");
+        b.append(...th.childNodes);
+        b.insertAdjacentHTML("beforeend", ICON);
+        th.append(b);
+        if (!invokers) b.addEventListener("click", () => sortBy(b));
+      }
+      table.addEventListener("command", (e) => {
+        const ev = e as Event & { command: string; source: HTMLButtonElement | null };
+        if (ev.command === "--sort" && ev.source) sortBy(ev.source);
+      });
+    }
+  }
+</script>

@@ -508,7 +508,7 @@ main:focus {
 .link-row a {
   white-space: nowrap;
 }
-/* 道具の帯: 球団別のリンクと絞り込みを 1 つの帯に（貼り付けない。2.4.11） */
+/* 球団別のリンクの帯（年度のページ） */
 .season-tools {
   margin-top: 0.5rem;
   padding: 0.3rem 0;
@@ -528,39 +528,6 @@ main:focus {
   color: var(--ink-soft);
   font-size: var(--step--1);
   padding: 0.75rem 0;
-}
-
-/* ---------- 絞り込み（貼り付けない。2.4.11） ---------- */
-
-.filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 1.25rem;
-  align-items: center;
-  font-size: var(--step--1);
-}
-.filters label {
-  display: inline-flex;
-  gap: 0.45rem;
-  align-items: center;
-  min-block-size: 32px;
-}
-.filters select {
-  color: var(--ink);
-  background: var(--paper);
-  border: 1px solid var(--line);
-  padding: 0.2rem 0.4rem;
-  min-block-size: 32px;
-}
-.filters input[type="checkbox"] {
-  inline-size: 20px;
-  block-size: 20px;
-  margin: 0;
-  accent-color: var(--ink);
-}
-.filters output {
-  color: var(--ink-soft);
-  margin-inline-start: auto;
 }
 
 /* ---------- 区分ごとの表 ---------- */
@@ -762,6 +729,46 @@ table.record tbody th {
   font-weight: 700;
   white-space: nowrap;
 }
+/* 並べ替えのボタン（見出しの列名。RecordTable.astro のスクリプトが作る）。押した列は墨の色と ▲▼ の濃い方で示す
+   （太字にすると列の幅が変わるので、文字の太さは変えない） */
+table.record thead th button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+  min-block-size: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+table.record thead th[aria-sort] {
+  color: var(--ink);
+}
+.sort-ic {
+  inline-size: 0.5em;
+  block-size: 0.8em;
+  fill: currentColor;
+  flex: none;
+}
+.sort-ic path {
+  opacity: 0.35;
+}
+th[aria-sort="ascending"] .sort-ic .up,
+th[aria-sort="descending"] .sort-ic .down {
+  opacity: 1;
+}
+th[aria-sort="ascending"] .sort-ic .down,
+th[aria-sort="descending"] .sort-ic .up {
+  opacity: 0;
+}
+@media (hover: hover) {
+  table.record thead th button:hover {
+    color: var(--ink);
+  }
+}
 /* 数字と日付は右揃えの等幅数字（縦に桁がそろう）。見出しもデータに合わせる */
 table.record .num,
 table.record td.date {
@@ -868,6 +875,23 @@ table.fresh-table tbody th {
   }
   table.record.stack thead {
     display: none;
+  }
+  /* 並べ替えのボタンがあれば（JS がある）、見出し行を小さなボタンの列にして表の上に出す */
+  table.record.stack thead:has(button) {
+    display: block;
+  }
+  table.record.stack thead:has(button) tr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.9rem;
+    padding: 0.15rem 0;
+    border-bottom: 1px solid var(--ink);
+  }
+  table.record.stack thead th {
+    padding: 0;
+    border: 0;
+    position: static;
+    box-shadow: none;
   }
   table.record.stack tbody tr {
     display: flex;
@@ -1519,15 +1543,8 @@ table.record .ik-t {
 /* ---------- 狭い画面 ---------- */
 
 @media (max-width: 640px) {
-  /* 絞り込みは「区分・球団」で 1 行、「育成・件数」で 1 行 */
-  .filters {
-    gap: 0.25rem 0.9rem;
-  }
-  .filters select {
-    max-inline-size: 8.5rem;
-  }
   /* 球団別のリンクは 12 球団を 2 行に（390px 幅でセ・パが 1 行ずつ。もっと細い幅では 3 行）。
-     「球団別に見る：」は読み上げだけにする（すぐ下の絞り込みの「球団」と並び、リンクの印と下線で行き先は分かる） */
+     「球団別に見る：」は読み上げだけにする（リンクの印と下線で行き先は分かる） */
   .season-tools .link-row {
     font-size: var(--step--2);
     gap: 0 0.45rem;

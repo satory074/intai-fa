@@ -1,9 +1,8 @@
 ---
 /**
- * 年別ページと球団×年ページの本体: 道具の帯（球団別のリンク＋絞り込み）→ 新着（直近 7 日、先頭 5 件）→ 区分のタブと表。
- * 球団別のリンクは呼ぶ側が slot="links" で渡す（年度のページだけ）。リンクと絞り込みを 1 つの帯にまとめ、表の前の高さを減らす。
- * 絞り込み（球団・育成）はページ全体（すべてのタブと新着）に効き、タブの件数も書き換える。
- * 絞り込みは画面に貼り付けない（貼り付くと、Tab で進んだ先がその下に隠れる: WCAG 2.4.11）。
+ * 年別ページと球団×年ページの本体: 球団別のリンクの帯 → 新着（直近 7 日、先頭 5 件）→ 区分のタブと表。
+ * 球団別のリンクは呼ぶ側が slot="links" で渡す（年度のページだけ。渡されなければ帯を出さない）。
+ * 絞り込み（球団・育成）は 2026-12 にやめた（区分はタブで分け、球団は球団×年度のページで見る）。
  *
  * 区分のタブ（WAI-ARIA の tabs。区分が 2 つ以上あるときだけ）:
  *   - 最初の状態は HTML に書く（先頭の区分だけ見せ、ほかは hidden="until-found"）。JS を待つ間に全部の表が並ばないように
@@ -17,42 +16,29 @@
  */
 import { recentRows, SECTIONS, type Row } from "../lib/rows";
 import { todayJst } from "../lib/format";
-import { franchises, shortOf } from "../lib/teams";
 import RecordTable from "./RecordTable.astro";
 import FreshTable from "./FreshTable.astro";
 
 interface Props {
   rows: Row[];
   season: number;
-  teamFilter?: boolean;
   teamLinks?: boolean;
 }
-const { rows, season, teamFilter = true, teamLinks = true } = Astro.props;
+const { rows, season, teamLinks = true } = Astro.props;
 /** 新着のうち最初から見せる件数。残りは「ほか N 件」を開いて見る（全件はトップにある） */
 const FRESH_SHOWN = 5;
 const fresh = recentRows(rows, todayJst());
 const present = SECTIONS.map((s) => ({ ...s, rows: rows.filter((r) => r.section === s.key) })).filter((s) => s.rows.length > 0);
 const tabbed = present.length > 1;
-const teams = franchises().filter((f) => rows.some((r) => r.team === f.id || r.toTeam === f.id));
 ---
 
-<div class="season-tools">
-<slot name="links" />
-<form class="filters" aria-label="表の絞り込み" data-filters>
-  {
-    teamFilter && (
-      <label>球団
-        <select name="team">
-          <option value="">すべて</option>
-          {teams.map((f) => <option value={f.id}>{shortOf(f.id, season)}</option>)}
-        </select>
-      </label>
-    )
-  }
-  <label><input type="checkbox" name="ikusei" checked /> 育成選手を含む</label>
-  <output data-shown aria-live="polite">{rows.length}件を表示</output>
-</form>
-</div>
+{
+  Astro.slots.has("links") && (
+    <div class="season-tools">
+      <slot name="links" />
+    </div>
+  )
+}
 
 {
   fresh.length > 0 && (
@@ -75,7 +61,7 @@ const teams = franchises().filter((f) => rows.some((r) => r.team === f.id || r.t
       <div class="tablist" role="tablist" aria-label="区分" {...{ focusgroup: "tablist nomemory" }}>
         {present.map((s, i) => (
           <button type="button" role="tab" id={s.key} data-tab={s.key} aria-selected={i === 0 ? "true" : "false"} {...(i === 0 ? { focusgroupstart: "" } : {})}>
-            {s.title}<span class="tab-n" data-tab-count>{s.rows.length}</span>
+            {s.title}<span class="tab-n">{s.rows.length}</span>
           </button>
         ))}
       </div>
@@ -164,54 +150,5 @@ const teams = franchises().filter((f) => rows.some((r) => r.team === f.id || r.t
     // 初期化: #区分 があればそのタブ、無ければ HTML のまま（先頭）
     const initial = fromHash();
     select(keys.has(initial) ? initial : current!, { url: false });
-  }
-
-  // ---------- 絞り込み（球団・育成） ----------
-  const form = document.querySelector<HTMLFormElement>("[data-filters]");
-  if (form) {
-    const apply = () => {
-      const fd = new FormData(form);
-      const team = String(fd.get("team") ?? "");
-      const ikusei = fd.get("ikusei") !== null;
-      const match = (tr: HTMLElement) =>
-        (!team || (tr.dataset.teams ?? "").split(" ").includes(team)) && (ikusei || tr.dataset.ikusei !== "1");
-      // 行を隠し、見えている行の数（うち育成）を返す
-      const filterRows = (rows: Iterable<HTMLTableRowElement>) => {
-        let n = 0;
-        let ik = 0;
-        for (const tr of rows) {
-          const ok = match(tr);
-          tr.hidden = !ok;
-          if (ok) {
-            n++;
-            if (tr.dataset.ikusei === "1") ik++;
-          }
-        }
-        return { n, ik };
-      };
-      let shown = 0;
-      document.querySelectorAll<HTMLElement>("section[data-section]").forEach((sec) => {
-        const main = filterRows(sec.querySelectorAll("[data-main] tbody tr"));
-        const minor = filterRows(sec.querySelectorAll("[data-minor] tbody tr"));
-        const n = main.n + minor.n;
-        const ik = main.ik + minor.ik;
-        shown += n;
-        sec.querySelector<HTMLElement>("[data-main]")!.hidden = main.n === 0;
-        const det = sec.querySelector<HTMLElement>("[data-minor]");
-        if (det) det.hidden = minor.n === 0;
-        sec.querySelector<HTMLElement>("[data-empty]")!.hidden = n > 0;
-        const count = sec.querySelector<HTMLElement>("[data-count]");
-        if (count) count.textContent = count.dataset.unit === "件" ? `${n}件` : `${n}人${ik ? `（うち育成${ik}人）` : ""}`;
-        const tabCount = document.querySelector<HTMLElement>(`[data-tab="${sec.dataset.section}"] [data-tab-count]`);
-        if (tabCount) tabCount.textContent = String(n);
-      });
-      filterRows(document.querySelectorAll<HTMLTableRowElement>(".fresh tbody tr"));
-      const out = form.querySelector("[data-shown]");
-      if (out) out.textContent = `${shown}件を表示`;
-    };
-    form.addEventListener("change", apply);
-    form.addEventListener("submit", (e) => e.preventDefault());
-    // 戻ったときにブラウザが選択欄の状態だけを戻すことがあるので、最初にも一度当てる
-    apply();
   }
 </script>
