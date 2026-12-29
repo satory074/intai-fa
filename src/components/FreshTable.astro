@@ -30,7 +30,7 @@ const what = (r: Row) => (r.section === "fa" ? `${r.label}${r.outcome ? `・${r.
   <tbody>
     {
       rows.map((r) => (
-        <tr data-teams={[r.team, r.toTeam, r.outcomeTeam].filter(Boolean).join(" ")} data-ikusei={r.ikusei ? "1" : "0"} data-row-section={r.section}>
+        <tr data-teams={[r.team, r.toTeam, r.outcomeTeam].filter(Boolean).join(" ")} data-ikusei={r.ikusei ? "1" : "0"}>
           <td class="date" data-label="日付">{md(r.date ?? r.fresh)}</td>
           <td class="team l1" data-label="球団"><Team id={r.team} season={season ?? r.season} /></td>
           <th scope="row"><a href={`${base}/people/${r.personId}/`}>{r.person.name}</a></th>

@@ -1,0 +1,26 @@
+---
+/**
+ * 過去の在籍球団: 球団の色の印＋1 文字の略（巨・神…）を並べる。色だけに頼らず文字を書き、読み上げとページ内検索には元の表記（巨人・阪神…）を渡す。
+ * 「元」は 2〜3 行の行に組み替えたときだけ見える（class="u"）。
+ */
+import { abbrOf } from "../lib/teams";
+interface Props {
+  teams: { id: string; short: string }[];
+}
+const { teams } = Astro.props;
+---
+
+{
+  teams.length > 0 && (
+    <>
+      <span class="u" aria-hidden="true">元 </span>
+      {teams.map((t) => (
+        <span class={`past-team t-${t.id}`} title={t.short}>
+          <span class="team-mark" aria-hidden="true" />
+          <span aria-hidden="true">{abbrOf(t.short)}</span>
+          <span class="sr-only">{t.short}</span>
+        </span>
+      ))}
+    </>
+  )
+}

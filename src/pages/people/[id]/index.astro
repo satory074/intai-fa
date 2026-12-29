@@ -48,8 +48,6 @@ const EVENT_LABEL: Record<IntaiEvent["type"], string> = {
   fa_compensation: "FA の人的補償で移籍", trade: "トレード", active_draft: "現役ドラフトで移籍", posting: "ポスティング",
   manager_in: "監督就任", manager_out: "監督退任", coach_in: "コーチ就任", coach_out: "コーチ退任", coach_change: "配置転換",
 };
-// その年度の行で「理由未調査」かどうか（自由契約の行）
-const unresearchedOf = (e: IntaiEvent) => Boolean(e.unresearched) && !events.some((o) => o.season === e.season && (o.type === "retire" || o.type === "voluntary_retired"));
 // 経歴: 名簿の所属を古い順に（連続する同じ球団・同じ役割はまとめる）
 const career = stints.toSorted((a, b) => a.from - b.from || (a.fromMid ? 1 : 0) - (b.fromMid ? 1 : 0));
 const yearsText = (s: Stint) => `${s.from}${s.fromMid ? "（途中）" : ""}${s.to !== s.from ? `〜${s.to}${s.toMid ? "（途中）" : ""}` : s.toMid ? "（途中まで）" : ""}`;
@@ -118,7 +116,7 @@ const seasonsWithRows = new Set(events.map((e) => e.season).filter((s) => rowsFo
                   <th scope="row">
                     {EVENT_LABEL[e.type]}
                     {e.role && `（${e.fromRole ? `${e.fromRole} → ` : ""}${e.role}）`}
-                    <Tags row={{ status: e.status, unresearched: unresearchedOf(e), ikusei: Boolean(e.ikusei) }} />
+                    <Tags row={{ ikusei: Boolean(e.ikusei) }} />
                   </th>
                   <td class="lead" data-label="球団・詳細">
                     {e.team && <Team id={e.team} season={e.season} />}

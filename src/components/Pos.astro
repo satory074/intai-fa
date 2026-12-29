@@ -1,0 +1,21 @@
+---
+/**
+ * 位置の印: 投・捕・内・外の 1 文字を、パワプロの守備位置の色の札に（投手＝赤、捕手＝青、内野手＝黄、外野手＝緑）。
+ * 文字で読めるので色だけに頼らない（1.4.1）。読み上げとページ内検索・コピーには元の「投手」などを渡し、見える 1 文字は読ませない。
+ * 「捕手→内野手」のような転向は、あとの位置の 1 文字にする。4 つのどれでもなければ元の文字のまま。
+ * 札の色と文字の濃さの比は check の 10 番（--pos-*）。
+ */
+interface Props {
+  pos?: string;
+}
+const { pos } = Astro.props;
+const POS: Record<string, { c: string; k: string }> = {
+  投手: { c: "投", k: "p" },
+  捕手: { c: "捕", k: "c" },
+  内野手: { c: "内", k: "i" },
+  外野手: { c: "外", k: "o" },
+};
+const p = pos ? POS[pos.split("→").pop()!.trim()] : undefined;
+---
+
+{p ? <><span class={`pos pos-${p.k}`} title={pos} aria-hidden="true">{p.c}</span><span class="sr-only">{pos}</span></> : pos}

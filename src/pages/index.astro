@@ -1,6 +1,7 @@
 ---
 /**
  * トップ: 今オフの動き。スコアボードの板に 12 球団の出入り（ライン表。セ・パを別の表にし、幅があれば左右に並べる）、その下に新着・区分ごとの件数・検索・年度の一覧。
+ * 板の数字（0 以外）は、その球団×年度のページへのリンク。区分の数字はそのタブ（#区分）を開き、「出た」「加わった」はページの頭へ。
  * 「今オフ」は currentOffSeason（10〜12 月はその年、1〜9 月は前年）。
  */
 import Layout from "../components/Layout.astro";
@@ -41,6 +42,15 @@ for (const s of ds.seasons) {
 const title = "プロ野球去就アーカイブ";
 const description = `プロ野球（NPB）の引退・戦力外・FA・トレード・監督コーチ人事を、${ds.seasons[ds.seasons.length - 1]}年から年度別・球団別・人物別に。${approxPeople(ds.people.size)}の在籍球団の変遷つき。出典はNPB公示・球団発表・在籍者名簿。`;
 const cell = (n: number) => (n ? String(n) : "0");
+// 板の区分の列（キーはタブの #区分。見出しは板の幅に合わせた短い名前）
+const BOARD_COLS = [
+  { key: "retire", label: "引退", unit: "人" },
+  { key: "release", label: "戦力外", unit: "人" },
+  { key: "fa", label: "FA", unit: "人" },
+  { key: "move", label: "移籍", unit: "人" },
+  { key: "staff", label: "指導者", unit: "件" },
+] as const;
+const teamSeasonHref = (id: string, hash = "") => `${base}/teams/${id}/${season}/${hash}`;
 ---
 
 <Layout title={title} description={description}>
@@ -58,11 +68,7 @@ const cell = (n: number) => (n ? String(n) : "0");
             <thead>
               <tr>
                 <th scope="col">{lg.label}</th>
-                <th scope="col" class="wide">引退</th>
-                <th scope="col" class="wide">戦力外</th>
-                <th scope="col" class="wide">FA</th>
-                <th scope="col" class="wide">移籍</th>
-                <th scope="col" class="wide">指導者</th>
+                {BOARD_COLS.map((c) => <th scope="col" class="wide">{c.label}</th>)}
                 <th scope="col">出た</th>
                 <th scope="col">加わった</th>
               </tr>
@@ -76,13 +82,19 @@ const cell = (n: number) => (n ? String(n) : "0");
                     {t.name}
                   </a>
                 </th>
-                <td class:list={["wide", { zero: !t.bySection.retire }]}>{cell(t.bySection.retire)}</td>
-                <td class:list={["wide", { zero: !t.bySection.release }]}>{cell(t.bySection.release)}</td>
-                <td class:list={["wide", { zero: !t.bySection.fa }]}>{cell(t.bySection.fa)}</td>
-                <td class:list={["wide", { zero: !t.bySection.move }]}>{cell(t.bySection.move)}</td>
-                <td class:list={["wide", { zero: !t.bySection.staff }]}>{cell(t.bySection.staff)}</td>
-                <td class:list={["total", { zero: !t.out }]}>{cell(t.out)}</td>
-                <td class:list={["total", { zero: !t.in }]}>{cell(t.in)}</td>
+                {BOARD_COLS.map((c) => (
+                  <td class:list={["wide", { zero: !t.bySection[c.key] }]}>
+                    {t.bySection[c.key] && t.hasPage ? (
+                      <a href={teamSeasonHref(t.id, `#${c.key}`)} aria-label={`${t.name}の${c.label} ${t.bySection[c.key]}${c.unit}`}>{t.bySection[c.key]}</a>
+                    ) : cell(t.bySection[c.key])}
+                  </td>
+                ))}
+                <td class:list={["total", { zero: !t.out }]}>
+                  {t.out && t.hasPage ? <a href={teamSeasonHref(t.id)} aria-label={`${t.name}から出た人 ${t.out}人`}>{t.out}</a> : cell(t.out)}
+                </td>
+                <td class:list={["total", { zero: !t.in }]}>
+                  {t.in && t.hasPage ? <a href={teamSeasonHref(t.id)} aria-label={`${t.name}に加わった人 ${t.in}人`}>{t.in}</a> : cell(t.in)}
+                </td>
               </tr>
             ))}
           </tbody>

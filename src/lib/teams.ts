@@ -52,6 +52,13 @@ export function shortOf(id: string, year: number): string {
   return year < f.eras[0].from ? f.eras[0].short : f.eras[f.eras.length - 1].short;
 }
 
+/**
+ * 球団の 1 文字の略（過去の在籍球団の列）。新聞の勝敗表の略に合わせ、ふつうは表記の先頭の 1 文字、
+ * 先頭では紛らわしいもの・別の字で通っているものだけ下の表で決める
+ */
+const ABBR: Record<string, string> = { 阪神: "神", タイガース: "神", 阪急: "急", 大洋: "洋", 洋松: "洋", DeNA: "デ" };
+export const abbrOf = (short: string): string => ABBR[short] ?? [...short][0];
+
 /** その年に存在した系譜 */
 export function franchisesIn(year: number): Franchise[] {
   return franchises().filter((f) => f.eras.some((e) => year >= e.from && year <= (e.to ?? 9999)));

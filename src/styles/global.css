@@ -2,7 +2,8 @@
  * プロ野球去就アーカイブ — スコアブックの紙と、球場のスコアボード
  *
  * 紙: スコアブックの用紙（わずかに緑がかった白）。罫: 記録用紙の緑灰。墨: 紺黒。藍: リンク。
- * 朱（校正の赤）: 「自動取得・未確認」の印にだけ使う。
+ * 位置の札: 投・捕・内・外の 1 文字を、パワプロの守備位置の色（投手＝赤、捕手＝青、内野手＝黄、外野手＝緑）の札に。
+ *     暗い表示でも同じ色（札の中で文字との濃さの比が閉じている）。
  * 板: 手書きのスコアボードの深緑に、白い数字と明朝の球団名。目立たせるのはこの板だけ
  *     （トップの「今オフの動き」と、年度・球団×年度のページの頭の年度の札）。ほかは静かな罫線の表。
  * 球団の色は、球団名の横の小さな印と経歴の帯の線にだけ使う。文字の背景には使わない。
@@ -18,9 +19,12 @@
   --rule: #c3cbc1;
   --line: #6b7568;
   --link: #1f4e8c;
-  --red: #b3261e;
-  --red-wash: #f6e3df;
-  --muted-wash: #e3e5df;
+  --pos-p: #d32f2f;
+  --pos-c: #1565c0;
+  --pos-i: #f5c518;
+  --pos-o: #2e7d32;
+  --pos-ink-w: #ffffff;
+  --pos-ink-k: #1f2633;
   --board: #1d3a2d;
   --board-line: #3f5f4f;
   --board-ink: #f3efe1;
@@ -52,9 +56,6 @@
     --rule: #343d49;
     --line: #7d8794;
     --link: #8fb5ef;
-    --red: #ff8a7a;
-    --red-wash: #3a2220;
-    --muted-wash: #262c34;
     --board: #1a3528;
     --board-line: #3a5a4a;
     --board-ink: #f3efe1;
@@ -88,7 +89,8 @@ body {
   overflow-wrap: break-word;
 }
 
-[hidden] {
+/* hidden="until-found"（区分のタブの、選ばれていない中身）は除く。display: none にするとページ内検索で見つからなくなる */
+[hidden]:not([hidden="until-found" i]) {
   display: none !important;
 }
 
@@ -418,6 +420,18 @@ main:focus {
 .line-score td.total {
   font-size: var(--step-2);
 }
+/* 数字は球団×年度のページ（区分のタブ）へのリンク。セルいっぱいに広げ、24px 以上の高さにする（2.5.8） */
+.line-score td a {
+  display: block;
+  min-block-size: 24px;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+.line-score td a:hover {
+  text-decoration-thickness: 2px;
+}
 .line-score td.zero {
   color: var(--board-soft);
   font-weight: 700;
@@ -588,6 +602,132 @@ main:focus {
   color: var(--ink-soft);
   margin: 0.4rem 0 0;
   max-width: 48em;
+}
+
+/* ---------- 区分のタブ（SeasonView.astro） ----------
+   タブは 1 段に並べ、入らなければ帯の中で横に送る（折り返すと、どれが選ばれているか追いにくい）。
+   送れる側の端は薄く消す（スクロール駆動アニメーション。無いブラウザでは消えないだけ）。
+   選ばれたタブは墨の太い下線で示す（色だけに頼らない: 1.4.1。強制色モードでも残るよう background ではなく border で描く）。
+   JS が切ってあれば（scripting: none）タブを出さず、全部の区分を見出し付きで縦に並べる。 */
+@property --fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+.tabs {
+  margin-top: 1.25rem;
+}
+.tablist {
+  /* タブの offsetLeft の基準（選んだタブを帯の中で見える所まで送るのに使う） */
+  position: relative;
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-padding-inline: 2rem;
+  border-bottom: 2px solid var(--ink);
+  --fade-size: 2rem;
+  mask:
+    linear-gradient(black, black) no-clip subtract,
+    linear-gradient(to right, black, transparent) 0 0 / var(--fade-start) 100% no-repeat no-clip,
+    linear-gradient(to right, transparent, black) 100% 0 / var(--fade-end) 100% no-repeat no-clip;
+  /* 一括指定（animation）は使わない。ビルドの CSS 圧縮が animation-duration を 0s に書き換え、端が消えたままになる。
+     スクロール駆動では長さを auto（スクロールの範囲いっぱい）にする */
+  animation-name: tabs-fade-start, tabs-fade-end;
+  animation-duration: auto;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+  animation-timeline: scroll(self inline);
+  animation-range: 0 var(--fade-size), calc(100% - var(--fade-size)) 100%;
+}
+@keyframes tabs-fade-start {
+  to {
+    --fade-start: var(--fade-size);
+  }
+}
+@keyframes tabs-fade-end {
+  from {
+    --fade-end: var(--fade-size);
+  }
+}
+.tablist::-webkit-scrollbar {
+  display: none;
+}
+.tablist [role="tab"] {
+  flex: none;
+  position: relative;
+  min-block-size: 2.75rem;
+  padding: 0.4rem 0.85rem 0.5rem;
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+  font-family: var(--mincho);
+  font-weight: 700;
+  font-size: var(--step-1);
+  line-height: 1.35;
+  white-space: nowrap;
+  cursor: pointer;
+  /* 帯は横に送る枠なので、フォーカスの輪が上下で切れないよう内側に描く */
+  outline-offset: -3px;
+}
+.tablist [role="tab"]:first-child {
+  padding-inline-start: 0.25rem;
+}
+/* 触って選ぶ端末では :hover が残るので、乗せられる端末だけ */
+@media (hover: hover) {
+  .tablist [role="tab"]:hover {
+    color: var(--ink);
+    background: var(--paper-2);
+  }
+}
+.tablist [role="tab"][aria-selected="true"] {
+  color: var(--ink);
+}
+.tablist [role="tab"][aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 4px solid var(--ink);
+}
+.tab-n {
+  font-family: var(--gothic);
+  font-weight: 400;
+  font-size: var(--step--1);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-soft);
+  margin-inline-start: 0.4em;
+}
+@media (scripting: enabled) {
+  /* タブの中では、区分の見出しの名前は読み上げだけ（タブに同じ名前がある）。件数と注記は見せる */
+  .tab-panel > .section {
+    margin-top: 0;
+  }
+  .tab-panel .section-bar {
+    padding-top: 0.4rem;
+    border-bottom: 0;
+  }
+  .tab-panel .sec-title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+@media (scripting: none) {
+  .tablist {
+    display: none;
+  }
+  .tab-panel[hidden] {
+    display: block;
+    content-visibility: visible;
+  }
 }
 
 .table-wrap {
@@ -784,6 +924,30 @@ table.fresh-table tbody th {
     font-size: var(--step-t);
     color: var(--ink);
   }
+  /* 年齢・在籍は 3 行目でも墨の濃さで、1 行目と同じ大きさ（小さく薄い位置・出典の中で読み落とさないように） */
+  table.record.stack td.stat {
+    font-size: var(--step-t);
+    color: var(--ink);
+  }
+  /* 育成: 列名が見えないので、● の代わりに「育成」の文字を名前の横に出す */
+  table.record.stack td.ik {
+    order: 1;
+  }
+  table.record.stack .ik-dot {
+    display: none;
+  }
+  table.record.stack .ik-t {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    clip-path: none;
+    font-size: var(--step--2);
+    color: var(--ink-soft);
+    border: 1px solid currentColor;
+    padding: 0 0.3em;
+  }
   table.record.stack a {
     display: inline;
     min-block-size: 0;
@@ -798,7 +962,7 @@ table.fresh-table tbody th {
   table.record.stack .u {
     display: inline;
   }
-  /* 状態の印（理由未調査など）が 1 行目を高くしないように */
+  /* 育成の印が 1 行目を高くしないように */
   table.record.stack .tag {
     line-height: 1.2;
     vertical-align: baseline;
@@ -863,7 +1027,7 @@ details.fresh-more summary {
   margin: 0 0.3em;
 }
 
-/* 状態の印 */
+/* 育成の印（新着・人物の去就の記録）。区分の表は「育成」の列に ● */
 .tag {
   display: inline-block;
   font-family: var(--gothic);
@@ -876,18 +1040,64 @@ details.fresh-more summary {
   vertical-align: 0.1em;
   white-space: nowrap;
 }
-.tag-unverified {
-  color: var(--red);
-  background: var(--red-wash);
-}
-.tag-unresearched {
-  color: var(--ink-soft);
-  background: var(--muted-wash);
-  border-style: dashed;
-}
 .tag-ikusei {
   color: var(--ink-soft);
   font-weight: 400;
+}
+
+/* 育成の列: ● だけ（読み上げは「育成」）。表のときは「育成」の文字は読み上げだけ */
+table.record td.ik {
+  text-align: center;
+}
+table.record .ik-t {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* 過去の球団（PastTeams.astro）: 色の印と 1 文字を、球団ごとに離して並べる */
+.past-team {
+  margin-inline-end: 0.55em;
+  white-space: nowrap;
+}
+.past-team .team-mark {
+  margin-inline-end: 0.2em;
+}
+
+/* 位置の札（Pos.astro）。行の高さを変えないよう、文字の高さに収める */
+.pos {
+  display: inline-block;
+  min-inline-size: 1.5em;
+  padding: 0 0.15em;
+  font-weight: 700;
+  font-size: var(--step--1);
+  line-height: 1.35;
+  text-align: center;
+  border-radius: 2px;
+  color: var(--pos-ink-w);
+}
+.pos-p {
+  background: var(--pos-p);
+}
+.pos-c {
+  background: var(--pos-c);
+}
+.pos-i {
+  background: var(--pos-i);
+  color: var(--pos-ink-k);
+}
+.pos-o {
+  background: var(--pos-o);
+}
+/* 強制色モードでは背景が消えるので、枠で札の形を残す */
+@media (forced-colors: active) {
+  .pos {
+    border: 1px solid CanvasText;
+  }
 }
 
 /* ---------- 新着 ---------- */

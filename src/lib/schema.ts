@@ -152,7 +152,7 @@ export const eventSchema = z.object({
    * npb_official: NPB 公示から機械的に取り込んだ（確定）
    * register:     在籍者名簿から機械的に導いた（理由は未調査）
    * verified:     人が出典と照合した
-   * auto_unverified: Claude Code の下書き（「自動取得・未確認」と表示。CI の機械チェックを通ったものだけ公開）
+   * auto_unverified: Claude Code の下書き（CI の機械チェックを通ったものだけ公開。2026-12 からサイトの表には印を出さない。RSS には「自動取得・未確認」と書く）
    */
   status: z.enum(["npb_official", "register", "verified", "auto_unverified"]),
   /** 取り込みで初めて見つけた日（新着の並びに使う。発表日ではない） */

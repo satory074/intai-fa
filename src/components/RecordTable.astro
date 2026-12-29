@@ -4,20 +4,24 @@
  *
  * 幅の広い画面では普通の表（列は中身の幅。PC では見出し行が画面の上端に貼り付く）。
  * 表の置かれた幅が 40rem 未満になると（@container、global.css の table.record.stack）1 件を 2〜3 行の行に組み替える:
- *   1 行目 = 名前（th）と class="l1" のセル、右端に日付（td.date）
- *   2 行目 = class="lead" のセル（区分・その後など、何が起きたか）
- *   3 行目 = 残り（位置・年齢・在籍・出典）を小さく
+ *   1 行目 = 名前（th）・育成（td.ik）と class="l1" のセル、右端に日付（td.date）
+ *   2 行目 = class="lead" のセル（FA の結果・移籍先・指導者の内容。引退・戦力外・退団の表には無い）
+ *   3 行目 = 残り（位置・年齢・在籍）を小さく。年齢と在籍（class="stat"）だけは墨の濃さで 1 行目と同じ大きさ
+ * 区分（引退・任意引退・国内FA・トレードなど）・その後・出典の列は出さない（区分はタブで分かれている。その後と出典は人物のページにある）。
+ * 「過去の球団」は、その年度までにいた行の球団以外の球団を、色の印と 1 文字の略で（読み上げは「巨人」など元の表記。組み替えたときは「元」を前に付ける）。
+ * 育成選手は「育成」の列に ● を付ける（育成の人がいない表には列を出さない）。組み替えたときは ● の代わりに「育成」の文字を名前の横に出す。
  * 列名（ラベル）は画面に出さない。値に単位を付けて読める形にし（class="u" の span は組み替えたときだけ見える）、
  * 読み上げ用に各セルの data-label を見えない形で前に置く。だから th と data-label の列名はそろえること
  * （見える文字に列名が入っているセル（在籍）には data-label を付けない）。
- * data-* は絞り込み（区分・球団・育成）用。JS が無くても全行が見える。
+ * data-* は絞り込み（球団・育成）用。JS が無くても全行が見える。
+ * 区分のタブの中では見出しの区分名を読み上げだけにする（タブに同じ名前がある）。件数（data-count）は絞り込みに合わせて書き換わる。
  */
 import type { Row, SectionKey } from "../lib/rows";
 import { md } from "../lib/format";
-import { dataset } from "../lib/data";
+import { dataset, pastTeams } from "../lib/data";
 import Team from "./Team.astro";
-import Tags from "./Tags.astro";
-import Sources from "./Sources.astro";
+import Pos from "./Pos.astro";
+import PastTeams from "./PastTeams.astro";
 
 interface Props {
   rows: Row[];
@@ -26,8 +30,10 @@ interface Props {
   season: number;
   /** 球団×年ページでは球団へのリンクを付けない */
   teamLinks?: boolean;
+  /** 区分のタブの中。#区分 の id はタブのボタンが持つので、ここでは付けない */
+  inTab?: boolean;
 }
-const { rows, section, title, season, teamLinks = true } = Astro.props;
+const { rows, section, title, season, teamLinks = true, inTab = false } = Astro.props;
 const registerAsOf = dataset().registerAsOf;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const capId = `cap-${section}`;
@@ -35,21 +41,26 @@ const main = rows.filter((r) => !r.minor);
 const minor = rows.filter((r) => r.minor);
 const ikuseiCount = rows.filter((r) => r.ikusei).length;
 const countText = section === "staff" ? `${rows.length}件` : `${rows.length}人${ikuseiCount ? `（うち育成${ikuseiCount}人）` : ""}`;
-const teamsAttr = (r: Row) => [r.team, r.toTeam, r.outcomeTeam].filter(Boolean).join(" ");
+// 球団の絞り込みは、見えている球団（球団・移籍元・移籍先・FA の結果）で。その後の球団は表に出さないので含めない
+const teamsAttr = (r: Row) => [r.team, r.toTeam].filter(Boolean).join(" ");
 const person = (r: Row) => `${base}/people/${r.personId}/`;
 const thisYear = new Date().getFullYear();
-const after = (r: Row) => r.outcome ?? (section === "fa" ? (season >= thisYear ? "交渉中" : "") : section === "retire" ? "" : "未定");
-// 中身が 1 行も無い「その後」「結果」の列は出さない（引退の表など）
-const showAfter = main.some((r) => after(r));
+const result = (r: Row) => r.outcome ?? (season >= thisYear ? "交渉中" : "");
+// FA の「結果」の列は、中身が 1 行も無ければ出さない
+const showResult = section === "fa" && main.some((r) => result(r));
+const showIk = main.some((r) => r.ikusei);
+const stintsByPerson = dataset().stintsByPerson;
+const past = new Map(main.map((r) => [r.key, pastTeams(stintsByPerson.get(r.personId), r.team, season)]));
+const showPast = [...past.values()].some((p) => p.length > 0);
 
 const COLS: Record<"staff" | "move" | "fa" | "default", string[]> = {
-  staff: ["日付", "球団", "名前", "内容", "出典"],
-  move: ["日付", "区分", "名前", "位置", "移籍元", "移籍先", "出典"],
-  fa: ["日付", "球団", "名前", "位置", "年齢", "区分", "結果", "出典"],
-  default: ["日付", "球団", "名前", "位置", "年齢", "在籍", "区分", "その後", "出典"],
+  staff: ["日付", "球団", "名前", "内容", "過去の球団"],
+  move: ["日付", "名前", "育成", "位置", "過去の球団", "移籍元", "移籍先"],
+  fa: ["日付", "球団", "名前", "育成", "位置", "年齢", "過去の球団", "結果"],
+  default: ["日付", "球団", "名前", "育成", "位置", "年齢", "在籍", "過去の球団"],
 };
 const cols = COLS[section === "staff" || section === "move" || section === "fa" ? section : "default"].filter(
-  (c) => showAfter || (c !== "その後" && c !== "結果"),
+  (c) => (showResult || c !== "結果") && (showIk || c !== "育成") && (showPast || c !== "過去の球団"),
 );
 const NUM_COLS = new Set(["日付", "年齢", "在籍"]);
 const notes = [
@@ -58,17 +69,17 @@ const notes = [
     : "",
   section === "departure" ? "在籍者名簿で、その球団での最後の年がこの年度だった人です。引退か戦力外かなどの理由はまだ調べていません。" : "",
   section === "release"
-    ? "「保留されない選手」は 12 月の契約保留選手名簿に載らなかった選手で、戦力外・引退・退団のどれかは公示だけではわかりません。わかったものから「理由未調査」の印が消えます。"
+    ? "12 月の契約保留選手名簿に載らなかった選手（保留されない選手）も入っています。戦力外・引退・退団のどれかは、公示だけではわかりません。"
     : "",
 ].filter(Boolean);
 ---
 
-<section class="section" id={section} data-section={section}>
+<section class="section" id={inTab ? undefined : section} data-section={section}>
   <div class="section-bar">
-    <h2 id={capId}>{title} <span class="count" data-count>{countText}</span></h2>
+    <h2 id={capId}><span class="sec-title">{title}</span> <span class="count" data-count data-unit={section === "staff" ? "件" : "人"}>{countText}</span></h2>
     {notes.length > 0 && <div class="section-notes">{notes.map((n) => <p class="section-note">{n}</p>)}</div>}
   </div>
-  <div class="table-wrap" role="region" aria-labelledby={capId} tabindex="0">
+  <div class="table-wrap" role="region" aria-labelledby={capId} tabindex="0" data-main>
     <table class:list={["record", "stack", section === "move" && "move"]}>
       <caption class="sr-only">{season}年オフ {title}</caption>
       <thead>
@@ -81,9 +92,10 @@ const notes = [
               <td class="date" data-label="日付">{md(r.date)}</td>
               {section === "move" ? (
                 <>
-                  <td class="lead" data-label="区分">{r.label}</td>
-                  <th scope="row"><a href={person(r)}>{r.person.name}</a><Tags row={r} /></th>
-                  <td data-label="位置">{r.pos ?? ""}</td>
+                  <th scope="row"><a href={person(r)}>{r.person.name}</a></th>
+                  {showIk && <td class="ik">{r.ikusei && <><span class="ik-dot" aria-hidden="true">●</span><span class="ik-t">育成</span></>}</td>}
+                  <td class="pos-cell" data-label="位置"><Pos pos={r.pos} /></td>
+                  {showPast && <td class="past" data-label="過去の球団"><PastTeams teams={past.get(r.key)!} /></td>}
                   <td class="team l1" data-label="移籍元"><Team id={r.team} season={season} link={teamLinks} /></td>
                   <td class="team lead" data-label="移籍先">
                     <span class="u" aria-hidden="true">→ </span>
@@ -93,21 +105,22 @@ const notes = [
               ) : section === "staff" ? (
                 <>
                   <td class="team l1" data-label="球団"><Team id={r.team} season={season} link={teamLinks} /></td>
-                  <th scope="row"><a href={person(r)}>{r.person.name}</a><Tags row={r} /></th>
+                  <th scope="row"><a href={person(r)}>{r.person.name}</a></th>
                   <td class="lead" data-label="内容">{r.label}</td>
+                  {showPast && <td class="past" data-label="過去の球団"><PastTeams teams={past.get(r.key)!} /></td>}
                 </>
               ) : (
                 <>
                   <td class="team l1" data-label="球団"><Team id={r.team} season={season} link={teamLinks} /></td>
-                  <th scope="row"><a href={person(r)}>{r.person.name}</a><Tags row={r} /></th>
-                  <td data-label="位置">{r.pos ?? ""}</td>
-                  <td class="num" data-label="年齢">{r.age != null && <>{r.age}<span class="u">歳</span></>}</td>
-                  {section !== "fa" && <td class="num">{r.years ? <><span class="u">在籍</span>{r.years}年</> : ""}</td>}
-                  <td class="lead" data-label="区分">{r.label}</td>
-                  {showAfter && <td class="lead" data-label={section === "fa" ? "結果" : "その後"}>{after(r) && <><span class="u" aria-hidden="true">→ </span>{after(r)}</>}</td>}
+                  <th scope="row"><a href={person(r)}>{r.person.name}</a></th>
+                  {showIk && <td class="ik">{r.ikusei && <><span class="ik-dot" aria-hidden="true">●</span><span class="ik-t">育成</span></>}</td>}
+                  <td class="pos-cell" data-label="位置"><Pos pos={r.pos} /></td>
+                  <td class="num stat" data-label="年齢">{r.age != null && <>{r.age}<span class="u">歳</span></>}</td>
+                  {section !== "fa" && <td class="num stat">{r.years ? <><span class="u">在籍</span>{r.years}年</> : ""}</td>}
+                  {showPast && <td class="past" data-label="過去の球団"><PastTeams teams={past.get(r.key)!} /></td>}
+                  {showResult && <td class="lead" data-label="結果">{result(r)}</td>}
                 </>
               )}
-              <td class="src" data-label="出典"><Sources sources={r.sources} /></td>
             </tr>
           ))
         }
@@ -116,7 +129,7 @@ const notes = [
   </div>
   {
     minor.length > 0 && (
-      <details class="minor">
+      <details class="minor" data-minor>
         <summary>同じ球団内の配置転換 {minor.length}件</summary>
         <div class="table-wrap" role="region" aria-label={`${title}の配置転換`} tabindex="0">
           <table class="record stack">
@@ -129,10 +142,9 @@ const notes = [
                 <tr data-teams={teamsAttr(r)} data-ikusei="0">
                   <td class="date" data-label="日付">{md(r.date)}</td>
                   <td class="team l1" data-label="球団"><Team id={r.team} season={season} link={teamLinks} /></td>
-                  <th scope="row"><a href={person(r)}>{r.person.name}</a><Tags row={r} /></th>
+                  <th scope="row"><a href={person(r)}>{r.person.name}</a></th>
                   <td class="lead" data-label="内容">{r.label}</td>
-                  <td class="src" data-label="出典"><Sources sources={r.sources} /></td>
-                </tr>
+                    </tr>
               ))}
             </tbody>
           </table>
@@ -140,4 +152,5 @@ const notes = [
       </details>
     )
   }
+  <p class="empty" data-empty hidden>この条件に合う{section === "staff" ? "人事" : "人"}はいません。</p>
 </section>

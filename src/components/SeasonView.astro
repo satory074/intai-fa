@@ -1,9 +1,19 @@
 ---
 /**
- * 年別ページと球団×年ページの本体: 道具の帯（球団別のリンク＋絞り込み）→ 新着（直近 7 日、先頭 5 件）→ 区分ごとの表。
+ * 年別ページと球団×年ページの本体: 道具の帯（球団別のリンク＋絞り込み）→ 新着（直近 7 日、先頭 5 件）→ 区分のタブと表。
  * 球団別のリンクは呼ぶ側が slot="links" で渡す（年度のページだけ）。リンクと絞り込みを 1 つの帯にまとめ、表の前の高さを減らす。
- * 絞り込み（区分・球団・育成）はページ全体に効く。JS が無くても全行が見える。
+ * 絞り込み（球団・育成）はページ全体（すべてのタブと新着）に効き、タブの件数も書き換える。
  * 絞り込みは画面に貼り付けない（貼り付くと、Tab で進んだ先がその下に隠れる: WCAG 2.4.11）。
+ *
+ * 区分のタブ（WAI-ARIA の tabs。区分が 2 つ以上あるときだけ）:
+ *   - 最初の状態は HTML に書く（先頭の区分だけ見せ、ほかは hidden="until-found"）。JS を待つ間に全部の表が並ばないように
+ *   - 選ばれていない中身も、ページ内検索（Chrome・Firefox）で見つかれば、そのタブに切り替わる（beforematch）
+ *   - URL の #区分（トップの板の数字・区分ごとの件数のリンク）で開くと、そのタブを選ぶ。#区分 はタブのボタンの id なので、
+ *     ブラウザ自身がタブの帯の所までスクロールする（表の id にすると、ブラウザのスクロールとスクリプトのスクロールが競う）。
+ *     選ぶたびに #区分 を書き換える（履歴は増やさない）ので、人物のページから戻ったときも同じタブが開く
+ *   - 矢印キーでタブを移ると、そのタブの中身に切り替わる（選択はフォーカスに従う）。focusgroup のあるブラウザ（Chrome 150〜）はそれに任せ、
+ *     無いブラウザは同じ動きを下のスクリプトでする（polyfill は入れない）
+ *   - JS が切ってあれば（@media (scripting: none)、global.css）タブを出さず、全部の区分を縦に並べる（#区分 への移動はしない）
  */
 import { recentRows, SECTIONS, type Row } from "../lib/rows";
 import { todayJst } from "../lib/format";
@@ -21,19 +31,14 @@ const { rows, season, teamFilter = true, teamLinks = true } = Astro.props;
 /** 新着のうち最初から見せる件数。残りは「ほか N 件」を開いて見る（全件はトップにある） */
 const FRESH_SHOWN = 5;
 const fresh = recentRows(rows, todayJst());
-const present = SECTIONS.filter((s) => rows.some((r) => r.section === s.key));
+const present = SECTIONS.map((s) => ({ ...s, rows: rows.filter((r) => r.section === s.key) })).filter((s) => s.rows.length > 0);
+const tabbed = present.length > 1;
 const teams = franchises().filter((f) => rows.some((r) => r.team === f.id || r.toTeam === f.id));
 ---
 
 <div class="season-tools">
 <slot name="links" />
 <form class="filters" aria-label="表の絞り込み" data-filters>
-  <label>区分
-    <select name="section">
-      <option value="">すべて</option>
-      {present.map((s) => <option value={s.key}>{s.title}</option>)}
-    </select>
-  </label>
   {
     teamFilter && (
       <label>球団
@@ -64,44 +69,149 @@ const teams = franchises().filter((f) => rows.some((r) => r.team === f.id || r.t
   )
 }
 
-{present.map((s) => <RecordTable rows={rows.filter((r) => r.section === s.key)} section={s.key} title={s.title} season={season} teamLinks={teamLinks} />)}
+{
+  tabbed ? (
+    <div class="tabs" data-tabs>
+      <div class="tablist" role="tablist" aria-label="区分" {...{ focusgroup: "tablist nomemory" }}>
+        {present.map((s, i) => (
+          <button type="button" role="tab" id={s.key} data-tab={s.key} aria-selected={i === 0 ? "true" : "false"} {...(i === 0 ? { focusgroupstart: "" } : {})}>
+            {s.title}<span class="tab-n" data-tab-count>{s.rows.length}</span>
+          </button>
+        ))}
+      </div>
+      {present.map((s, i) => (
+        <div class="tab-panel" role="tabpanel" aria-labelledby={s.key} data-panel={s.key} hidden={i === 0 ? undefined : "until-found"}>
+          <RecordTable rows={s.rows} section={s.key} title={s.title} season={season} teamLinks={teamLinks} inTab />
+        </div>
+      ))}
+    </div>
+  ) : (
+    present.map((s) => <RecordTable rows={s.rows} section={s.key} title={s.title} season={season} teamLinks={teamLinks} />)
+  )
+}
 
 {rows.length === 0 && <p class="empty">この年度の出来事はまだありません。</p>}
 
 <script>
+  // ---------- 区分のタブ ----------
+  const root = document.querySelector<HTMLElement>("[data-tabs]");
+  if (root) {
+    const list = root.querySelector<HTMLElement>('[role="tablist"]')!;
+    const tabs = [...list.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+    const panels = [...root.querySelectorAll<HTMLElement>('[role="tabpanel"]')];
+    // focusgroup が無いブラウザでは、選ばれたタブだけを Tab で止まる所にし、矢印キーは下の keydown で受ける
+    const native = Object.hasOwn(HTMLElement.prototype, "focusGroup");
+    const keys = new Set(tabs.map((t) => t.dataset.tab!));
+    let current = tabs.find((t) => t.ariaSelected === "true")?.dataset.tab;
+
+    // 選んだタブが横に送った帯の外にあれば見える所まで送る（帯だけを送り、ページは動かさない）
+    const reveal = (tab: HTMLElement) => {
+      const pad = 32;
+      if (tab.offsetLeft < list.scrollLeft + pad) list.scrollLeft = tab.offsetLeft - pad;
+      else if (tab.offsetLeft + tab.offsetWidth > list.scrollLeft + list.clientWidth - pad)
+        list.scrollLeft = tab.offsetLeft + tab.offsetWidth - list.clientWidth + pad;
+    };
+    const select = (key: string, { url = true } = {}) => {
+      if (!keys.has(key)) return;
+      for (const t of tabs) {
+        const on = t.dataset.tab === key;
+        t.ariaSelected = String(on);
+        t.toggleAttribute("focusgroupstart", on);
+        if (!native) t.tabIndex = on ? 0 : -1;
+        if (on) reveal(t);
+      }
+      for (const p of panels) {
+        if (p.dataset.panel === key) p.removeAttribute("hidden");
+        // until-found が無いブラウザ（Safari）では、ただの hidden になる
+        else p.setAttribute("hidden", "until-found");
+      }
+      if (url && key !== current) history.replaceState(history.state, "", `#${key}`);
+      current = key;
+    };
+
+    list.addEventListener("click", (e) => {
+      const tab = (e.target as Element).closest<HTMLElement>('[role="tab"]');
+      if (tab) select(tab.dataset.tab!);
+    });
+    // 選択はフォーカスに従う（focusgroup の矢印キーでも、下の keydown でも）
+    list.addEventListener("focusin", (e) => {
+      const tab = (e.target as Element).closest<HTMLElement>('[role="tab"]');
+      if (tab) select(tab.dataset.tab!);
+    });
+    if (!native) {
+      list.addEventListener("keydown", (e) => {
+        const i = tabs.findIndex((t) => t === document.activeElement);
+        if (i < 0) return;
+        const to =
+          e.key === "ArrowRight" ? (i + 1) % tabs.length
+          : e.key === "ArrowLeft" ? (i - 1 + tabs.length) % tabs.length
+          : e.key === "Home" ? 0
+          : e.key === "End" ? tabs.length - 1
+          : -1;
+        if (to < 0) return;
+        e.preventDefault();
+        tabs[to].focus();
+      });
+    }
+    // ページ内検索・#区分 で隠れた中身が開かれる直前に、そのタブを選ぶ
+    root.addEventListener("beforematch", (e) => {
+      const p = (e.target as Element).closest<HTMLElement>('[role="tabpanel"]');
+      if (p) select(p.dataset.panel!);
+    });
+    const fromHash = () => decodeURIComponent(location.hash.slice(1));
+    window.addEventListener("hashchange", () => select(fromHash(), { url: false }));
+
+    // 初期化: #区分 があればそのタブ、無ければ HTML のまま（先頭）
+    const initial = fromHash();
+    select(keys.has(initial) ? initial : current!, { url: false });
+  }
+
+  // ---------- 絞り込み（球団・育成） ----------
   const form = document.querySelector<HTMLFormElement>("[data-filters]");
   if (form) {
     const apply = () => {
       const fd = new FormData(form);
-      const section = String(fd.get("section") ?? "");
       const team = String(fd.get("team") ?? "");
       const ikusei = fd.get("ikusei") !== null;
+      const match = (tr: HTMLElement) =>
+        (!team || (tr.dataset.teams ?? "").split(" ").includes(team)) && (ikusei || tr.dataset.ikusei !== "1");
+      // 行を隠し、見えている行の数（うち育成）を返す
+      const filterRows = (rows: Iterable<HTMLTableRowElement>) => {
+        let n = 0;
+        let ik = 0;
+        for (const tr of rows) {
+          const ok = match(tr);
+          tr.hidden = !ok;
+          if (ok) {
+            n++;
+            if (tr.dataset.ikusei === "1") ik++;
+          }
+        }
+        return { n, ik };
+      };
       let shown = 0;
       document.querySelectorAll<HTMLElement>("section[data-section]").forEach((sec) => {
-        let visible = 0;
-        const sectionOk = !section || sec.dataset.section === section;
-        sec.querySelectorAll<HTMLTableRowElement>("tbody tr").forEach((tr) => {
-          const ok =
-            sectionOk &&
-            (!team || (tr.dataset.teams ?? "").split(" ").includes(team)) &&
-            (ikusei || tr.dataset.ikusei !== "1");
-          tr.hidden = !ok;
-          if (ok) visible++;
-        });
-        sec.hidden = visible === 0;
-        shown += visible;
+        const main = filterRows(sec.querySelectorAll("[data-main] tbody tr"));
+        const minor = filterRows(sec.querySelectorAll("[data-minor] tbody tr"));
+        const n = main.n + minor.n;
+        const ik = main.ik + minor.ik;
+        shown += n;
+        sec.querySelector<HTMLElement>("[data-main]")!.hidden = main.n === 0;
+        const det = sec.querySelector<HTMLElement>("[data-minor]");
+        if (det) det.hidden = minor.n === 0;
+        sec.querySelector<HTMLElement>("[data-empty]")!.hidden = n > 0;
+        const count = sec.querySelector<HTMLElement>("[data-count]");
+        if (count) count.textContent = count.dataset.unit === "件" ? `${n}件` : `${n}人${ik ? `（うち育成${ik}人）` : ""}`;
+        const tabCount = document.querySelector<HTMLElement>(`[data-tab="${sec.dataset.section}"] [data-tab-count]`);
+        if (tabCount) tabCount.textContent = String(n);
       });
-      document.querySelectorAll<HTMLElement>(".fresh tbody tr").forEach((tr) => {
-        tr.hidden = !(
-          (!section || tr.dataset.rowSection === section) &&
-          (!team || (tr.dataset.teams ?? "").split(" ").includes(team)) &&
-          (ikusei || tr.dataset.ikusei !== "1")
-        );
-      });
+      filterRows(document.querySelectorAll<HTMLTableRowElement>(".fresh tbody tr"));
       const out = form.querySelector("[data-shown]");
       if (out) out.textContent = `${shown}件を表示`;
     };
     form.addEventListener("change", apply);
     form.addEventListener("submit", (e) => e.preventDefault());
+    // 戻ったときにブラウザが選択欄の状態だけを戻すことがあるので、最初にも一度当てる
+    apply();
   }
 </script>

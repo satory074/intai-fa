@@ -286,6 +286,19 @@ export function playerYearsUpTo(stints: Stint[] | undefined, season: number): nu
   return ys.size;
 }
 
+/**
+ * 過去の在籍球団: その年度までに始まった所属のうち、team（行の球団）以外の系譜を、初めて入った順に。
+ * 表記は、その系譜で最後にいた所属のもの（ダイエー→ソフトバンクと続けていた人は「ソフトバンク」）。選手・育成・指導者のどれも数える
+ */
+export function pastTeams(stints: Stint[] | undefined, team: string | undefined, season: number): { id: string; short: string }[] {
+  const seen = new Map<string, string>();
+  for (const s of stints ?? []) {
+    if (s.from > season || s.franchise === team) continue;
+    seen.set(s.franchise, s.short);
+  }
+  return [...seen].map(([id, short]) => ({ id, short }));
+}
+
 /** 年齢（出来事の日付、なければその年度の 12 月 1 日時点の満年齢） */
 export function ageAt(birth: string | undefined, date: string | undefined, season: number): number | null {
   if (!birth) return null;
